@@ -1,29 +1,182 @@
 {
-  "generated_at": "2026-11-29T00:37:33.066990Z",
-  "source_generated_at": "2026-11-29T00:37:06.420943Z",
+  "generated_at": "2026-11-29T16:15:29.615462Z",
+  "source_generated_at": "2026-11-29T16:15:04.095185Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 20,
+  "summary_count": 19,
   "posts": [
     {
-      "blog_title": "情報の灯台",
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "🔁 Reposted: A Clear Case of Treason",
+      "post_url": "https://michaelharley.net/links/2026/11/29/a-clear-case-of-treason/",
+      "published": "2026-11-29T16:02:36Z",
+      "summary": "Michael Harley’s post, titled “A Clear Case of Treason,” is a repost dated November 29, 2026, linking to Dean Blundell’s Substack."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Windows向け無料ソフトQ-DirとDesktopOKの公式配布ファイルの一部が改ざん、更新でも感染の恐れ",
-      "post_url": "https://joho-todai.com/windows-q-dir-desktopok-files-tampered-malware-risk/",
-      "published": "2026-11-29T00:27:25Z",
-      "summary": "AhnLab’s ASEC reports tampered Q-Dir and DesktopOK installers distributed through SoftwareOK, potentially delivering Python-based RAT malware despite legitimate version files and signatures."
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Linux Kernel Proposal Would Require Cover Letters for AI-Assisted Patches—Reviewers Say Brevity Isn’t the Issue",
+      "post_url": "https://joho-todai.com/en/linux-kernel-ai-patch-cover-letter-requirement/",
+      "published": "2026-11-29T15:44:00Z",
+      "summary": "Sasha Levin proposes requiring cover letters for AI-assisted Linux kernel patches, shifting verification evidence there while reviewers debate whether brevity addresses missing rationale and context."
     },
     {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
       "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - Christmas stars",
-      "post_url": "https://pretendtypewriter.net/note-christmas-stars/",
-      "published": "2026-11-28T23:35:58Z",
-      "summary": "A brief note marks the arrival of Christmas stars while expressing reluctance to begin hearing Christmas music."
+      "post_title": "note - fighting seasonal depression",
+      "post_url": "https://pretendtypewriter.net/note-fighting-seasonal-depression/",
+      "published": "2026-11-29T15:44:00Z",
+      "summary": "The writer reflects on early winter darkness, seasonal depression, and feeling better after seeing star-shaped lights displayed in Nordic and Germanic countries."
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Linuxカーネル、AIパッチにカバーレター義務化を提案。「問題は短さではない」と異論",
+      "post_url": "https://joho-todai.com/linux-kernel-ai-patch-cover-letter-requirement/",
+      "published": "2026-11-29T15:44:00Z",
+      "summary": null
+    },
+    {
+      "blog_title": "ROSKA'S REVERIE ⋆౨ৎ˚⟡˖ ࣪",
+      "blog_url": "https://polvoronii.bearblog.dev/",
+      "feed_url": "https://polvoronii.bearblog.dev/feed/",
+      "post_title": "urban sketching for the first time",
+      "post_url": "https://polvoronii.bearblog.dev/urban-sketching/",
+      "published": "2026-11-29T14:35:00Z",
+      "summary": "Roska describes beginning urban sketching, observing buildings and everyday scenes, practicing with a portable sketchbook, and attending a first local sketching session."
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "Word Nerd Alert: Blatant",
+      "post_url": "https://tobygeeksout.micro.blog/2026/11/29/word-nerd-alert-blatant.html",
+      "published": "2026-11-29T14:30:00Z",
+      "summary": "“Word Nerd Alert: Blatant” defines the adjective’s meanings, pronunciation, possible Latin root, synonyms, antonym, first recorded use, and a newsletter sighting."
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Two tone art",
+      "post_url": "https://nomadwarmachine.co.uk/2026/11/29/two-tone-art/",
+      "published": "2026-11-29T12:24:53Z",
+      "summary": "NomadWarMachine describes experimenting with effects on a teacup photograph for a two-tone artwork inspired by Today’s TDC."
+    },
+    {
+      "blog_title": "African Music Forum",
+      "blog_url": "https://amf.didiermary.fr/",
+      "feed_url": "https://amf.didiermary.fr/feed/",
+      "post_title": "Africa Stop Ebola",
+      "post_url": "https://amf.didiermary.fr/africa-stop-ebola/",
+      "published": "2026-11-29T11:53:21Z",
+      "summary": "“Africa Stop Ebola” is a multilingual 2014 song by African musicians promoting Ebola awareness, medical trust, and preventive practices amid cultural and public-health challenges."
+    },
+    {
+      "blog_title": "X2600",
+      "blog_url": "https://write.as/blog-x2600/",
+      "feed_url": "https://write.as/blog-x2600/feed/",
+      "post_title": "rain ditch #2, coffee and lurking",
+      "post_url": "https://write.as/blog-x2600/rain-ditch-2-coffee-and-lurking?pk_campaign=rss-feed",
+      "published": "2026-11-29T10:48:41Z",
+      "summary": "A late-night entry describes drinking coffee at CC Park, awaiting rain, monitoring IRC, hearing from friends, and planning upcoming payments for digital services."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Divinity Original Sin 2 Source Points: How to Raise the Max and Refill Them",
+      "post_url": "https://gamerofpassion.com/dos2-source-points/",
+      "published": "2026-11-29T08:00:00Z",
+      "summary": "Divinity: Original Sin 2’s Source system, including maximum capacity, Fort Joy restrictions, Act 2 Source Masters, and methods for refilling points, is explained."
+    },
+    {
+      "blog_title": "JVT Workshop",
+      "blog_url": "http://josephskyrim.blogspot.com/",
+      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
+      "post_title": "More than Nothing: Death Mountain",
+      "post_url": "http://josephskyrim.blogspot.com/2026/11/more-than-nothing-death-mountain.html",
+      "published": "2026-11-29T06:26:56Z",
+      "summary": "A posse purses kidnappers up Death Mountain, battling witches and decay while confronting Deathman Baduda, whose power depends on an imprisoned elephant man."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Travel reflection",
+      "post_url": "https://rishidass.net/posts/travel-reflection",
+      "published": "2026-11-29T06:06:32Z",
+      "summary": "Rishi Dass reflects on travel lessons, including packing a light jacket, yoga mat, adapter, tote bag, backpack, and sling for future trips."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "#SilentSunday 🏰",
+      "post_url": "https://cynnisblog.wordpress.com/2026/11/29/silentsunday-%f0%9f%8f%b0/",
+      "published": "2026-11-29T06:00:00Z",
+      "summary": "A vintage postcard-style photograph presents Schloss Neuschwanstein in Hohenschwangau, Bavaria, captured during July or August 1999 with an old camera."
+    },
+    {
+      "blog_title": "K-Squared Ramblings",
+      "blog_url": "https://journal.kvibber.com/",
+      "feed_url": "http://www.hyperborea.org/journal/feed/",
+      "post_title": "Getting the Shakes but Missing the Coffee",
+      "post_url": "https://journal.kvibber.com/2026/11/shaken/",
+      "published": "2026-11-29T04:24:26Z",
+      "summary": "A Southern California resident recounts experiencing a nearby magnitude-5.0 earthquake, numerous aftershocks, delayed alerts, and a cancelled coffee outing."
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "Shin Megami Tensei V: Vengeance - Fairy Village 154h10",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-11-28-smtvv/",
+      "published": "2026-11-29T03:28:00Z",
+      "summary": "A gameplay journal recounts clearing Konan 2-chome, meeting Fairy Village’s rulers and Idun, battling powerful enemies, adjusting restrictions, and pursuing her apples and Loki."
+    },
+    {
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "What Fades, and What Stays? On Guilt, ADHD, and Left Politics",
+      "post_url": "https://brennan.day/what-fades-and-what-stays-on-guilt-adhd-and-left-politics/",
+      "published": "2026-11-29T03:00:00Z",
+      "summary": "Brennan Day examines unsupported claims about ADHD, guilt, and emotional memory, relating research on emotion dysregulation and justice sensitivity to left politics and community conflict."
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Sunday, 29 November 2026",
+      "post_url": "https://westkarana.xyz/2026/11/daily-blogroll-2026-11-29.html",
+      "published": "2026-11-29T00:00:00Z",
+      "summary": "The Daily Blogroll highlights gaming adventures, historical strategy, wildlife rehabilitation, technology projects, developer updates, holiday reading, and criticism of chatbot-written emails."
+    },
+    {
+      "blog_title": "Juha-Matti Santala",
+      "blog_url": "https://hamatti.org/",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "post_title": "Djangonaut Log 7: The penultimate week",
+      "post_url": "https://hamatti.org/posts/djangonaut-log-7-the-penultimate-week/",
+      "published": "2026-11-29T00:00:00Z",
+      "summary": "Juha-Matti Santala recounts his penultimate Djangonaut Space week, merging Django Girls+ improvements, debugging development issues, hosting a note-taking chat, and planning unfinished contributions."
+    },
+    {
+      "blog_title": "Tommyeveryday",
+      "blog_url": "https://tommyeveryday.mataroa.blog",
+      "feed_url": "https://tommyeveryday.mataroa.blog/rss/",
+      "post_title": "Sunday November 29, 2026",
+      "post_url": "https://tommyeveryday.mataroa.blog/blog/sunday-november-29-2026/",
+      "published": "2026-11-29T00:00:00Z",
+      "summary": "A rainy family day featured pancakes, an online game, holiday shopping, European caravan research, turkey and biscuits, and watching Blade Runner 2049."
     },
     {
       "blog_title": "Blogging with Dragons",
@@ -33,159 +186,6 @@
       "post_url": "https://bloggingwithdragons.com/ocarina-of-time-a-timeless-tragedy/",
       "published": "2026-11-28T22:00:38Z",
       "summary": "Ocarina of Time’s ending is examined through grief, lost innocence, agency, and the lasting consequences of Zelda’s decisions for Link and their world."
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Applesauce in Zucchini Bread? I'm Game",
-      "post_url": "https://tobygeeksout.micro.blog/2026/11/28/applesauce-in-zucchini-bread-im.html",
-      "published": "2026-11-28T20:39:55Z",
-      "summary": "A holiday tradition inspires a planned batch of zucchini bread using The Wholesome Dish’s recipe, notably featuring unsweetened applesauce alongside familiar ingredients."
-    },
-    {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Too fat to fly",
-      "post_url": "https://www.kgadams.net/tiny-thoughts/too-fat-to-fly",
-      "published": "2026-11-28T18:31:23Z",
-      "summary": "A red-shouldered hawk in Roanoke, Virginia, recovered at a wildlife facility after overeating neighborhood chickens, losing roughly one-quarter of her body weight."
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Grand theft isn’t as grand as it used to be",
-      "post_url": "https://www.newsonaut.com/articles/grand-theft-isnt-as-grand-as-it-used-to-be",
-      "published": "2026-11-28T17:20:15Z",
-      "summary": "Grand theft classifications in the United States depend on state-specific dollar thresholds, which can make stealing cars or televisions qualify as grand theft amid rising costs."
-    },
-    {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "New Pages and a Look Under the Hood",
-      "post_url": "https://tobygeeksout.micro.blog/2026/11/28/new-pages-and-a-look.html",
-      "published": "2026-11-28T17:19:54Z",
-      "summary": "Toby introduces three new slash pages, a site directory, custom artwork for several pages, and updates to the Uses page detailing email and everyday applications."
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "SpaceX and Elon Musk Pledge Donations to Trump Accounts to Prop Up Stock Price",
-      "post_url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
-      "published": "2026-11-28T17:11:25Z",
-      "summary": "SpaceX and Elon Musk plan to donate shares to eligible Trump Accounts, amid new stock-gifting rules, restrictions on selling, and pressure surrounding potential Tesla merger negotiations."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Bannerlord Formations and Battle Tactics Guide (War Sails, v1.5.7)",
-      "post_url": "https://gamerofpassion.com/bannerlord-battle-tactics/",
-      "published": "2026-11-28T17:00:00Z",
-      "summary": "A Bannerlord v1.5.7 guide explains formation arrangements, keyboard orders, spacing, movement behavior, morale effects, and tactics for countering archers, infantry, and cavalry."
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Cosy murder",
-      "post_url": "https://francescrossley.com/cosy-murder/",
-      "published": "2026-11-28T17:00:00Z",
-      "summary": "A committee of crows gathers to comfort a grieving human, offering protection from enemies, shiny objects, pebbles, and chips while discussing neighbourhood threats."
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "TAGN Ratings – Printer Technologies",
-      "post_url": "https://tagn.wordpress.com/2026/11/28/tagn-ratings-printer-technologies/",
-      "published": "2026-11-28T16:15:11Z",
-      "summary": "Printer technologies including thermal transfer, daisy wheel, plotter, and dot matrix systems are compared through their advantages, limitations, uses, and personal nostalgia."
-    },
-    {
-      "blog_title": "The Friendly Necromancer",
-      "blog_url": "http://thefriendlynecromancer.blogspot.com/",
-      "feed_url": "http://thefriendlynecromancer.blogspot.com/feeds/posts/default",
-      "post_title": "Pokemon Violet Area Zero vs. the Utah Mammoth",
-      "post_url": "http://thefriendlynecromancer.blogspot.com/2026/11/pokemon-violet-area-zero-vs-utah-mammoth.html",
-      "published": "2026-11-28T15:55:58Z",
-      "summary": "A Pokémon Violet player builds Utah Mammoth-inspired teams by renaming Pokémon after players, completing both DLC expansions, and leveling the teams to 100."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Razor Lake-S Leak Points to 120MB of bLLC on the 12-P-Core Die and 144MB on the 8+16 Design",
-      "post_url": "https://joho-todai.com/en/razor-lake-s-blcc-cache-p-cores/",
-      "published": "2026-11-28T15:15:33Z",
-      "summary": "Reported Intel Razor Lake-S cache specifications assign 120MB of bLLC to the 12-P-core die and 144MB to its 8+16 design."
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "vapor blanket and frosty caffeine",
-      "post_url": "https://write.as/blog-x2600/vapor-blanket-and-frosty-caffeine?pk_campaign=rss-feed",
-      "published": "2026-11-28T14:38:13Z",
-      "summary": "A cemetery scene describes coffee, tobacco smoke, body heat, sunshine, and vapor rising from an ice-crusted blanket amid chilled air."
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "No.1303",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1303",
-      "published": "2026-11-28T13:30:57Z",
-      "summary": "A Japanese gaming post recounts obtaining two Figaro SSR cards from a free gacha, nearly completing his standard SSR collection before discovering a missing Carsus card."
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Be kind and rewind to the past of VHS",
-      "post_url": "https://mutantreviewersmovies.com/2026/11/28/be-kind-rewind-to-the-past-of-vhs/",
-      "published": "2026-11-28T13:00:53Z",
-      "summary": "A reflection on VHS’s decline and revival explores collecting tapes, CRT viewing, nostalgia, physical media ownership, and the unique films unavailable elsewhere."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Disposable emails",
-      "post_url": "https://rishidass.net/posts/disposable-emails",
-      "published": "2026-11-28T11:47:43Z",
-      "summary": "Rishi Dass recommends using disposable email addresses when contacting unfamiliar businesses or people online to protect privacy and reduce unsolicited messages and spam."
-    },
-    {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "Lanruj, aplicația de Bullet Journal pe Linux",
-      "post_url": "https://thinkroot.xyz/jurnal/lanruj-aplicatia-de-bullet-journal-pe-linux",
-      "published": "2026-11-28T11:15:00Z",
-      "summary": "Lanruj is a native Linux Bullet Journal application offering local Markdown storage, planning, migration, tracking, journaling, printing, synchronization, encryption, and backups."
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Wittgensteinian Clickbait",
-      "post_url": "https://nomadwarmachine.co.uk/2026/11/28/wittgensteinian-clickbait/",
-      "published": "2026-11-28T11:09:24Z",
-      "summary": "A humorous post transforms Ludwig Wittgenstein’s famous quote about silence into a sensational clickbait headline, parodying formulaic headline-writing advice."
-    },
-    {
-      "blog_title": "ROSKA'S REVERIE ⋆౨ৎ˚⟡˖ ࣪",
-      "blog_url": "https://polvoronii.bearblog.dev/",
-      "feed_url": "https://polvoronii.bearblog.dev/feed/",
-      "post_title": "knowember 2026",
-      "post_url": "https://polvoronii.bearblog.dev/knowember-2026/",
-      "published": "2026-11-28T09:58:00Z",
-      "summary": "Roska’s Reverie’s Knowember 2026 entry presents self-portraits, nicknames, blogging from Davao City, Philippines, and the blog’s focus on art and personal reflections."
     }
   ]
 }
