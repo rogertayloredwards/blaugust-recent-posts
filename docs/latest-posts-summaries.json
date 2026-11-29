@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T16:39:59.093563Z",
-  "source_generated_at": "2026-11-28T16:39:35.304415Z",
+  "generated_at": "2026-11-29T00:37:33.066990Z",
+  "source_generated_at": "2026-11-29T00:37:06.420943Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
@@ -8,22 +8,103 @@
   "summary_count": 20,
   "posts": [
     {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Word Nerd Alert: Begrudge",
-      "post_url": "https://tobygeeksout.micro.blog/2026/11/28/word-nerd-alert-begrudge.html",
-      "published": "2026-11-28T16:35:21Z",
-      "summary": "A word-of-the-day entry defines “begrudge,” tracing its Middle English roots, meanings, related and opposing terms, first known use, and American Sign Language sign."
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Windows向け無料ソフトQ-DirとDesktopOKの公式配布ファイルの一部が改ざん、更新でも感染の恐れ",
+      "post_url": "https://joho-todai.com/windows-q-dir-desktopok-files-tampered-malware-risk/",
+      "published": "2026-11-29T00:27:25Z",
+      "summary": "AhnLab’s ASEC reports tampered Q-Dir and DesktopOK installers distributed through SoftwareOK, potentially delivering Python-based RAT malware despite legitimate version files and signatures."
     },
     {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
       "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "PORTUGAL. THE MAN @ KOMPLEX 457",
-      "post_url": "https://pretendtypewriter.net/portugal-the-man-komplex-457/",
-      "published": "2026-11-28T16:03:15Z",
-      "summary": "A concert diary recounts seeing Portugal. The Man at Zürich’s Komplex 457, recalling an earlier show, opening act Sunday, June, set highlights, and audience reactions."
+      "post_title": "note - Christmas stars",
+      "post_url": "https://pretendtypewriter.net/note-christmas-stars/",
+      "published": "2026-11-28T23:35:58Z",
+      "summary": "A brief note marks the arrival of Christmas stars while expressing reluctance to begin hearing Christmas music."
+    },
+    {
+      "blog_title": "Blogging with Dragons",
+      "blog_url": "https://bloggingwithdragons.com/",
+      "feed_url": "https://www.bloggingwithdragons.com/feed/",
+      "post_title": "Ocarina of Time: A Timeless Tragedy of Grief, Girlhood, and Growing Up",
+      "post_url": "https://bloggingwithdragons.com/ocarina-of-time-a-timeless-tragedy/",
+      "published": "2026-11-28T22:00:38Z",
+      "summary": "Ocarina of Time’s ending is examined through grief, lost innocence, agency, and the lasting consequences of Zelda’s decisions for Link and their world."
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "Applesauce in Zucchini Bread? I'm Game",
+      "post_url": "https://tobygeeksout.micro.blog/2026/11/28/applesauce-in-zucchini-bread-im.html",
+      "published": "2026-11-28T20:39:55Z",
+      "summary": "A holiday tradition inspires a planned batch of zucchini bread using The Wholesome Dish’s recipe, notably featuring unsweetened applesauce alongside familiar ingredients."
+    },
+    {
+      "blog_title": "Ubergeek Kelly's World",
+      "blog_url": "https://www.kgadams.net/",
+      "feed_url": "https://www.kgadams.net/feed",
+      "post_title": "Too fat to fly",
+      "post_url": "https://www.kgadams.net/tiny-thoughts/too-fat-to-fly",
+      "published": "2026-11-28T18:31:23Z",
+      "summary": "A red-shouldered hawk in Roanoke, Virginia, recovered at a wildlife facility after overeating neighborhood chickens, losing roughly one-quarter of her body weight."
+    },
+    {
+      "blog_title": "Newsonaut",
+      "blog_url": "https://www.newsonaut.com/",
+      "feed_url": "https://www.newsonaut.com/rss",
+      "post_title": "Grand theft isn’t as grand as it used to be",
+      "post_url": "https://www.newsonaut.com/articles/grand-theft-isnt-as-grand-as-it-used-to-be",
+      "published": "2026-11-28T17:20:15Z",
+      "summary": "Grand theft classifications in the United States depend on state-specific dollar thresholds, which can make stealing cars or televisions qualify as grand theft amid rising costs."
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "New Pages and a Look Under the Hood",
+      "post_url": "https://tobygeeksout.micro.blog/2026/11/28/new-pages-and-a-look.html",
+      "published": "2026-11-28T17:19:54Z",
+      "summary": "Toby introduces three new slash pages, a site directory, custom artwork for several pages, and updates to the Uses page detailing email and everyday applications."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "SpaceX and Elon Musk Pledge Donations to Trump Accounts to Prop Up Stock Price",
+      "post_url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
+      "published": "2026-11-28T17:11:25Z",
+      "summary": "SpaceX and Elon Musk plan to donate shares to eligible Trump Accounts, amid new stock-gifting rules, restrictions on selling, and pressure surrounding potential Tesla merger negotiations."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Bannerlord Formations and Battle Tactics Guide (War Sails, v1.5.7)",
+      "post_url": "https://gamerofpassion.com/bannerlord-battle-tactics/",
+      "published": "2026-11-28T17:00:00Z",
+      "summary": "A Bannerlord v1.5.7 guide explains formation arrangements, keyboard orders, spacing, movement behavior, morale effects, and tactics for countering archers, infantry, and cavalry."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Cosy murder",
+      "post_url": "https://francescrossley.com/cosy-murder/",
+      "published": "2026-11-28T17:00:00Z",
+      "summary": "A committee of crows gathers to comfort a grieving human, offering protection from enemies, shiny objects, pebbles, and chips while discussing neighbourhood threats."
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "TAGN Ratings – Printer Technologies",
+      "post_url": "https://tagn.wordpress.com/2026/11/28/tagn-ratings-printer-technologies/",
+      "published": "2026-11-28T16:15:11Z",
+      "summary": "Printer technologies including thermal transfer, daisy wheel, plotter, and dot matrix systems are compared through their advantages, limitations, uses, and personal nostalgia."
     },
     {
       "blog_title": "The Friendly Necromancer",
@@ -42,15 +123,6 @@
       "post_url": "https://joho-todai.com/en/razor-lake-s-blcc-cache-p-cores/",
       "published": "2026-11-28T15:15:33Z",
       "summary": "Reported Intel Razor Lake-S cache specifications assign 120MB of bLLC to the 12-P-core die and 144MB to its 8+16 design."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Razor Lake-Sの12 Pコア専用ダイにbLLC 120MB、8+16構成には144MB",
-      "post_url": "https://joho-todai.com/razor-lake-s-blcc-cache-p-cores/",
-      "published": "2026-11-28T15:15:33Z",
-      "summary": "Razor Lake-S desktop CPUs reportedly feature 120MB bLLC on a 12-P-core die and 144MB on an 8-P-core plus 16-E-core configuration."
     },
     {
       "blog_title": "X2600",
@@ -114,78 +186,6 @@
       "post_url": "https://polvoronii.bearblog.dev/knowember-2026/",
       "published": "2026-11-28T09:58:00Z",
       "summary": "Roska’s Reverie’s Knowember 2026 entry presents self-portraits, nicknames, blogging from Davao City, Philippines, and the blog’s focus on art and personal reflections."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Divinity Original Sin 2 Level Map: Recommended Level for Every Area and Act",
-      "post_url": "https://gamerofpassion.com/dos2-level-map/",
-      "published": "2026-11-28T08:00:00Z",
-      "summary": "A level-by-level guide maps Divinity: Original Sin 2’s areas, acts, bosses, loot levels, recommended progression, experience requirements, and catch-up strategies."
-    },
-    {
-      "blog_title": "Cubic Creativity",
-      "blog_url": "https://cubiccreativity.wordpress.com/",
-      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
-      "post_title": "Archetype Analysis: Superheavy Samurai",
-      "post_url": "https://cubiccreativity.wordpress.com/2026/11/28/archetype-analysis-superheavy-samurai/",
-      "published": "2026-11-28T07:00:00Z",
-      "summary": "The article analyzes Superheavy Samurai’s mechanics, history, key cards, and combo-oriented Synchro strategy, emphasizing Superheavy Samurai Scarecrow’s revival and searching functions."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "It’s Saturday! 🪩",
-      "post_url": "https://cynnisblog.wordpress.com/2026/11/28/its-saturday-%f0%9f%aa%a9/",
-      "published": "2026-11-28T06:00:47Z",
-      "summary": "Cynni reflects on sustaining a 2,357-day posting streak, creative pressure, AI use, criticism of emotional posts, and finding inspiration through Labrador Koa."
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "Grid Ranger is an Excellent Arcade Game for Laptops",
-      "post_url": "https://virtualmoose.org/2026/11/27/grid-ranger-is-an-excellent-arcade-game-for-laptops/",
-      "published": "2026-11-28T04:08:53Z",
-      "summary": "Grid Ranger is a challenging, affordable 1980s-inspired arcade shooter with glowing vector graphics, electronic music, mouse controls, three levels, and endless mode."
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "More than Nothing: Land Fall",
-      "post_url": "http://josephskyrim.blogspot.com/2026/11/more-than-nothing-land-fall.html",
-      "published": "2026-11-28T02:13:46Z",
-      "summary": "Adventurers escape Carroway after releasing a crocodile god, sail toward their homeland, establish a colony, and confront hostile natives demanding tribute at Death Mountain."
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "Gen-Z Daughter Introduced to ‘Physical Music’",
-      "post_url": "https://youtube.com/watch?v=Fsw4h_osNF4",
-      "published": "2026-11-28T02:12:32Z",
-      "summary": "A Gen-X father introduces his Gen-Z daughter to vinyl records and DJ scratching, capturing her humorous reactions and enthusiasm for physical music."
-    },
-    {
-      "blog_title": "The Nosy Gamer",
-      "blog_url": "https://nosygamer.blogspot.com/",
-      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
-      "post_title": "Cloud Imperium Held A Disappointing Ship Sale For Star Citizen",
-      "post_url": "https://nosygamer.blogspot.com/2026/11/cloud-imperium-held-disappointing-ship.html",
-      "published": "2026-11-28T01:30:00Z",
-      "summary": "Cloud Imperium’s 2026 Intergalactic Aerospace Expo generated $27.9 million, down 17.5% year over year, alongside sharply fewer new accounts and weakening online-shop sales."
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Time (2026) — ⭐⭐⭐ (3/5)",
-      "post_url": "https://michaelharley.net/watching/2026/11/27/time-s3/",
-      "published": "2026-11-28T01:08:39Z",
-      "summary": "Michael Harley rates the third season of Time three out of five stars, calling it his least favorite while praising its conclusion."
     }
   ]
 }
