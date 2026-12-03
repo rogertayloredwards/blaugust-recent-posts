@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-02T04:26:58.126933Z",
+  "generated_at": "2026-12-03T09:01:16.991043Z",
   "feed_count": 360,
-  "successful_feeds": 331,
-  "failed_feeds": 29,
+  "successful_feeds": 332,
+  "failed_feeds": 28,
   "post_count": 20,
   "posts": [
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "世界の電池パック価格が再上昇、定置用蓄電池の需要と各国の政策が影響",
-      "post_url": "https://joho-todai.com/battery-pack-prices-rise-energy-storage-demand/",
-      "published": "2026-12-02T04:10:00Z"
+      "post_title": "Windows 11、旧版PxHlpa64.sysによる起動障害をMicrosoftが認定。復旧手順を公開",
+      "post_url": "https://joho-todai.com/windows-11-pxhlpa64-sys-boot-failure-microsoft-fix/",
+      "published": "2026-12-03T08:45:00Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "NVIDIA CEO Jensen Huang Faces Nearly 12 Hours of Questioning in Congress, Leaving Lawmakers Dissatisfied With His Export Control Answers",
-      "post_url": "https://joho-todai.com/en/nvidia-ceo-congress-hearing-export-controls/",
-      "published": "2026-12-02T03:47:41Z"
-    },
-    {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Shinagawa 157h54",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-01-smtvv/",
-      "published": "2026-12-02T03:22:32Z"
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "Surprising No One, Senate Democrats Select Schumer for Majority Leader",
-      "post_url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-      "published": "2026-12-02T02:22:36Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "🎬 Evil Dead Burn (2026)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/01/evil-dead-burn.html",
-      "published": "2026-12-02T01:59:03Z"
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "The 2026 PICO-8 Advent Calendar of Games is Here!",
-      "post_url": "https://virtualmoose.org/2026/12/01/the-2026-pico-8-advent-calendar-of-games-is-here/",
-      "published": "2026-12-02T01:00:02Z"
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Nate Bargatze: Good for Nathan (2026) — ⭐⭐⭐⭐ (4/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/01/nate-bargatze-good-for-nathan/",
-      "published": "2026-12-02T00:52:47Z"
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "More than Nothing: McMurderson",
-      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-mcmurderson.html",
-      "published": "2026-12-01T23:27:56Z"
-    },
-    {
-      "blog_title": "Battle Stance",
-      "blog_url": "https://battlestance.org/",
-      "feed_url": "https://battlestance.org/feed/",
-      "post_title": "Mostly playing Forever",
-      "post_url": "https://battlestance.org/2026/12/02/mostly-playing-forever/",
-      "published": "2026-12-01T23:19:41Z"
-    },
-    {
-      "blog_title": "Gamers Esoteric",
-      "blog_url": "https://www.gamersesoteric.com/",
-      "feed_url": "https://www.gamersesoteric.com/feeds/posts/default",
-      "post_title": "Dev Log 8",
-      "post_url": "https://www.gamersesoteric.com/2026/12/dev-log-8.html",
-      "published": "2026-12-01T23:10:13Z"
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Battle of Stoney Creek Monument",
-      "post_url": "https://www.newsonaut.com/articles/battle-of-stoney-creek-monument",
-      "published": "2026-12-01T23:05:04Z"
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "忘れてしまいたい2026",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/02/year-end-party2026/",
-      "published": "2026-12-01T22:08:44Z"
-    },
-    {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "Hello, Blogvent!",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/01/hello-blogvent.html",
-      "published": "2026-12-01T20:38:10Z"
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "November 2026 Summary",
-      "post_url": "https://joelchrono.xyz/blog/november-2026-summary/",
-      "published": "2026-12-01T18:10:00Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Fallow",
-      "post_url": "https://francescrossley.com/fallow-winter-2026/",
-      "published": "2026-12-01T18:00:00Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "11 months of photos in 2026",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/01/11-months-of-photos-in-2026/",
-      "published": "2026-12-01T17:55:12Z"
-    },
-    {
-      "blog_title": "Frostilyte Writes",
-      "blog_url": "https://frostilyte.ca/",
-      "feed_url": "https://frostilyte.ca/feed/",
-      "post_title": "Month in Review: New Plans Going Forward",
-      "post_url": "https://frostilyte.ca/2026/12/01/month-in-review-new-plans-going-forward/",
-      "published": "2026-12-01T17:39:46Z"
+      "blog_title": "Peterson Reviews",
+      "blog_url": "https://petersonreviews.com/",
+      "feed_url": "https://petersonreviews.com/feed/",
+      "post_title": "Treading Water",
+      "post_url": "https://petersonreviews.com/2026/12/03/all-of-a-sudden-my-undesirable-friends-part-ii-minotaur-reviews/",
+      "published": "2026-12-03T08:39:57Z"
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "No Man’s Sky Haunting Mementos Guide (Forsaken): Where to Find and Farm Them",
-      "post_url": "https://gamerofpassion.com/no-mans-sky-haunting-mementos/",
-      "published": "2026-12-01T17:00:00Z"
+      "post_title": "Stellaris Megastructures Tier List (4.6): Every Megastructure Ranked and What to Build First",
+      "post_url": "https://gamerofpassion.com/stellaris-megastructures/",
+      "published": "2026-12-03T08:00:00Z"
     },
     {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "EVE Online Layoffs as CCP/Fenris Reverts to it Pre-Acquisition Problems",
-      "post_url": "https://tagn.wordpress.com/2026/12/01/eve-online-layoffs-as-ccp-fenris-reverts-to-it-pre-acquisition-problems/",
-      "published": "2026-12-01T16:15:35Z"
+      "blog_title": "Tobold's Blog",
+      "blog_url": "http://tobolds.blogspot.com/",
+      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
+      "post_title": "Gender equality",
+      "post_url": "http://tobolds.blogspot.com/2026/12/gender-equality.html",
+      "published": "2026-12-03T07:42:47Z"
     },
     {
-      "blog_title": "素生",
-      "blog_url": "https://z.arlmy.me/",
-      "feed_url": "http://z.arlmy.me/atom.xml",
-      "post_title": "Toots 446 2026 Nov.15 - Nov.21",
-      "post_url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/",
-      "published": "2026-12-01T16:07:27Z"
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Lenovo Legion Space May Keep Writing to Disk Without Settings Changes on Some PCs",
+      "post_url": "https://joho-todai.com/en/lenovo-legion-space-disk-write-issue/",
+      "published": "2026-12-03T07:18:00Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "The game-key card",
+      "post_url": "https://rishidass.net/posts/the-game-key-card",
+      "published": "2026-12-03T06:37:00Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Thursday TV-series Quote 📺",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/03/thursday-tv-series-quote-%f0%9f%93%ba/",
+      "published": "2026-12-03T06:00:22Z"
+    },
+    {
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "I didn’t mean to stop writing",
+      "post_url": "https://hollie.eilloh.net/posts/i-didnt-mean-to-stop-writing",
+      "published": "2026-12-03T05:47:22Z"
+    },
+    {
+      "blog_title": "Divergent Rays' Blog",
+      "blog_url": "https://divergentrays.com/blog/",
+      "feed_url": "https://divergentrays.com/blog/blogfeed.xml",
+      "post_title": "Birds of Paradise Tiara",
+      "post_url": "https://divergentrays.com/blog/posts/2026-12-02-Birds-of-Paradise-Tiara.html",
+      "published": "2026-12-03T04:46:00Z"
+    },
+    {
+      "blog_title": "Parallel Spirals",
+      "blog_url": "https://pradx.in",
+      "feed_url": "https://pradx.in/feed/",
+      "post_title": "Core Memory podcast with Shruti Rajagaopalan",
+      "post_url": "https://pradx.in/2026/12/03/core-memory-podcast-with-shruti-rajagaopalan/",
+      "published": "2026-12-03T04:32:34Z"
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "Shin Megami Tensei V: Vengeance - Shinagawa Station 159h42",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-02-smtvv/",
+      "published": "2026-12-03T03:45:49Z"
+    },
+    {
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "REVIEW: Can Truth Be Performed? On 'You Can See Everything'",
+      "post_url": "https://brennan.day/review-can-truth-be-performed-on-you-can-see-everything/",
+      "published": "2026-12-03T03:00:00Z"
+    },
+    {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "MS-TRES game jam gives us 30 new games for MS-DOS",
+      "post_url": "https://virtualmoose.org/2026/12/02/ms-tres-game-jam-gives-us-30-new-games-for-ms-dos/",
+      "published": "2026-12-03T02:35:39Z"
+    },
+    {
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "Discordのサーバー内絵文字は楽しいぞ！",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-420.html",
+      "published": "2026-12-03T02:35:10Z"
+    },
+    {
+      "blog_title": "JVT Workshop",
+      "blog_url": "http://josephskyrim.blogspot.com/",
+      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
+      "post_title": "More than Nothing: Generals",
+      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-generals.html",
+      "published": "2026-12-03T01:45:09Z"
+    },
+    {
+      "blog_title": "Kaylriene",
+      "blog_url": "https://kaylriene.com/",
+      "feed_url": "https://kaylriene.wordpress.com/feed/",
+      "post_title": "Some Hopes, Fears, and Predictions For Midnight Season 3",
+      "post_url": "https://kaylriene.com/2026/12/02/some-hopes-fears-and-predictions-for-midnight-season-3/",
+      "published": "2026-12-03T01:43:20Z"
+    },
+    {
+      "blog_title": "I wonder, if I draw a line…",
+      "blog_url": "https://sheri42.net",
+      "feed_url": "https://sheri42.net/feed/",
+      "post_title": "WrapUp for November 2026",
+      "post_url": "https://sheri42.net/2026/12/02/wrapup-for-november-2026/",
+      "published": "2026-12-03T01:00:35Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "The MLB Owner Quote That Lays Bare the Lockout Logic",
+      "post_url": "https://www.nytimes.com/athletic/7827158/2026/12/01/mlb-lockout-salary-cap-owners-franchise-value/?unlocked_article_code=1.U1E.0ttV.rpmlDL4AZ1CM&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta",
+      "published": "2026-12-02T22:45:40Z"
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "TOKYO場末散歩の会 1",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/03/tokyo-walking1/",
+      "published": "2026-12-02T22:32:09Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - a different person",
+      "post_url": "https://pretendtypewriter.net/note-a-different-person/",
+      "published": "2026-12-02T21:48:00Z"
     }
   ]
 }

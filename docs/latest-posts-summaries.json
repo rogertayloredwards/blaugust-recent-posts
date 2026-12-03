@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T04:27:33.269131Z",
-  "source_generated_at": "2026-12-02T04:26:58.126933Z",
+  "generated_at": "2026-12-03T09:01:42.647058Z",
+  "source_generated_at": "2026-12-03T09:01:16.991043Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
@@ -11,181 +11,181 @@
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "世界の電池パック価格が再上昇、定置用蓄電池の需要と各国の政策が影響",
-      "post_url": "https://joho-todai.com/battery-pack-prices-rise-energy-storage-demand/",
-      "published": "2026-12-02T04:10:00Z",
-      "summary": "BNEF’s 2026 survey reports rising global battery-pack prices, driven mainly by stationary-storage demand, regional trade policies, taxation, and differing chemistries."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "NVIDIA CEO Jensen Huang Faces Nearly 12 Hours of Questioning in Congress, Leaving Lawmakers Dissatisfied With His Export Control Answers",
-      "post_url": "https://joho-todai.com/en/nvidia-ceo-congress-hearing-export-controls/",
-      "published": "2026-12-02T03:47:41Z",
-      "summary": "NVIDIA CEO Jensen Huang faced nearly 12 hours of congressional questioning over export controls, Megaspeed, national security, and strategies for maintaining U.S. AI leadership."
-    },
-    {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Shinagawa 157h54",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-01-smtvv/",
-      "published": "2026-12-02T03:22:32Z",
-      "summary": "A Shin Megami Tensei V: Vengeance playthrough records Shinagawa progress, difficult boss fights, side quests, practice battles, demon encounters, and reconsideration of party restrictions."
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "Surprising No One, Senate Democrats Select Schumer for Majority Leader",
-      "post_url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-      "published": "2026-12-02T02:22:36Z",
-      "summary": "Senate Democrats reelected New York’s Chuck Schumer as majority leader, defeating Chris Van Hollen in a closed-door vote while continuing established leadership."
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "🎬 Evil Dead Burn (2026)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/01/evil-dead-burn.html",
-      "published": "2026-12-02T01:59:03Z",
-      "summary": "Evil Dead Burn follows Alice, grieving her husband, as his family’s descendants transform into fear-feeding creatures and she confronts demonic possession and enduring vows."
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "The 2026 PICO-8 Advent Calendar of Games is Here!",
-      "post_url": "https://virtualmoose.org/2026/12/01/the-2026-pico-8-advent-calendar-of-games-is-here/",
-      "published": "2026-12-02T01:00:02Z",
-      "summary": "The 2026 PICO-8 Advent Calendar features daily games selected through a North Pole adventure, beginning with a combat-free metroidvania starring a kobold."
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Nate Bargatze: Good for Nathan (2026) — ⭐⭐⭐⭐ (4/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/01/nate-bargatze-good-for-nathan/",
-      "published": "2026-12-02T00:52:47Z",
-      "summary": "Nate Bargatze’s 2026 comedy special Good for Nathan uses dry wit and deadpan charm to explore parking sensors, marriage, and chaotic family group chats."
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "More than Nothing: McMurderson",
-      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-mcmurderson.html",
-      "published": "2026-12-01T23:27:56Z",
-      "summary": "A Wild West roleplaying scenario follows deputies defending a jail, surviving deadly misadventures, investigating a journalist’s murder, and confronting Elijah “the Spider” McMurderson."
-    },
-    {
-      "blog_title": "Battle Stance",
-      "blog_url": "https://battlestance.org/",
-      "feed_url": "https://battlestance.org/feed/",
-      "post_title": "Mostly playing Forever",
-      "post_url": "https://battlestance.org/2026/12/02/mostly-playing-forever/",
-      "published": "2026-12-01T23:19:41Z",
-      "summary": "The writer’s World of Warcraft characters include a level 48 Orc Rogue, with other characters progressing toward group runs in Ruins of Lordaeron and Deadmines."
-    },
-    {
-      "blog_title": "Gamers Esoteric",
-      "blog_url": "https://www.gamersesoteric.com/",
-      "feed_url": "https://www.gamersesoteric.com/feeds/posts/default",
-      "post_title": "Dev Log 8",
-      "post_url": "https://www.gamersesoteric.com/2026/12/dev-log-8.html",
-      "published": "2026-12-01T23:10:13Z",
-      "summary": "Dev Log 8 details bug fixes and interface redesigns for vendors, looting, combat, abilities, reactive environments, item data, status effects, and playtesting."
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Battle of Stoney Creek Monument",
-      "post_url": "https://www.newsonaut.com/articles/battle-of-stoney-creek-monument",
-      "published": "2026-12-01T23:05:04Z",
-      "summary": "A reflection on the Battle of Stoney Creek Monument considers its striking limestone architecture, the 1813 battle, sacrifice, national identity, and surrounding natural beauty."
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "忘れてしまいたい2026",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/02/year-end-party2026/",
-      "published": "2026-12-01T22:08:44Z",
+      "post_title": "Windows 11、旧版PxHlpa64.sysによる起動障害をMicrosoftが認定。復旧手順を公開",
+      "post_url": "https://joho-todai.com/windows-11-pxhlpa64-sys-boot-failure-microsoft-fix/",
+      "published": "2026-12-03T08:45:00Z",
       "summary": null
     },
     {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "Hello, Blogvent!",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/01/hello-blogvent.html",
-      "published": "2026-12-01T20:38:10Z",
-      "summary": "Toby introduces Blogvent, a challenge to publish 25 new posts from December 1 through 25, describing their return to blogging and planned participation."
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "November 2026 Summary",
-      "post_url": "https://joelchrono.xyz/blog/november-2026-summary/",
-      "published": "2026-12-01T18:10:00Z",
-      "summary": "Joelchrono’s November 2026 summary recounts media consumed and played, highlighting podcasts, games, films, anime, books, manga, and new Nintendo Switch 2 experiences."
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Fallow",
-      "post_url": "https://francescrossley.com/fallow-winter-2026/",
-      "published": "2026-12-01T18:00:00Z",
-      "summary": "A reflection on leaving garden beds fallow in winter and extending that seasonal rest to oneself amid reduced daylight, energy, and productivity."
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "11 months of photos in 2026",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/01/11-months-of-photos-in-2026/",
-      "published": "2026-12-01T17:55:12Z",
-      "summary": "NomadWarMachine presents 334 photographs documenting a photo-a-day project across 11 months of 2026."
-    },
-    {
-      "blog_title": "Frostilyte Writes",
-      "blog_url": "https://frostilyte.ca/",
-      "feed_url": "https://frostilyte.ca/feed/",
-      "post_title": "Month in Review: New Plans Going Forward",
-      "post_url": "https://frostilyte.ca/2026/12/01/month-in-review-new-plans-going-forward/",
-      "published": "2026-12-01T17:39:46Z",
-      "summary": "Frostilyte reflects on reshaping Month in Review, separating substantial game analysis into standalone articles while retaining brief thoughts on games such as Emberward."
+      "blog_title": "Peterson Reviews",
+      "blog_url": "https://petersonreviews.com/",
+      "feed_url": "https://petersonreviews.com/feed/",
+      "post_title": "Treading Water",
+      "post_url": "https://petersonreviews.com/2026/12/03/all-of-a-sudden-my-undesirable-friends-part-ii-minotaur-reviews/",
+      "published": "2026-12-03T08:39:57Z",
+      "summary": "Peterson Reviews examines Ryusuke Hamaguchi’s All of a Sudden, praising its central friendship while criticizing didactic exposition and emotional flattening."
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "No Man’s Sky Haunting Mementos Guide (Forsaken): Where to Find and Farm Them",
-      "post_url": "https://gamerofpassion.com/no-mans-sky-haunting-mementos/",
-      "published": "2026-12-01T17:00:00Z",
-      "summary": "A No Man’s Sky guide details memento sources, locations, farming routes, processing requirements, drop rates, and worthwhile Forsaken trader purchases."
+      "post_title": "Stellaris Megastructures Tier List (4.6): Every Megastructure Ranked and What to Build First",
+      "post_url": "https://gamerofpassion.com/stellaris-megastructures/",
+      "published": "2026-12-03T08:00:00Z",
+      "summary": "A Stellaris 4.6 tier list ranks 21 megastructures by cost, build time, outputs, DLC requirements, and strategic usefulness across empire types."
     },
     {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "EVE Online Layoffs as CCP/Fenris Reverts to it Pre-Acquisition Problems",
-      "post_url": "https://tagn.wordpress.com/2026/12/01/eve-online-layoffs-as-ccp-fenris-reverts-to-it-pre-acquisition-problems/",
-      "published": "2026-12-01T16:15:35Z",
-      "summary": "CCP/Fenris is laying off staff amid financial pressures, while maintaining plans for EVE Online, EVE Frontier, and EVE Vanguard."
+      "blog_title": "Tobold's Blog",
+      "blog_url": "http://tobolds.blogspot.com/",
+      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
+      "post_title": "Gender equality",
+      "post_url": "http://tobolds.blogspot.com/2026/12/gender-equality.html",
+      "published": "2026-12-03T07:42:47Z",
+      "summary": "Gender equality in Europe is examined through male domestic-violence victimization, Norway’s university quotas, and calls for more consistent equality, diversity, and tolerance."
     },
     {
-      "blog_title": "素生",
-      "blog_url": "https://z.arlmy.me/",
-      "feed_url": "http://z.arlmy.me/atom.xml",
-      "post_title": "Toots 446 2026 Nov.15 - Nov.21",
-      "post_url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/",
-      "published": "2026-12-01T16:07:27Z",
-      "summary": "A collection of personal toots covering music memories, health, food, dreams, Mahler concerts, Beijing experiences, manufacturing, cooking oils, and everyday observations."
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Lenovo Legion Space May Keep Writing to Disk Without Settings Changes on Some PCs",
+      "post_url": "https://joho-todai.com/en/lenovo-legion-space-disk-write-issue/",
+      "published": "2026-12-03T07:18:00Z",
+      "summary": "A report examines Legion Space’s ongoing database-related writes, methods for measuring SSD impact, and Lenovo Legion Toolkit as an alternative settings utility."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "The game-key card",
+      "post_url": "https://rishidass.net/posts/the-game-key-card",
+      "published": "2026-12-03T06:37:00Z",
+      "summary": "Nintendo’s decision to release Kirby and the World Beyond on a game-key card for $80 prompts criticism of pricing, preservation, and future physical game formats."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Thursday TV-series Quote 📺",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/03/thursday-tv-series-quote-%f0%9f%93%ba/",
+      "published": "2026-12-03T06:00:22Z",
+      "summary": "A quote from How to Get Away with Murder’s season-one episode “Hello Raskolnikov” features Annalise promising help and protection."
+    },
+    {
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "I didn’t mean to stop writing",
+      "post_url": "https://hollie.eilloh.net/posts/i-didnt-mean-to-stop-writing",
+      "published": "2026-12-03T05:47:22Z",
+      "summary": "The writer explains a blogging hiatus amid digital burnout, chronic illness, anxiety, disrupted sleep, and limited outdoor time, while finding comfort in loved ones, food, knitting, reading, and birds."
+    },
+    {
+      "blog_title": "Divergent Rays' Blog",
+      "blog_url": "https://divergentrays.com/blog/",
+      "feed_url": "https://divergentrays.com/blog/blogfeed.xml",
+      "post_title": "Birds of Paradise Tiara",
+      "post_url": "https://divergentrays.com/blog/posts/2026-12-02-Birds-of-Paradise-Tiara.html",
+      "published": "2026-12-03T04:46:00Z",
+      "summary": "The Birds of Paradise Tiara is a probable mid-19th-century Russian jewel featuring emeralds, rubies, sapphires, silver, and two central bird figures."
+    },
+    {
+      "blog_title": "Parallel Spirals",
+      "blog_url": "https://pradx.in",
+      "feed_url": "https://pradx.in/feed/",
+      "post_title": "Core Memory podcast with Shruti Rajagaopalan",
+      "post_url": "https://pradx.in/2026/12/03/core-memory-podcast-with-shruti-rajagaopalan/",
+      "published": "2026-12-03T04:32:34Z",
+      "summary": "A review of Core Memory’s episode with economist Shruti Rajagopalan covers her Emergent Ventures micro-grants, Indian grantees, and perspectives on India’s unrealized potential."
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "Shin Megami Tensei V: Vengeance - Shinagawa Station 159h42",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-02-smtvv/",
+      "published": "2026-12-03T03:45:49Z",
+      "summary": "A Shin Megami Tensei V: Vengeance playthrough covers side-quest bosses, demon management, Shinagawa Station’s difficult battle, and story revelations involving Khonsu, the Egyptians, and Knowledge."
+    },
+    {
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "REVIEW: Can Truth Be Performed? On 'You Can See Everything'",
+      "post_url": "https://brennan.day/review-can-truth-be-performed-on-you-can-see-everything/",
+      "published": "2026-12-03T03:00:00Z",
+      "summary": "Brennan Day reviews Nathan Fielder and Lance Oppenheim’s documentary You Can See Everything, examining Elizabeth Holmes, performance, media scrutiny, and truth."
+    },
+    {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "MS-TRES game jam gives us 30 new games for MS-DOS",
+      "post_url": "https://virtualmoose.org/2026/12/02/ms-tres-game-jam-gives-us-30-new-games-for-ms-dos/",
+      "published": "2026-12-03T02:35:39Z",
+      "summary": "The MS-TRES game jam produced 30 non-generative-AI MS-DOS games, including Star Cadre: Team Command, while highlighting active retro-development communities."
+    },
+    {
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "Discordのサーバー内絵文字は楽しいぞ！",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-420.html",
+      "published": "2026-12-03T02:35:10Z",
+      "summary": "The piece explores Discord server emojis, comparing community-specific sets and describing Torina’s creation of personal, expressive, and practical emojis for private servers."
+    },
+    {
+      "blog_title": "JVT Workshop",
+      "blog_url": "http://josephskyrim.blogspot.com/",
+      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
+      "post_title": "More than Nothing: Generals",
+      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-generals.html",
+      "published": "2026-12-03T01:45:09Z",
+      "summary": "The party exposes Brighton’s corrupt mayor, defeats a retaliatory bandit attack, and becomes generals leading Ourland’s war against oil-seeking Bal Bahaduria."
+    },
+    {
+      "blog_title": "Kaylriene",
+      "blog_url": "https://kaylriene.com/",
+      "feed_url": "https://kaylriene.wordpress.com/feed/",
+      "post_title": "Some Hopes, Fears, and Predictions For Midnight Season 3",
+      "post_url": "https://kaylriene.com/2026/12/02/some-hopes-fears-and-predictions-for-midnight-season-3/",
+      "published": "2026-12-03T01:43:20Z",
+      "summary": "The post previews Midnight Season 3’s Mythic Plus dungeon rotation, assessing returning dungeons, anticipated changes, routing concerns, mechanics, difficulty, and personal hopes for each."
+    },
+    {
+      "blog_title": "I wonder, if I draw a line…",
+      "blog_url": "https://sheri42.net",
+      "feed_url": "https://sheri42.net/feed/",
+      "post_title": "WrapUp for November 2026",
+      "post_url": "https://sheri42.net/2026/12/02/wrapup-for-november-2026/",
+      "published": "2026-12-03T01:00:35Z",
+      "summary": "Sheri Edwards reviews November’s poetry, morning greetings, portraits, greeting-card challenge, Etsy plans, and progress writing her science-fantasy novel."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "The MLB Owner Quote That Lays Bare the Lockout Logic",
+      "post_url": "https://www.nytimes.com/athletic/7827158/2026/12/01/mlb-lockout-salary-cap-owners-franchise-value/?unlocked_article_code=1.U1E.0ttV.rpmlDL4AZ1CM&source=athletic_user_shared_gift_article_copylink&smid=url-share-ta",
+      "published": "2026-12-02T22:45:40Z",
+      "summary": "An anonymous MLB owner explains that franchise valuations, comparisons with other sports, and billionaire status drive owners’ lockout push for a salary cap."
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "TOKYO場末散歩の会 1",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/03/tokyo-walking1/",
+      "published": "2026-12-02T22:32:09Z",
+      "summary": "A humorous account of traveling from the Seibu Ikebukuro Line to Ryogoku, including mistaken trains, navigation confusion, reunion with companions, and searching for food."
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - a different person",
+      "post_url": "https://pretendtypewriter.net/note-a-different-person/",
+      "published": "2026-12-02T21:48:00Z",
+      "summary": "The writer describes practicing German during an important phone call with their physiotherapist, who noticed a striking personality change after seven years of English conversations."
     }
   ]
 }
