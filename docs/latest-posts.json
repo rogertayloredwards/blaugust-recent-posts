@@ -1,10 +1,146 @@
 {
-  "generated_at": "2026-12-05T01:46:45.614536Z",
+  "generated_at": "2026-12-05T16:21:23.045124Z",
   "feed_count": 360,
-  "successful_feeds": 331,
-  "failed_feeds": 29,
+  "successful_feeds": 332,
+  "failed_feeds": 28,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "AIに学習された個人情報はどう消去するのか。GDPRと機械アンラーニング",
+      "post_url": "https://joho-todai.com/ai-personal-data-deletion-gdpr-machine-unlearning/",
+      "published": "2026-12-05T16:18:00Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Intel Lists No Planned Fix for Hyper-Threading Bug in 12th- to 14th-Gen Core and Other CPUs",
+      "post_url": "https://joho-todai.com/en/intel-core-12th-14th-gen-hyperthreading-bug/",
+      "published": "2026-12-05T15:57:00Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Come In Number Nine, Your Time's Up",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/come-in-number-nine-your-times-up.html",
+      "published": "2026-12-05T15:05:57Z"
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "The Puppy I Didn't Want (At First)",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/05/the-puppy-i-didnt-want.html",
+      "published": "2026-12-05T15:00:00Z"
+    },
+    {
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "ボカロジャンルのＭＭＤモデルの規約をどうしたらいいかわからない",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-421.html",
+      "published": "2026-12-05T15:00:00Z"
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Revisited: 2000’s Dude, Where’s My Car?",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/05/revisited-2000s-dude-wheres-my-car/",
+      "published": "2026-12-05T13:00:23Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 5)",
+      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
+      "published": "2026-12-05T12:28:07Z"
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Walrus Bee",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/05/walrus-bee/",
+      "published": "2026-12-05T11:40:52Z"
+    },
+    {
+      "blog_title": "A Pixel Nomad",
+      "blog_url": "https://pixelnomad.ca/",
+      "feed_url": "https://pixelnomad.ca/feed/",
+      "post_title": "[WO] Look Ma, I’m a Priest!",
+      "post_url": "https://pixelnomad.ca/2026/12/05/wo-look-ma-im-a-priest/",
+      "published": "2026-12-05T10:37:55Z"
+    },
+    {
+      "blog_title": "Aeish's Blog Feed :3",
+      "blog_url": "https://aeish-world.neocities.org/blog_front",
+      "feed_url": "https://aeish-world.neocities.org/feed.txt",
+      "post_title": "Liveblogging --",
+      "post_url": "https://aeish-world.neocities.org/blog_pages/blog-26-12-05",
+      "published": "2026-12-05T10:27:00Z"
+    },
+    {
+      "blog_title": "ThinkRoot",
+      "blog_url": "https://thinkroot.xyz/",
+      "feed_url": "https://thinkroot.xyz/feed.php",
+      "post_title": "VoidStation, o distribuție Linux făcută pentru televizorul din sufragerie",
+      "post_url": "https://thinkroot.xyz/voidstation-o-distributie-linux-facuta-pentru-televizorul-din-sufragerie",
+      "published": "2026-12-05T10:00:00Z"
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "或る女の……なにこれ？",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/05/loveformat/",
+      "published": "2026-12-05T09:29:56Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Grim Dawn Best Builds (1.3): 13 Starter and Endgame Builds Ranked",
+      "post_url": "https://gamerofpassion.com/grim-dawn-best-builds/",
+      "published": "2026-12-05T08:00:00Z"
+    },
+    {
+      "blog_title": "Cubic Creativity",
+      "blog_url": "https://cubiccreativity.wordpress.com/",
+      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
+      "post_title": "Stalk’s Videogame Corner: Dysmantle",
+      "post_url": "https://cubiccreativity.wordpress.com/2026/12/05/stalks-videogame-corner-dysmantle/",
+      "published": "2026-12-05T07:00:00Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Tired all the time 🥱",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/05/tired-all-the-time-%f0%9f%a5%b1/",
+      "published": "2026-12-05T06:00:21Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Minimal home theater",
+      "post_url": "https://rishidass.net/posts/minimal-home-theater",
+      "published": "2026-12-05T05:52:28Z"
+    },
+    {
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "FFXIV: Evercold Benchmark Trailer",
+      "post_url": "https://aywren.com/2026/12/04/ffxiv-evercold-benchmark-trailer",
+      "published": "2026-12-05T03:34:12Z"
+    },
     {
       "blog_title": "Brennan Day",
       "blog_url": "https://brennan.day/",
@@ -14,156 +150,20 @@
       "published": "2026-12-05T03:00:00Z"
     },
     {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "OBS Studio 33.1.0-beta1、VST3とWindowsのASIOに標準対応。音声モニタリングも刷新",
-      "post_url": "https://joho-todai.com/obs-studio-33-1-vst3-asio-audio-monitoring/",
-      "published": "2026-12-05T01:27:00Z"
+      "blog_title": "#デザイン 記事まとめ",
+      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
+      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
+      "post_title": "今週のグッドデザインを紹介します（11/30 〜12/4）",
+      "post_url": "https://note.com/gooddesignaward/n/nf687f49af0c5",
+      "published": "2026-12-05T02:18:12Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "NVIDIA Identifies Material Weaknesses in Financial Reporting Controls and Notifies the SEC of a Late Quarterly Filing",
-      "post_url": "https://joho-todai.com/en/nvidia-internal-control-deficiency-financial-reporting-delay/",
-      "published": "2026-12-05T01:01:54Z"
-    },
-    {
-      "blog_title": "A Day in the Life of Flash",
-      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
-      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
-      "post_title": "Day 1: League of Legends (13 Days of Christmas Songs 2026).",
-      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/04/day-1-league-of-legends-13-days-of-christmas-songs-2026/",
-      "published": "2026-12-04T23:51:32Z"
-    },
-    {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Starting From Zero",
-      "post_url": "https://sals.place/blog/starting-from-zero/",
-      "published": "2026-12-04T23:47:03Z"
-    },
-    {
-      "blog_title": "gRegorLove.com",
-      "blog_url": "https://gregorlove.com",
-      "feed_url": "http://feeds.feedburner.com/gregorlove",
-      "post_title": "An Advent Hymn for These Days",
-      "post_url": "https://gregorlove.com/2026/12/an-advent-hymn/",
-      "published": "2026-12-04T23:20:00Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "My son helped me add foam-board insulation and...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-04-my-son-helped-me",
-      "published": "2026-12-04T22:13:00Z"
-    },
-    {
-      "blog_title": "Leekscosycorner",
-      "blog_url": "https://leekscosycorner.com/",
-      "feed_url": "https://leekscosycorner.com/feed/",
-      "post_title": "Steam Next Fest: 5 Indie Gems to Watch After Showcase in February is Cancelled",
-      "post_url": "https://leekscosycorner.com/2026/12/04/next-fest-feb-indie-gems/",
-      "published": "2026-12-04T22:01:16Z"
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "a change through crow",
-      "post_url": "https://write.as/blog-x2600/a-change-through-crow?pk_campaign=rss-feed",
-      "published": "2026-12-04T21:41:31Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Brotato Character Tier List (Update 1.2): Best Characters After the December Patch",
-      "post_url": "https://gamerofpassion.com/brotato-tier-list/",
-      "published": "2026-12-04T21:18:32Z"
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "Apple Reveals 2026 App Store Awards Winners",
-      "post_url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "published": "2026-12-04T21:13:30Z"
-    },
-    {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Yardwork part two: done for the season",
-      "post_url": "https://www.kgadams.net/life/yardwork-part-two-done-for-the-season",
-      "published": "2026-12-04T20:26:34Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - hotdog cat",
-      "post_url": "https://pretendtypewriter.net/note-hotdog-cat/",
-      "published": "2026-12-04T20:24:47Z"
-    },
-    {
-      "blog_title": "Orbital Martian",
-      "blog_url": "https://orbitalmartian.polymaths.page/",
-      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
-      "post_title": "Dedicember",
-      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-04-dedicember/",
-      "published": "2026-12-04T17:58:00Z"
-    },
-    {
-      "blog_title": "African Music Forum",
-      "blog_url": "https://amf.didiermary.fr/",
-      "feed_url": "https://amf.didiermary.fr/feed/",
-      "post_title": "Devera Ngwena Jazz Band",
-      "post_url": "https://amf.didiermary.fr/devera-ngwena-jazz-band/",
-      "published": "2026-12-04T17:34:15Z"
-    },
-    {
-      "blog_title": "Syl's Blog",
-      "blog_url": "https://syls.blog/",
-      "feed_url": "https://syls.blog/feed/",
-      "post_title": "Top Albums of 2026",
-      "post_url": "https://syls.blog/top-albums-of-2026/",
-      "published": "2026-12-04T17:32:00Z"
-    },
-    {
-      "blog_title": "The Capsule Critic",
-      "blog_url": "https://thecapsulecritic.com/blog/",
-      "feed_url": "https://thecapsulecritic.com/feed/",
-      "post_title": "I WAKE UP SCREAMING (1941): Early Example Of Film Noir Still Has A Lot To Offer",
-      "post_url": "https://thecapsulecritic.com/2026/12/04/i-wake-up-screaming-1941-early-example-of-film-noir-still-has-a-lot-to-offer/",
-      "published": "2026-12-04T17:20:00Z"
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Shield or Slobberknocker?",
-      "post_url": "https://scormey.com/2026/12/04/shield-or-sloberknocker/",
-      "published": "2026-12-04T17:00:00Z"
-    },
-    {
-      "blog_title": "The Digital Antiquarian",
-      "blog_url": "https://www.filfre.net/",
-      "feed_url": "https://www.filfre.net/feed/",
-      "post_title": "Icewind Dale",
-      "post_url": "https://www.filfre.net/2026/12/icewind-dale/",
-      "published": "2026-12-04T16:54:37Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "WoW Forever – Sleeping Bags and the Hall of Thanes Again",
-      "post_url": "https://tagn.wordpress.com/2026/12/04/wow-forever-sleeping-bags-and-the-hall-of-thanes-again/",
-      "published": "2026-12-04T16:15:59Z"
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Saturday, 5 December 2026",
+      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-05.html",
+      "published": "2026-12-05T00:00:00Z"
     }
   ]
 }
