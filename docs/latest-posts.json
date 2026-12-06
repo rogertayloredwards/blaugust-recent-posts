@@ -1,25 +1,105 @@
 {
-  "generated_at": "2026-12-05T16:21:23.045124Z",
+  "generated_at": "2026-12-06T00:57:24.441361Z",
   "feed_count": 360,
-  "successful_feeds": 332,
-  "failed_feeds": 28,
+  "successful_feeds": 329,
+  "failed_feeds": 31,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "ThinkRoot",
+      "blog_url": "https://thinkroot.xyz/",
+      "feed_url": "https://thinkroot.xyz/feed.php",
+      "post_title": "Ce înseamnă „post-cuantic” și de ce contează deja azi",
+      "post_url": "https://thinkroot.xyz/ce-inseamna-post-cuantic-si-de-ce-conteaza-deja-azi",
+      "published": "2026-12-06T10:00:00Z"
+    },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "AIに学習された個人情報はどう消去するのか。GDPRと機械アンラーニング",
-      "post_url": "https://joho-todai.com/ai-personal-data-deletion-gdpr-machine-unlearning/",
-      "published": "2026-12-05T16:18:00Z"
+      "post_title": "YubiKey 5の耐量子暗号への移行、更新できないファームウェアとサービスごとの再登録",
+      "post_url": "https://joho-todai.com/yubikey-5-post-quantum-cryptography-migration/",
+      "published": "2026-12-06T00:50:00Z"
+    },
+    {
+      "blog_title": "Muttthecowcat",
+      "blog_url": "https://muttthecowcat.neocities.org/",
+      "feed_url": "https://muttthecowcat.neocities.org/rss.xml",
+      "post_title": "100 Questions for Webmasters | 12/5/2026",
+      "post_url": "https://muttthecowcat.neocities.org/indiv/39",
+      "published": "2026-12-06T00:40:19Z"
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "Union County (2026) — ⭐⭐⭐½ (3.5/5)",
+      "post_url": "https://michaelharley.net/watching/2026/12/05/union-county/",
+      "published": "2026-12-06T00:35:49Z"
     },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Intel Lists No Planned Fix for Hyper-Threading Bug in 12th- to 14th-Gen Core and Other CPUs",
-      "post_url": "https://joho-todai.com/en/intel-core-12th-14th-gen-hyperthreading-bug/",
-      "published": "2026-12-05T15:57:00Z"
+      "post_title": "gvx v0.31.10002026113000 Improves k3s Compatibility Without a Persistent Linux VM",
+      "post_url": "https://joho-todai.com/en/gvx-v0-31-k3s-compatibility-linux-container/",
+      "published": "2026-12-06T00:18:00Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - I Play Rocky",
+      "post_url": "https://pretendtypewriter.net/note-i-play-rocky/",
+      "published": "2026-12-05T21:52:00Z"
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "SWTOR 8.0: guia de retorno ao jogo e progressão até o nível 85",
+      "post_url": "https://mmolist.com/pt-br/news/swtor-8-0-guia-retorno-nivel-85/",
+      "published": "2026-12-05T21:40:00Z"
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "Blogvent 2026 Has Its Own Page Now",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/05/blogvent-has-its-own-page.html",
+      "published": "2026-12-05T19:47:52Z"
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Another Amazon Renewed Lottery Win",
+      "post_url": "https://jasonjournals.com/posts/another-amazon-renewed-lottery-win",
+      "published": "2026-12-05T19:43:45Z"
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Wintering on by",
+      "post_url": "https://francescrossley.com/winter-2026/",
+      "published": "2026-12-05T18:00:00Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "No Man’s Sky Living Ship Guide (7.15): How to Get One Through Starbirth",
+      "post_url": "https://gamerofpassion.com/no-mans-sky-living-ship/",
+      "published": "2026-12-05T17:00:00Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "Friday Bullet Points on Saturday About Video Game Business Things",
+      "post_url": "https://tagn.wordpress.com/2026/12/05/friday-bullet-points-on-saturday-about-video-game-business-things/",
+      "published": "2026-12-05T16:15:08Z"
     },
     {
       "blog_title": "Inventory Full",
@@ -30,12 +110,12 @@
       "published": "2026-12-05T15:05:57Z"
     },
     {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "The Puppy I Didn't Want (At First)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/05/the-puppy-i-didnt-want.html",
-      "published": "2026-12-05T15:00:00Z"
+      "blog_title": "X2600",
+      "blog_url": "https://write.as/blog-x2600/",
+      "feed_url": "https://write.as/blog-x2600/feed/",
+      "post_title": "Dec 30, I aspire to survive for your presence",
+      "post_url": "https://write.as/blog-x2600/dec-30-i-aspire-to-survive-for-your-presence?pk_campaign=rss-feed",
+      "published": "2026-12-05T15:02:03Z"
     },
     {
       "blog_title": "Blog - 鳥啼く頃に",
@@ -52,14 +132,6 @@
       "post_title": "Revisited: 2000’s Dude, Where’s My Car?",
       "post_url": "https://mutantreviewersmovies.com/2026/12/05/revisited-2000s-dude-wheres-my-car/",
       "published": "2026-12-05T13:00:23Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 5)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-05T12:28:07Z"
     },
     {
       "blog_title": "NomadWarMachine",
@@ -86,84 +158,12 @@
       "published": "2026-12-05T10:27:00Z"
     },
     {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "VoidStation, o distribuție Linux făcută pentru televizorul din sufragerie",
-      "post_url": "https://thinkroot.xyz/voidstation-o-distributie-linux-facuta-pentru-televizorul-din-sufragerie",
-      "published": "2026-12-05T10:00:00Z"
-    },
-    {
       "blog_title": "スナックエルベ",
       "blog_url": "https://elve.club/",
       "feed_url": "https://elve.club/feed",
       "post_title": "或る女の……なにこれ？",
       "post_url": "https://elve.xsrv.jp/entry/2026/12/05/loveformat/",
       "published": "2026-12-05T09:29:56Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Grim Dawn Best Builds (1.3): 13 Starter and Endgame Builds Ranked",
-      "post_url": "https://gamerofpassion.com/grim-dawn-best-builds/",
-      "published": "2026-12-05T08:00:00Z"
-    },
-    {
-      "blog_title": "Cubic Creativity",
-      "blog_url": "https://cubiccreativity.wordpress.com/",
-      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
-      "post_title": "Stalk’s Videogame Corner: Dysmantle",
-      "post_url": "https://cubiccreativity.wordpress.com/2026/12/05/stalks-videogame-corner-dysmantle/",
-      "published": "2026-12-05T07:00:00Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Tired all the time 🥱",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/05/tired-all-the-time-%f0%9f%a5%b1/",
-      "published": "2026-12-05T06:00:21Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Minimal home theater",
-      "post_url": "https://rishidass.net/posts/minimal-home-theater",
-      "published": "2026-12-05T05:52:28Z"
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "FFXIV: Evercold Benchmark Trailer",
-      "post_url": "https://aywren.com/2026/12/04/ffxiv-evercold-benchmark-trailer",
-      "published": "2026-12-05T03:34:12Z"
-    },
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "The Reports of the Death of the Author Have Been Greatly Exaggerated",
-      "post_url": "https://brennan.day/the-reports-of-the-death-of-the-author-have-been-greatly-exaggerated/",
-      "published": "2026-12-05T03:00:00Z"
-    },
-    {
-      "blog_title": "#デザイン 記事まとめ",
-      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
-      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
-      "post_title": "今週のグッドデザインを紹介します（11/30 〜12/4）",
-      "post_url": "https://note.com/gooddesignaward/n/nf687f49af0c5",
-      "published": "2026-12-05T02:18:12Z"
-    },
-    {
-      "blog_title": "Daily Blogroll",
-      "blog_url": "http://westkarana.xyz",
-      "feed_url": "https://westkarana.xyz/rss.xml",
-      "post_title": "The Daily Blogroll — Saturday, 5 December 2026",
-      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-05.html",
-      "published": "2026-12-05T00:00:00Z"
     }
   ]
 }

@@ -1,29 +1,119 @@
 {
-  "generated_at": "2026-12-05T16:22:00.056424Z",
-  "source_generated_at": "2026-12-05T16:21:23.045124Z",
+  "generated_at": "2026-12-06T00:57:51.705996Z",
+  "source_generated_at": "2026-12-06T00:57:24.441361Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 19,
+  "summary_count": 18,
   "posts": [
+    {
+      "blog_title": "ThinkRoot",
+      "blog_url": "https://thinkroot.xyz/",
+      "feed_url": "https://thinkroot.xyz/feed.php",
+      "post_title": "Ce înseamnă „post-cuantic” și de ce contează deja azi",
+      "post_url": "https://thinkroot.xyz/ce-inseamna-post-cuantic-si-de-ce-conteaza-deja-azi",
+      "published": "2026-12-06T10:00:00Z",
+      "summary": "Criptografia post-cuantică folosește algoritmi clasici rezistenți computerelor cuantice, abordând standardele NIST, amenințarea HNDL și tranziția hibridă în securitatea digitală."
+    },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "AIに学習された個人情報はどう消去するのか。GDPRと機械アンラーニング",
-      "post_url": "https://joho-todai.com/ai-personal-data-deletion-gdpr-machine-unlearning/",
-      "published": "2026-12-05T16:18:00Z",
-      "summary": "The article examines applying GDPR’s right to erasure to personal information embedded in large language models, covering filtering, machine unlearning, SISA, and verifiable deletion."
+      "post_title": "YubiKey 5の耐量子暗号への移行、更新できないファームウェアとサービスごとの再登録",
+      "post_url": "https://joho-todai.com/yubikey-5-post-quantum-cryptography-migration/",
+      "published": "2026-12-06T00:50:00Z",
+      "summary": null
+    },
+    {
+      "blog_title": "Muttthecowcat",
+      "blog_url": "https://muttthecowcat.neocities.org/",
+      "feed_url": "https://muttthecowcat.neocities.org/rss.xml",
+      "post_title": "100 Questions for Webmasters | 12/5/2026",
+      "post_url": "https://muttthecowcat.neocities.org/indiv/39",
+      "published": "2026-12-06T00:40:19Z",
+      "summary": "Jo answers 100 webmaster questions about learning website creation, personal design preferences, coding skills, hosting choices, inspirations, and maintaining a homey online space."
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "Union County (2026) — ⭐⭐⭐½ (3.5/5)",
+      "post_url": "https://michaelharley.net/watching/2026/12/05/union-county/",
+      "published": "2026-12-06T00:35:49Z",
+      "summary": "Union County follows Cody Parsons as he enters a county-mandated drug court and pursues recovery amid the opioid epidemic in rural Ohio."
     },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Intel Lists No Planned Fix for Hyper-Threading Bug in 12th- to 14th-Gen Core and Other CPUs",
-      "post_url": "https://joho-todai.com/en/intel-core-12th-14th-gen-hyperthreading-bug/",
-      "published": "2026-12-05T15:57:00Z",
-      "summary": "Intel’s November 2026 updates document Hyper-Threading-related instruction delays across multiple Core, Core Ultra, and Xeon processors, with no planned fix but possible BIOS mitigation."
+      "post_title": "gvx v0.31.10002026113000 Improves k3s Compatibility Without a Persistent Linux VM",
+      "post_url": "https://joho-todai.com/en/gvx-v0-31-k3s-compatibility-linux-container/",
+      "published": "2026-12-06T00:18:00Z",
+      "summary": "gvx v0.31.10002026113000 improves k3s compatibility across Windows, macOS, Linux, and Android by refining networking, port isolation, and cgroup support without persistent Linux VMs."
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - I Play Rocky",
+      "post_url": "https://pretendtypewriter.net/note-i-play-rocky/",
+      "published": "2026-12-05T21:52:00Z",
+      "summary": "The writer praises “I Play Rocky” after viewing it, while noting harsh Letterboxd reactions and joking about sharing the tastes of a 60-year-old man."
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "SWTOR 8.0: guia de retorno ao jogo e progressão até o nível 85",
+      "post_url": "https://mmolist.com/pt-br/news/swtor-8-0-guia-retorno-nivel-85/",
+      "published": "2026-12-05T21:40:00Z",
+      "summary": "O guia apresenta as mudanças de SWTOR 8.0, incluindo nível máximo 85, conteúdo em Ryloth, habilidades aprimoradas, equipamentos, operação Children of Nul e evento de XP."
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "Blogvent 2026 Has Its Own Page Now",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/05/blogvent-has-its-own-page.html",
+      "published": "2026-12-05T19:47:52Z",
+      "summary": "Blogvent 2026 has a dedicated advent-calendar-style page featuring Appalachian scenery, snow globes, café lights, and daily posts through December 25."
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Another Amazon Renewed Lottery Win",
+      "post_url": "https://jasonjournals.com/posts/another-amazon-renewed-lottery-win",
+      "published": "2026-12-05T19:43:45Z",
+      "summary": "Jason Journals recounts a successful purchase of a teal, unlocked Amazon Renewed iPhone 16, detailing its condition, features, savings, and family upgrade context."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Wintering on by",
+      "post_url": "https://francescrossley.com/winter-2026/",
+      "published": "2026-12-05T18:00:00Z",
+      "summary": "Fran reflects on winter routines, including walks, food preparation, possible bread baking, garden flooding worries, changed Christmas plans, and December activities."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "No Man’s Sky Living Ship Guide (7.15): How to Get One Through Starbirth",
+      "post_url": "https://gamerofpassion.com/no-mans-sky-living-ship/",
+      "published": "2026-12-05T17:00:00Z",
+      "summary": "A detailed guide explains No Man’s Sky’s Starbirth quest, including Void Egg acquisition, staged crafting, maturation timers, Living Ship characteristics, requirements, and mission progression."
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "Friday Bullet Points on Saturday About Video Game Business Things",
+      "post_url": "https://tagn.wordpress.com/2026/12/05/friday-bullet-points-on-saturday-about-video-game-business-things/",
+      "published": "2026-12-05T16:15:08Z",
+      "summary": "The roundup examines Blizzard leadership changes, Microsoft’s acquisition of Methodical Games, AI-driven clutter on Steam, and concerns about AI-written Crusader Kings III events."
     },
     {
       "blog_title": "Inventory Full",
@@ -35,13 +125,13 @@
       "summary": "Inventory Full reviews Christopher Eccleston’s Ninth Doctor season, praising its fast, funny entertainment while criticizing implausible plots, excessive abilities, and inconsistent futuristic timescales."
     },
     {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "The Puppy I Didn't Want (At First)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/05/the-puppy-i-didnt-want.html",
-      "published": "2026-12-05T15:00:00Z",
-      "summary": "A personal remembrance of Cha Cha, a chow chow who overcame her owner’s reluctance, brought companionship and joy, and remained cherished after her death."
+      "blog_title": "X2600",
+      "blog_url": "https://write.as/blog-x2600/",
+      "feed_url": "https://write.as/blog-x2600/feed/",
+      "post_title": "Dec 30, I aspire to survive for your presence",
+      "post_url": "https://write.as/blog-x2600/dec-30-i-aspire-to-survive-for-your-presence?pk_campaign=rss-feed",
+      "published": "2026-12-05T15:02:03Z",
+      "summary": "The writer anticipates receiving payment on December 30, traveling home to Riverview Bend, and finding shelter, cigarettes, coffee, and support until then."
     },
     {
       "blog_title": "Blog - 鳥啼く頃に",
@@ -60,15 +150,6 @@
       "post_url": "https://mutantreviewersmovies.com/2026/12/05/revisited-2000s-dude-wheres-my-car/",
       "published": "2026-12-05T13:00:23Z",
       "summary": "A retrospective revisits Dude, Where’s My Car?, assessing its absurd stoner-comedy premise, early-2000s humor, cast, visual effects, and diminished comedic impact over time."
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 5)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-05T12:28:07Z",
-      "summary": "Pretend Typewriter’s advent calendar records daily prompts about a bedtime routine, keyboard-cat artwork, wishlist items, candle-making, and Christmas plans."
     },
     {
       "blog_title": "NomadWarMachine",
@@ -98,15 +179,6 @@
       "summary": "Aeish briefly resumes blogging with updates on travel, friendships, reading, Twin Peaks, plant walks, creative ambitions, exhaustion, and hopes to publish again soon."
     },
     {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "VoidStation, o distribuție Linux făcută pentru televizorul din sufragerie",
-      "post_url": "https://thinkroot.xyz/voidstation-o-distributie-linux-facuta-pentru-televizorul-din-sufragerie",
-      "published": "2026-12-05T10:00:00Z",
-      "summary": "VoidStation is a lightweight Void Linux distribution for television-based entertainment, offering media playback, streaming, emulation, remote-friendly controls, and simplified updates."
-    },
-    {
       "blog_title": "スナックエルベ",
       "blog_url": "https://elve.club/",
       "feed_url": "https://elve.club/feed",
@@ -114,78 +186,6 @@
       "post_url": "https://elve.xsrv.jp/entry/2026/12/05/loveformat/",
       "published": "2026-12-05T09:29:56Z",
       "summary": null
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Grim Dawn Best Builds (1.3): 13 Starter and Endgame Builds Ranked",
-      "post_url": "https://gamerofpassion.com/grim-dawn-best-builds/",
-      "published": "2026-12-05T08:00:00Z",
-      "summary": "A ranked guide presents 13 Grim Dawn starter and endgame builds for patch 1.3.1.2, comparing classes, damage types, gear requirements, expansions, leveling routes, and performance."
-    },
-    {
-      "blog_title": "Cubic Creativity",
-      "blog_url": "https://cubiccreativity.wordpress.com/",
-      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
-      "post_title": "Stalk’s Videogame Corner: Dysmantle",
-      "post_url": "https://cubiccreativity.wordpress.com/2026/12/05/stalks-videogame-corner-dysmantle/",
-      "published": "2026-12-05T07:00:00Z",
-      "summary": "Cubic Creativity reviews Dysmantle, examining its zombie-apocalypse story, dismantling-based survival mechanics, crafting progression, exploration, combat, and limited base-building features."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Tired all the time 🥱",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/05/tired-all-the-time-%f0%9f%a5%b1/",
-      "published": "2026-12-05T06:00:21Z",
-      "summary": "Cynni describes persistent exhaustion caring for her young Labrador Koa, disrupted sleep, nightmares, limited support, and difficulty finding time to recover."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Minimal home theater",
-      "post_url": "https://rishidass.net/posts/minimal-home-theater",
-      "published": "2026-12-05T05:52:28Z",
-      "summary": "Rishi Dass describes using two paired HomePod mini speakers with an OLED TV as an affordable, satisfactory setup for movies, YouTube, and gaming."
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "FFXIV: Evercold Benchmark Trailer",
-      "post_url": "https://aywren.com/2026/12/04/ffxiv-evercold-benchmark-trailer",
-      "published": "2026-12-05T03:34:12Z",
-      "summary": "Yoshi-P introduces the upcoming FFXIV: Evercold Benchmark, previews its trailer, and considers potential performance concerns related to Windows 10 support and gaming hardware."
-    },
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "The Reports of the Death of the Author Have Been Greatly Exaggerated",
-      "post_url": "https://brennan.day/the-reports-of-the-death-of-the-author-have-been-greatly-exaggerated/",
-      "published": "2026-12-05T03:00:00Z",
-      "summary": "Brennan Day examines whether works should be valued independently of their makers through literary theories of meaning, interpretation, authorship, readers, and context."
-    },
-    {
-      "blog_title": "#デザイン 記事まとめ",
-      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
-      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
-      "post_title": "今週のグッドデザインを紹介します（11/30 〜12/4）",
-      "post_url": "https://note.com/gooddesignaward/n/nf687f49af0c5",
-      "published": "2026-12-05T02:18:12Z",
-      "summary": "A roundup of five Good Design winners includes a twist-action gel pen, Imperial Hotel Kyoto, a portable-fill humidifier, silicone food cover, and disaster-prevention whistle."
-    },
-    {
-      "blog_title": "Daily Blogroll",
-      "blog_url": "http://westkarana.xyz",
-      "feed_url": "https://westkarana.xyz/rss.xml",
-      "post_title": "The Daily Blogroll — Saturday, 5 December 2026",
-      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-05.html",
-      "published": "2026-12-05T00:00:00Z",
-      "summary": "The Daily Blogroll highlights gaming impressions, RPG analyses, upcoming indie releases, Doctor Who viewing, seasonal yard work, and a living-room Linux distribution."
     }
   ]
 }
