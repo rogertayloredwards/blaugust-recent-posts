@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-06T16:21:49.033323Z",
+  "generated_at": "2026-12-07T01:11:55.622382Z",
   "feed_count": 360,
-  "successful_feeds": 331,
-  "failed_feeds": 29,
+  "successful_feeds": 330,
+  "failed_feeds": 30,
   "post_count": 20,
   "posts": [
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "McKinsey Gives Employees Personalized AI Usage Reports: How Should AI Fluency Be Measured?",
-      "post_url": "https://joho-todai.com/en/mckinsey-ai-adoption-employee-report/",
-      "published": "2026-12-06T15:58:00Z"
-    },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "マッキンゼー、従業員にAI利用の個別レポート。習熟度は何で測るのか",
-      "post_url": "https://joho-todai.com/mckinsey-ai-adoption-employee-report/",
-      "published": "2026-12-06T15:58:00Z"
-    },
-    {
-      "blog_title": "The Tangent Space",
-      "blog_url": "https://thetangent.space/",
-      "feed_url": "https://thetangent.space/feed.xml",
-      "post_title": "Weekly digest 80",
-      "post_url": "https://thetangent.space/2026/digest80/",
-      "published": "2026-12-06T15:46:37Z"
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "🔁 Reposted: We can just stop",
-      "post_url": "https://michaelharley.net/links/2026/12/06/we-can-just-stop/",
-      "published": "2026-12-06T14:46:37Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Word Nerd Alert: Quondam",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/06/word-nerd-alert-quondam.html",
-      "published": "2026-12-06T14:30:00Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "A Sleep Tracking Convert",
-      "post_url": "https://jasonjournals.com/posts/a-sleep-tracking-convert",
-      "published": "2026-12-06T14:00:00Z"
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "No.1308",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1308",
-      "published": "2026-12-06T12:56:31Z"
-    },
-    {
-      "blog_title": "Orbital Martian",
-      "blog_url": "https://orbitalmartian.polymaths.page/",
-      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
-      "post_title": "My Android Gripes",
-      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-06-android-gripes/",
-      "published": "2026-12-06T12:10:00Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 6)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-06T12:06:43Z"
-    },
-    {
-      "blog_title": "Syl's Blog",
-      "blog_url": "https://syls.blog/",
-      "feed_url": "https://syls.blog/feed/",
-      "post_title": "Krampusnacht",
-      "post_url": "https://syls.blog/krampusnacht/",
-      "published": "2026-12-06T11:43:00Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Silent Sunday",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/06/silent-sunday-212/",
-      "published": "2026-12-06T10:00:09Z"
-    },
-    {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "Ce înseamnă „post-cuantic” și de ce contează deja azi",
-      "post_url": "https://thinkroot.xyz/ce-inseamna-post-cuantic-si-de-ce-conteaza-deja-azi",
-      "published": "2026-12-06T10:00:00Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Inventory Full Advent Calendar 2026 - Day 6",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01057875959.html",
-      "published": "2026-12-06T09:14:42Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Stellaris Weapons Tier List (4.6): Best Weapons Ranked and What Counters What",
-      "post_url": "https://gamerofpassion.com/stellaris-weapons-tier-list/",
-      "published": "2026-12-06T08:00:00Z"
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "More than Nothing: A Man of Peace",
-      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-man-of-peace.html",
-      "published": "2026-12-06T07:05:31Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "A small milestone",
-      "post_url": "https://rishidass.net/posts/a-small-milestone",
-      "published": "2026-12-06T06:10:00Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "#SilentSunday 🐾",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/06/silentsunday-%f0%9f%90%be-3/",
-      "published": "2026-12-06T06:00:54Z"
-    },
-    {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Shinjuku Gyoen 161h03",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-05-smtvv/",
-      "published": "2026-12-06T04:57:20Z"
+      "post_title": "行動分析サービスMixpanelで不正アクセス、外部に預ける利用者データのリスク",
+      "post_url": "https://joho-todai.com/mixpanel-security-breach-user-data-risk/",
+      "published": "2026-12-07T01:08:00Z"
     },
     {
       "blog_title": "JAG’s Workshop",
       "blog_url": "https://jagsworkshop.com/",
       "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "⚙︎ Gentlr, the Viral AI Service That Breaks Up with Your Partner for You",
-      "post_url": "https://jagsworkshop.com/2026/12/gentlr-ai-breakup/",
-      "published": "2026-12-06T03:00:07Z"
+      "post_title": "Chuck Schumer Won’t Seek Re-Election in 2028",
+      "post_url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+      "published": "2026-12-07T00:50:57Z"
     },
     {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "Rolling the Boulder Up: Making Eleventy Build 2.6× Faster",
-      "post_url": "https://brennan.day/rolling-the-boulder-up-making-eleventy-build-2-6-faster/",
-      "published": "2026-12-06T03:00:00Z"
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Linux 7.4-rc6 Shrinks but Still Runs Large: Torvalds Wants 7.5 Pull Requests Ready Before the Holidays",
+      "post_url": "https://joho-todai.com/en/linux-7-4-rc6-exceeds-previous-standards/",
+      "published": "2026-12-07T00:27:43Z"
+    },
+    {
+      "blog_title": "DREAMS ARE WHAT LE CINEMA IS FOR...",
+      "blog_url": "https://lecinemadreams.blogspot.com/",
+      "feed_url": "https://lecinemadreams.blogspot.com/feeds/posts/default",
+      "post_title": "A KIND OF LOVING 1962",
+      "post_url": "https://lecinemadreams.blogspot.com/2026/12/a-kind-of-loving-1962.html",
+      "published": "2026-12-06T23:54:03Z"
+    },
+    {
+      "blog_title": "A Day in the Life of Flash",
+      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
+      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
+      "post_title": "Day 3: Sanctus Real (13 Days of Christmas Songs 2026).",
+      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/06/day-3-sanctus-real-13-days-of-christmas-songs-2026/",
+      "published": "2026-12-06T23:53:15Z"
+    },
+    {
+      "blog_title": "JVT Workshop",
+      "blog_url": "http://josephskyrim.blogspot.com/",
+      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
+      "post_title": "More than Nothing: Nukes",
+      "post_url": "http://josephskyrim.blogspot.com/2026/12/more-than-nothing-nukes.html",
+      "published": "2026-12-06T23:49:04Z"
+    },
+    {
+      "blog_title": "Another Dayu",
+      "blog_url": "https://anotherdayu.com/",
+      "feed_url": "https://anotherdayu.com/feed/",
+      "post_title": "Plaud Note Pro 上手体验（配合 Voicenotes 使用的工作流）",
+      "post_url": "https://anotherdayu.com/plaud-note-pro/",
+      "published": "2026-12-06T22:43:34Z"
+    },
+    {
+      "blog_title": "ThinkRoot",
+      "blog_url": "https://thinkroot.xyz/",
+      "feed_url": "https://thinkroot.xyz/feed.php",
+      "post_title": "O zi întreagă de făcut ordine în calculator, laptop și homelab",
+      "post_url": "https://thinkroot.xyz/jurnal/articolul-este-deja-bine-structurat-si-clar-tehnic",
+      "published": "2026-12-06T22:42:00Z"
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "巻き込んだろか……",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/07/dasoku/",
+      "published": "2026-12-06T22:14:59Z"
+    },
+    {
+      "blog_title": "Orbital Martian",
+      "blog_url": "https://orbitalmartian.polymaths.page/",
+      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
+      "post_title": "48 hours of YouTube, Sick Days and more - November 2026",
+      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-06-november-2026/",
+      "published": "2026-12-06T22:00:00Z"
+    },
+    {
+      "blog_title": "The Capsule Critic",
+      "blog_url": "https://thecapsulecritic.com/blog/",
+      "feed_url": "https://thecapsulecritic.com/feed/",
+      "post_title": "DRACULA (1979): Frank Langella’s Gothic Hero Approach To The Count Is Very Effective",
+      "post_url": "https://thecapsulecritic.com/2026/12/06/dracula-1979-frank-langellas-gothic-hero-approach-to-the-count-is-very-effective/",
+      "published": "2026-12-06T21:25:28Z"
+    },
+    {
+      "blog_title": "Alex's Review Corner",
+      "blog_url": "https://super142.wordpress.com/",
+      "feed_url": "https://super142.wordpress.com/feed/",
+      "post_title": "Macbeth should have beaten Macduff",
+      "post_url": "https://super142.wordpress.com/2026/12/06/macbeth-should-have-beaten-macduff/",
+      "published": "2026-12-06T19:38:03Z"
+    },
+    {
+      "blog_title": "Cobb.land",
+      "blog_url": "https://cobb.land/",
+      "feed_url": "https://cobb.land/feed.xml",
+      "post_title": "A play-by-post campaign and a new website",
+      "post_url": "https://cobb.land/posts/echoes-of-iron-in-the-fallen-marsh/",
+      "published": "2026-12-06T19:30:00Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Dwarven Realms Season 0: Utter Chaos Patch Notes Recap",
+      "post_url": "https://gamerofpassion.com/dwarven-realms-season-0-utter-chaos/",
+      "published": "2026-12-06T19:16:05Z"
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "Meet Readdown, My Own Little Markdown Reader",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/06/meet-readdown-my-own-little.html",
+      "published": "2026-12-06T19:12:08Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Chatting With Elyms About Phones And Toys",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/chatting-with-elyms-about-phones-and.html",
+      "published": "2026-12-06T18:12:34Z"
+    },
+    {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "The Books Log: November 2026",
+      "post_url": "https://virtualmoose.org/2026/12/06/the-books-log-november-2026/",
+      "published": "2026-12-06T18:01:13Z"
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Why don't I log my reading?",
+      "post_url": "https://francescrossley.com/why-dont-i-log-my-reading/",
+      "published": "2026-12-06T18:00:00Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "WOCHE 49",
+      "post_url": "https://pretendtypewriter.net/2026-week-49/",
+      "published": "2026-12-06T17:25:33Z"
+    },
+    {
+      "blog_title": "Martin Schuhmann",
+      "blog_url": "https://martinschuhmann.com/",
+      "feed_url": "https://martinschuhmann.com/feed/",
+      "post_title": "Ein ♥ für Blogs",
+      "post_url": "https://blog.rivva.de/ein-herz-fuer-blogs",
+      "published": "2026-12-06T16:55:00Z"
     }
   ]
 }
