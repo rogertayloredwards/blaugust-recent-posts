@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-07T20:45:24.048138Z",
+  "generated_at": "2026-12-08T19:30:37.095366Z",
   "feed_count": 360,
   "successful_feeds": 330,
   "failed_feeds": 30,
   "post_count": 20,
   "posts": [
     {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "Can You Ethically Return to X?",
-      "post_url": "https://brennan.day/can-you-ethically-return-to-x/",
-      "published": "2026-12-08T03:00:00Z"
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Wired Headphone Sales Rebounded in 2025: What Do People Want From Older Technology?",
+      "post_url": "https://joho-todai.com/en/wired-headphones-sales-recovery-2025/",
+      "published": "2026-12-08T18:51:00Z"
     },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "NVIDIAフアン氏のCEO復帰、議決権に表れない創業者の影響力と企業統治",
-      "post_url": "https://joho-todai.com/nvidia-founder-ceo-return-governance-impact/",
-      "published": "2026-12-07T20:36:00Z"
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "church and charging",
-      "post_url": "https://write.as/blog-x2600/church-and-charging?pk_campaign=rss-feed",
-      "published": "2026-12-07T20:15:14Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Britain’s Legacy Landline Shutdown Nears, Changing What It Takes to Call During a Power Cut",
-      "post_url": "https://joho-todai.com/en/uk-analog-phone-network-shutdown-power-outage-calls/",
-      "published": "2026-12-07T19:42:00Z"
+      "post_title": "2025年に有線ヘッドホンの売上高が回復、古い技術に人は何を求めるのか",
+      "post_url": "https://joho-todai.com/wired-headphones-sales-recovery-2025/",
+      "published": "2026-12-08T18:51:00Z"
     },
     {
       "blog_title": "JAG’s Workshop",
       "blog_url": "https://jagsworkshop.com/",
       "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "John Shea on the Managerial Careers of Bruce Bochy and Dusty Baker",
-      "post_url": "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/",
-      "published": "2026-12-07T19:36:52Z"
+      "post_title": "‘AOC Is Smarter Than Her Detractors—and Her Fans—May Realize’",
+      "post_url": "https://paulwaldman.substack.com/p/aoc-is-smarter-than-her-detractors",
+      "published": "2026-12-08T18:46:26Z"
     },
     {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "Light the Lights",
-      "post_url": "https://scopique.com/2026/12/07/light-the-lights/",
-      "published": "2026-12-07T19:13:28Z"
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "🔁 Reposted: The web, RSS, and the illusion of control – Manu",
+      "post_url": "https://michaelharley.net/links/2026/12/08/the-web-rss-and-the-illusion-of-control-manu/",
+      "published": "2026-12-08T18:24:07Z"
     },
     {
-      "blog_title": "gRegorLove.com",
-      "blog_url": "https://gregorlove.com",
-      "feed_url": "http://feeds.feedburner.com/gregorlove",
-      "post_title": "Community Care is Revolutionary",
-      "post_url": "https://gregorlove.com/2026/12/community-care-is-revolutionary/",
-      "published": "2026-12-07T19:12:00Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "The most liminal space",
-      "post_url": "https://francescrossley.com/the-most-liminal-space/",
-      "published": "2026-12-07T18:00:00Z"
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Hunting, Spells, and Robots - W49",
-      "post_url": "https://joelchrono.xyz/blog/2026-w49/",
-      "published": "2026-12-07T17:40:00Z"
+      "blog_title": "Sal's Blog",
+      "blog_url": "https://sals.place/",
+      "feed_url": "https://sals.place/feed/",
+      "post_title": "RenderCV",
+      "post_url": "https://sals.place/blog/rendercv/",
+      "published": "2026-12-08T18:15:15Z"
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "No Man’s Sky Sentinel Interceptor Guide (7.15): How to Get a Sentinel Ship",
-      "post_url": "https://gamerofpassion.com/no-mans-sky-sentinel-interceptor/",
-      "published": "2026-12-07T17:00:00Z"
+      "post_title": "Dwarven Realms Best Builds (Season 0: Utter Chaos): Oath Tier List and Sigil Picks",
+      "post_url": "https://gamerofpassion.com/dwarven-realms-best-builds/",
+      "published": "2026-12-08T18:10:55Z"
     },
     {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Crowdfund This!",
-      "post_url": "https://scormey.com/2026/12/07/crowdfund-this/",
-      "published": "2026-12-07T17:00:00Z"
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Zero to Christmas in seven days",
+      "post_url": "https://francescrossley.com/zero-to-christmas-in-seven-days/",
+      "published": "2026-12-08T18:00:00Z"
     },
     {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "Fiecare utilizator de Linux în 2026",
-      "post_url": "https://thinkroot.xyz/galerie/fiecare-utilizator-de-linux-in-2026",
-      "published": "2026-12-07T16:57:00Z"
+      "blog_title": "Another Dayu",
+      "blog_url": "https://anotherdayu.com/",
+      "feed_url": "https://anotherdayu.com/feed/",
+      "post_title": "Tab Theme for Bear Blog",
+      "post_url": "https://anotherdayu.com/tab-bear-blog-theme/",
+      "published": "2026-12-08T17:36:00Z"
     },
     {
-      "blog_title": "A Pixel Nomad",
-      "blog_url": "https://pixelnomad.ca/",
-      "feed_url": "https://pixelnomad.ca/feed/",
-      "post_title": "[WoW] Gold Making – Week 49 (2026)",
-      "post_url": "https://pixelnomad.ca/2026/12/07/wow-gold-making-week-50-2026/",
-      "published": "2026-12-07T16:40:56Z"
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "lol RIP Letterboxd",
-      "post_url": "https://virtualmoose.org/2026/12/07/lol-rip-letterboxd/",
-      "published": "2026-12-07T16:40:48Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "The Mothballing of Control Alt Delve",
-      "post_url": "https://tagn.wordpress.com/2026/12/07/the-mothballing-of-control-alt-delve/",
-      "published": "2026-12-07T16:15:59Z"
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the First Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/08/on-the-first-day-of-giftmas",
+      "published": "2026-12-08T16:33:05Z"
     },
     {
       "blog_title": "Toby Geeks Out",
       "blog_url": "https://tobygeeksout.micro.blog/",
       "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "🎬 Dust Bunny (2025)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/07/dust-bunny.html",
-      "published": "2026-12-07T16:01:09Z"
-    },
-    {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "I Don't Need a Badge to Prove I Wrote This",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/07/i-dont-need-a-badge.html",
-      "published": "2026-12-07T15:31:08Z"
+      "post_title": "One Year with Diabetes",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/08/one-year-with-diabetes.html",
+      "published": "2026-12-08T16:30:41Z"
     },
     {
       "blog_title": "Inventory Full",
       "blog_url": "https://bhagpuss.blogspot.com/",
       "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "It's Luna Time Again",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/its-luna-time-again.html",
-      "published": "2026-12-07T15:24:36Z"
+      "post_title": "May Not Contain Spoilers",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/may-not-contain-spoilers.html",
+      "published": "2026-12-08T16:18:48Z"
     },
     {
-      "blog_title": "Indiecator",
-      "blog_url": "https://indiecator.org/",
-      "feed_url": "https://indiecator.home.blog/feed/",
-      "post_title": "Rogue Drone is a mess (Review)",
-      "post_url": "https://indiecator.org/2026/12/07/rogue-drone-is-a-mess-review/",
-      "published": "2026-12-07T15:05:29Z"
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "The Winter Nexus 2026 Arrives in EVE Online",
+      "post_url": "https://tagn.wordpress.com/2026/12/08/the-winter-nexus-2026-arrives-in-eve-online/",
+      "published": "2026-12-08T16:15:50Z"
     },
     {
-      "blog_title": "Monsterlady's Diary",
-      "blog_url": "https://monsterladysdiary.wordpress.com/",
-      "feed_url": "https://monsterladysdiary.wordpress.com/feed/",
-      "post_title": "Threshing Day – Fly or Die",
-      "post_url": "https://monsterladysdiary.wordpress.com/2026/12/07/threshing-day-fly-or-die/",
-      "published": "2026-12-07T14:59:41Z"
+      "blog_title": "Scopique’s",
+      "blog_url": "https://scopique.com/",
+      "feed_url": "https://scopique.com/feed/",
+      "post_title": "It’s a Process: Designing Lights",
+      "post_url": "https://scopique.com/2026/12/08/its-a-process-designing-lights/",
+      "published": "2026-12-08T15:32:58Z"
+    },
+    {
+      "blog_title": "Musings Over Pints and Coffee",
+      "blog_url": "https://musingsoverpintsandcoffee.wordpress.com",
+      "feed_url": "https://musingsoverpintsandcoffee.wordpress.com/feed/",
+      "post_title": "The Phone Is An Easy Villain",
+      "post_url": "https://musingsoverpintsandcoffee.wordpress.com/2026/12/08/the-phone-is-an-easy-villain/",
+      "published": "2026-12-08T15:27:45Z"
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Rumours (2024) — Politicians after dark",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/08/rumours-2024-politicians-after-dark/",
+      "published": "2026-12-08T13:00:13Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - big corpos ruining everything",
+      "post_url": "https://pretendtypewriter.net/note-big-corpos-ruining-everything/",
+      "published": "2026-12-08T12:08:59Z"
+    },
+    {
+      "blog_title": "The Nosy Gamer",
+      "blog_url": "https://nosygamer.blogspot.com/",
+      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
+      "post_title": "Final Thoughts On Final Fantasy XIV's Cosmic Exploration",
+      "post_url": "https://nosygamer.blogspot.com/2026/12/final-thoughts-on-final-fantasy-xivs.html",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Marshmallow Snowman",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/08/marshmallow-snowman/",
+      "published": "2026-12-08T11:55:52Z"
+    },
+    {
+      "blog_title": "A Pixel Nomad",
+      "blog_url": "https://pixelnomad.ca/",
+      "feed_url": "https://pixelnomad.ca/feed/",
+      "post_title": "[WoW] Better Late than Never?",
+      "post_url": "https://pixelnomad.ca/2026/12/08/wow-better-late-than-never/",
+      "published": "2026-12-08T10:05:06Z"
+    },
+    {
+      "blog_title": "Tobold's Blog",
+      "blog_url": "http://tobolds.blogspot.com/",
+      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
+      "post_title": "A better understanding of large language models",
+      "post_url": "http://tobolds.blogspot.com/2026/12/a-better-understanding-of-large.html",
+      "published": "2026-12-08T08:58:08Z"
     }
   ]
 }
