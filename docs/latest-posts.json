@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-09T22:25:38.383239Z",
+  "generated_at": "2026-12-11T00:09:29.356610Z",
   "feed_count": 360,
-  "successful_feeds": 327,
-  "failed_feeds": 33,
+  "successful_feeds": 328,
+  "failed_feeds": 32,
   "post_count": 20,
   "posts": [
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "A Post about Dave Winer and Scripting.com",
-      "post_url": "https://brennan.day/a-post-about-dave-winer-and-scripting-com/",
-      "published": "2026-12-10T03:00:00Z"
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "currently",
-      "post_url": "https://write.as/blog-x2600/currently?pk_campaign=rss-feed",
-      "published": "2026-12-09T22:16:17Z"
-    },
-    {
-      "blog_title": "World of Matticus",
-      "blog_url": "https://worldofmatticus.com/",
-      "feed_url": "https://worldofmatticus.com/feed/",
-      "post_title": "The One Thing WoW Forever Needs: Cross-Faction Dungeons and Raids",
-      "post_url": "https://worldofmatticus.com/the-one-thing-wow-forever-needs-cross-faction-dungeons-and-raids/",
-      "published": "2026-12-09T22:11:11Z"
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "New York Times Sues SpaceX Over Grok Copyright Infringement",
-      "post_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "published": "2026-12-09T22:10:21Z"
-    },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "ASRock Z790 Pro RSにBIOS 20.03、WiFi版は18.03。今後のCPUへの対応を最適化",
-      "post_url": "https://joho-todai.com/asrock-z790-pro-rs-bios-20-03-wifi-cpu-optimization/",
-      "published": "2026-12-09T22:03:00Z"
+      "post_title": "CVE-2026-105519、Microsoftが実際に悪用されたIIS脆弱性を緊急修正",
+      "post_url": "https://joho-todai.com/cve-2026-105519-microsoft-iis-vulnerability-emergency-fix/",
+      "published": "2026-12-11T00:08:00Z"
     },
     {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "[Lego portrait]",
-      "post_url": "https://jasonjournals.com/posts/2026-12-09-lego-portrait",
-      "published": "2026-12-09T21:13:00Z"
+      "blog_title": "A Day in the Life of Flash",
+      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
+      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
+      "post_title": "Day 7: Jars of Clay (13 Days of Christmas Songs 2026).",
+      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/10/day-7-jars-of-clay-13-days-of-christmas-songs-2026/",
+      "published": "2026-12-10T23:31:57Z"
     },
     {
-      "blog_title": "Pour The Coffee",
-      "blog_url": "https://pourthecoffee.bearblog.dev/",
-      "feed_url": "https://pourthecoffee.bearblog.dev/feed/",
-      "post_title": "The Great Mandela-ing of Tarot",
-      "post_url": "https://pourthecoffee.bearblog.dev/the-great-mandela-ing-of-tarot/",
-      "published": "2026-12-09T21:00:00Z"
-    },
-    {
-      "blog_title": "Nosrednayduj's Blog",
-      "blog_url": "https://nosrednayduj.dreamwidth.org/",
-      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
-      "post_title": "happy holidays",
-      "post_url": "https://nosrednayduj.dreamwidth.org/193527.html",
-      "published": "2026-12-09T20:46:26Z"
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "AIって便利ぃ",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/11/ai/",
+      "published": "2026-12-10T22:23:18Z"
     },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Google’s Gemini Agent Heads for a Global Rollout, With OpenAI Models Planned for Preview",
-      "post_url": "https://joho-todai.com/en/google-gemini-agent-global-expansion-openai-testing/",
-      "published": "2026-12-09T20:43:00Z"
+      "post_title": "Google Translate Engineer Resigns Over Changes to AI Principles on Weapons",
+      "post_url": "https://joho-todai.com/en/google-translate-engineer-resigns-ai-weapons-ethics/",
+      "published": "2026-12-10T22:19:00Z"
     },
     {
-      "blog_title": "LOTRO Players",
-      "blog_url": "https://lotroplayers.com",
-      "feed_url": "http://lotroplayers.com/feed/",
-      "post_title": "RingConn’s Lord of the Rings Smart Ring Brings Middle-earth to Wearable Technology",
-      "post_url": "https://lotroplayers.com/2026/12/09/ringconns-lord-of-the-rings-smart-ring-brings-middle-earth-to-wearable-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ringconns-lord-of-the-rings-smart-ring-brings-middle-earth-to-wearable-technology",
-      "published": "2026-12-09T20:20:41Z"
+      "blog_title": "Fifth Generation Gaming",
+      "blog_url": "https://fifthgengaming.blog/",
+      "feed_url": "https://fifthgengaming.blog/feed/",
+      "post_title": "All Jaguar Games In Order: 1995 (Part 4)",
+      "post_url": "https://fifthgengaming.blog/2026/12/10/all-jaguar-games-in-order-1995-part-4/",
+      "published": "2026-12-10T21:49:19Z"
     },
     {
-      "blog_title": "Divergent Rays' Blog",
-      "blog_url": "https://divergentrays.com/blog/",
-      "feed_url": "https://divergentrays.com/blog/blogfeed.xml",
-      "post_title": "Turquoise Tiaras for December",
-      "post_url": "https://divergentrays.com/blog/posts/2026-12-09-Turquoise-Tiaras-for-December.html",
-      "published": "2026-12-09T20:08:00Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - sherman",
-      "post_url": "https://pretendtypewriter.net/note-sherman/",
-      "published": "2026-12-09T19:53:00Z"
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the Third Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/10/on-the-third-day-of-giftmas",
+      "published": "2026-12-10T20:42:44Z"
     },
     {
       "blog_title": "Inventory Full",
       "blog_url": "https://bhagpuss.blogspot.com/",
       "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "A Visit To The Library",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/a-visit-to-library.html",
-      "published": "2026-12-09T19:27:54Z"
+      "post_title": "Next Stop Val`Zyroth. Going Down!",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/next-stop-valzyroth-going-down.html",
+      "published": "2026-12-10T19:30:22Z"
     },
     {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Cursed by knowledge",
-      "post_url": "https://francescrossley.com/cursed-by-knowledge/",
-      "published": "2026-12-09T18:00:00Z"
-    },
-    {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Re: Rex",
-      "post_url": "https://sals.place/blog/re-rex/",
-      "published": "2026-12-09T17:33:27Z"
-    },
-    {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "AION 2: wymiana związanej Odyle Energy na Kina do 16 grudnia",
-      "post_url": "https://mmolist.com/pl/news/aion-2-9-grudnia-odyle-energy-kina/",
-      "published": "2026-12-09T17:17:11Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Bannerlord Best Trade Routes (War Sails, v1.5.7): Where to Buy and Sell by Region",
-      "post_url": "https://gamerofpassion.com/bannerlord-trade-routes/",
-      "published": "2026-12-09T17:00:00Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "📺📘 Neuromancer: A Show to Watch and a Book to Read",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/09/neuromancer-a-show-to-watch.html",
-      "published": "2026-12-09T16:49:37Z"
+      "blog_title": "Ubergeek Kelly's World",
+      "blog_url": "https://www.kgadams.net/",
+      "feed_url": "https://www.kgadams.net/feed",
+      "post_title": "Measles",
+      "post_url": "https://www.kgadams.net/rants/measles",
+      "published": "2026-12-10T19:02:57Z"
     },
     {
       "blog_title": "The Ancient Gaming Noob",
       "blog_url": "https://tagn.wordpress.com/",
       "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "The EverQuest Legends Rulers of Kunark Expansion has Arrived",
-      "post_url": "https://tagn.wordpress.com/2026/12/09/everquest-legends-rulers-of-kunark-expansion-has-arrived/",
-      "published": "2026-12-09T16:15:53Z"
+      "post_title": "Over the Hill – Meteorites and the Pebble Economy",
+      "post_url": "https://tagn.wordpress.com/2026/12/10/over-the-hill-meteorites-and-the-pebble-economy/",
+      "published": "2026-12-10T18:15:21Z"
     },
     {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Hectic workday, a chill evening",
-      "post_url": "https://joelchrono.xyz/blog/hectic-workday-chill-evening/",
-      "published": "2026-12-09T14:30:00Z"
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Red sky weather lore",
+      "post_url": "https://francescrossley.com/red-sky-weather-lore/",
+      "published": "2026-12-10T18:00:00Z"
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Am I Parenting Okay?",
+      "post_url": "https://jasonjournals.com/posts/am-i-parenting-okay",
+      "published": "2026-12-10T17:57:46Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Divinity Original Sin 2 Armor Sets Tier List: All 4 Sets Ranked and Where to Find Every Piece",
+      "post_url": "https://gamerofpassion.com/dos2-armor-sets/",
+      "published": "2026-12-10T17:00:00Z"
+    },
+    {
+      "blog_title": "Kay Talks Games",
+      "blog_url": "https://kaytalksgames.wordpress.com/",
+      "feed_url": "https://kaytalksgames.wordpress.com/feed/",
+      "post_title": "Fast-Paced Fun in Kirby Air Riders",
+      "post_url": "https://kaytalksgames.wordpress.com/2026/12/10/fast-paced-fun-in-kirby-air-riders/",
+      "published": "2026-12-10T16:47:35Z"
+    },
+    {
+      "blog_title": "The Maker Dad",
+      "blog_url": "https://themakerdad.com/",
+      "feed_url": "https://themakerdad.com/rss/",
+      "post_title": "AI Slop Is Everywhere. I'm Still Making Things",
+      "post_url": "https://themakerdad.com/ai-slop-is-everywhere-im-still-making-things/",
+      "published": "2026-12-10T16:43:13Z"
+    },
+    {
+      "blog_title": "MMO Casual",
+      "blog_url": "http://wowaltaddiction.blogspot.com/",
+      "feed_url": "http://wowaltaddiction.blogspot.com/feeds/posts/default",
+      "post_title": "The Alt Drought Is Over",
+      "post_url": "http://wowaltaddiction.blogspot.com/2026/12/the-alt-drought-is-over.html",
+      "published": "2026-12-10T16:17:38Z"
+    },
+    {
+      "blog_title": "Sal's Blog",
+      "blog_url": "https://sals.place/",
+      "feed_url": "https://sals.place/feed/",
+      "post_title": "Cheers to the curious",
+      "post_url": "https://sals.place/blog/cheers-to-the-curious/",
+      "published": "2026-12-10T16:15:33Z"
+    },
+    {
+      "blog_title": "Home on devz.cl",
+      "blog_url": "https://devz.cl/",
+      "feed_url": "https://devz.cl/index.xml",
+      "post_title": "Clean Code is Dead and We Killed It",
+      "post_url": "https://devz.cl/posts/clean-code-is-dead-and-we-killed-it/",
+      "published": "2026-12-10T15:32:56Z"
+    },
+    {
+      "blog_title": "Portrait of the Man as a...",
+      "blog_url": "https://angrybunnyman.com/",
+      "feed_url": "https://angrybunnyman.com/feed/",
+      "post_title": "Must be time to redesign my theme",
+      "post_url": "https://angrybunnyman.com/must-be-time-to-redesign-my-theme/",
+      "published": "2026-12-10T15:03:06Z"
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "How I Actually Write",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/10/how-i-actually-write.html",
+      "published": "2026-12-10T15:00:00Z"
+    },
+    {
+      "blog_title": "Born for Media",
+      "blog_url": "https://bornformedia.com/",
+      "feed_url": "https://bornformedia.com/feed/",
+      "post_title": "GTA VI is the best Sims game I’ve ever played",
+      "post_url": "https://bornformedia.com/gta-vi-is-the-best-sims-game-ive-ever-played/?utm_source=rss&utm_medium=rss&utm_campaign=gta-vi-is-the-best-sims-game-ive-ever-played",
+      "published": "2026-12-10T14:33:40Z"
     }
   ]
 }
