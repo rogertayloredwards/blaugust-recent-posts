@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-11T00:09:29.356610Z",
+  "generated_at": "2026-12-12T00:29:07.316934Z",
   "feed_count": 360,
-  "successful_feeds": 328,
-  "failed_feeds": 32,
+  "successful_feeds": 331,
+  "failed_feeds": 29,
   "post_count": 20,
   "posts": [
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "CVE-2026-105519、Microsoftが実際に悪用されたIIS脆弱性を緊急修正",
-      "post_url": "https://joho-todai.com/cve-2026-105519-microsoft-iis-vulnerability-emergency-fix/",
-      "published": "2026-12-11T00:08:00Z"
-    },
-    {
-      "blog_title": "A Day in the Life of Flash",
-      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
-      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
-      "post_title": "Day 7: Jars of Clay (13 Days of Christmas Songs 2026).",
-      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/10/day-7-jars-of-clay-13-days-of-christmas-songs-2026/",
-      "published": "2026-12-10T23:31:57Z"
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "AIって便利ぃ",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/11/ai/",
-      "published": "2026-12-10T22:23:18Z"
-    },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Google Translate Engineer Resigns Over Changes to AI Principles on Weapons",
-      "post_url": "https://joho-todai.com/en/google-translate-engineer-resigns-ai-weapons-ethics/",
-      "published": "2026-12-10T22:19:00Z"
+      "post_title": "Tuta Drive Enters Open Beta With Post-Quantum Encrypted Cloud Storage",
+      "post_url": "https://joho-todai.com/en/tuta-drive-quantum-resistant-encryption-public-beta/",
+      "published": "2026-12-12T00:24:00Z"
     },
     {
-      "blog_title": "Fifth Generation Gaming",
-      "blog_url": "https://fifthgengaming.blog/",
-      "feed_url": "https://fifthgengaming.blog/feed/",
-      "post_title": "All Jaguar Games In Order: 1995 (Part 4)",
-      "post_url": "https://fifthgengaming.blog/2026/12/10/all-jaguar-games-in-order-1995-part-4/",
-      "published": "2026-12-10T21:49:19Z"
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "耐量子暗号のクラウドストレージTuta Driveが公開ベータへ",
+      "post_url": "https://joho-todai.com/tuta-drive-quantum-resistant-encryption-public-beta/",
+      "published": "2026-12-12T00:24:00Z"
+    },
+    {
+      "blog_title": "JVT Workshop",
+      "blog_url": "http://josephskyrim.blogspot.com/",
+      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
+      "post_title": "Astral Ascent and Astrea & the Six Sided Oracles",
+      "post_url": "http://josephskyrim.blogspot.com/2026/12/astral-ascent-and-astrea-six-sided.html",
+      "published": "2026-12-12T00:04:53Z"
+    },
+    {
+      "blog_title": "Battle Stance",
+      "blog_url": "https://battlestance.org/",
+      "feed_url": "https://battlestance.org/feed/",
+      "post_title": "Midnight M+ Season 2 and goals",
+      "post_url": "https://battlestance.org/2026/12/12/midnight-m-season-2-and-goals/",
+      "published": "2026-12-11T23:17:54Z"
     },
     {
       "blog_title": "Aywren's Nook",
       "blog_url": "https://www.aywren.com/",
       "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Third Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/10/on-the-third-day-of-giftmas",
-      "published": "2026-12-10T20:42:44Z"
+      "post_title": "On the Fourth Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/11/on-the-fourth-day-of-giftmas",
+      "published": "2026-12-11T22:00:21Z"
     },
     {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Next Stop Val`Zyroth. Going Down!",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/next-stop-valzyroth-going-down.html",
-      "published": "2026-12-10T19:30:22Z"
+      "blog_title": "Alligators and aneurysms!",
+      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
+      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
+      "post_title": "Madeline Miller Still Owns the Myth Retelling Genre: A Review of Mestra",
+      "post_url": "https://alligatorsandaneurysms.wordpress.com/2026/12/11/madeline-miller-still-owns-the-myth-retelling-genre-a-review-of-mestra/",
+      "published": "2026-12-11T21:07:43Z"
     },
     {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Measles",
-      "post_url": "https://www.kgadams.net/rants/measles",
-      "published": "2026-12-10T19:02:57Z"
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "The Meme President (and a Delusional Shower Thought)",
+      "post_url": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
+      "published": "2026-12-11T20:54:34Z"
     },
     {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Over the Hill – Meteorites and the Pebble Economy",
-      "post_url": "https://tagn.wordpress.com/2026/12/10/over-the-hill-meteorites-and-the-pebble-economy/",
-      "published": "2026-12-10T18:15:21Z"
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "Pip the hummingbird’s wild little tongue",
+      "post_url": "https://hollie.eilloh.net/posts/pip-the-hummingbirds-wild-little-tongue",
+      "published": "2026-12-11T19:11:00Z"
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "Path of Exile 2 diventa gratis: orario di uscita, classi e lega della versione 1.0",
+      "post_url": "https://mmolist.com/it/news/path-of-exile-2-free-to-play-launch-1-0-it-6837c5a/",
+      "published": "2026-12-11T19:09:43Z"
     },
     {
       "blog_title": "What the Fran",
       "blog_url": "https://francescrossley.com/",
       "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Red sky weather lore",
-      "post_url": "https://francescrossley.com/red-sky-weather-lore/",
-      "published": "2026-12-10T18:00:00Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Am I Parenting Okay?",
-      "post_url": "https://jasonjournals.com/posts/am-i-parenting-okay",
-      "published": "2026-12-10T17:57:46Z"
+      "post_title": "The web we want is right here",
+      "post_url": "https://francescrossley.com/the-web-we-want-is-right-here/",
+      "published": "2026-12-11T17:30:00Z"
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Divinity Original Sin 2 Armor Sets Tier List: All 4 Sets Ranked and Where to Find Every Piece",
-      "post_url": "https://gamerofpassion.com/dos2-armor-sets/",
-      "published": "2026-12-10T17:00:00Z"
-    },
-    {
-      "blog_title": "Kay Talks Games",
-      "blog_url": "https://kaytalksgames.wordpress.com/",
-      "feed_url": "https://kaytalksgames.wordpress.com/feed/",
-      "post_title": "Fast-Paced Fun in Kirby Air Riders",
-      "post_url": "https://kaytalksgames.wordpress.com/2026/12/10/fast-paced-fun-in-kirby-air-riders/",
-      "published": "2026-12-10T16:47:35Z"
-    },
-    {
-      "blog_title": "The Maker Dad",
-      "blog_url": "https://themakerdad.com/",
-      "feed_url": "https://themakerdad.com/rss/",
-      "post_title": "AI Slop Is Everywhere. I'm Still Making Things",
-      "post_url": "https://themakerdad.com/ai-slop-is-everywhere-im-still-making-things/",
-      "published": "2026-12-10T16:43:13Z"
-    },
-    {
-      "blog_title": "MMO Casual",
-      "blog_url": "http://wowaltaddiction.blogspot.com/",
-      "feed_url": "http://wowaltaddiction.blogspot.com/feeds/posts/default",
-      "post_title": "The Alt Drought Is Over",
-      "post_url": "http://wowaltaddiction.blogspot.com/2026/12/the-alt-drought-is-over.html",
-      "published": "2026-12-10T16:17:38Z"
-    },
-    {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Cheers to the curious",
-      "post_url": "https://sals.place/blog/cheers-to-the-curious/",
-      "published": "2026-12-10T16:15:33Z"
-    },
-    {
-      "blog_title": "Home on devz.cl",
-      "blog_url": "https://devz.cl/",
-      "feed_url": "https://devz.cl/index.xml",
-      "post_title": "Clean Code is Dead and We Killed It",
-      "post_url": "https://devz.cl/posts/clean-code-is-dead-and-we-killed-it/",
-      "published": "2026-12-10T15:32:56Z"
+      "post_title": "Divinity Original Sin 2 Civil Abilities Tier List (Definitive Edition): Every Civil Ranked",
+      "post_url": "https://gamerofpassion.com/dos2-civil-abilities/",
+      "published": "2026-12-11T17:00:00Z"
     },
     {
       "blog_title": "Portrait of the Man as a...",
       "blog_url": "https://angrybunnyman.com/",
       "feed_url": "https://angrybunnyman.com/feed/",
-      "post_title": "Must be time to redesign my theme",
-      "post_url": "https://angrybunnyman.com/must-be-time-to-redesign-my-theme/",
-      "published": "2026-12-10T15:03:06Z"
+      "post_title": "An accessible search for your Bear Blog archive",
+      "post_url": "https://angrybunnyman.com/an-accessible-search-for-your-bear-blog-archive/",
+      "published": "2026-12-11T17:00:00Z"
     },
     {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "How I Actually Write",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/10/how-i-actually-write.html",
-      "published": "2026-12-10T15:00:00Z"
+      "blog_title": "Scormus Fails",
+      "blog_url": "https://scormey.com/",
+      "feed_url": "https://scormey.com/feed/",
+      "post_title": "Why is LOTRO so addictive?",
+      "post_url": "https://scormey.com/2026/12/11/why-is-lotro-so-addictive/",
+      "published": "2026-12-11T17:00:00Z"
     },
     {
-      "blog_title": "Born for Media",
-      "blog_url": "https://bornformedia.com/",
-      "feed_url": "https://bornformedia.com/feed/",
-      "post_title": "GTA VI is the best Sims game I’ve ever played",
-      "post_url": "https://bornformedia.com/gta-vi-is-the-best-sims-game-ive-ever-played/?utm_source=rss&utm_medium=rss&utm_campaign=gta-vi-is-the-best-sims-game-ive-ever-played",
-      "published": "2026-12-10T14:33:40Z"
+      "blog_title": "The Capsule Critic",
+      "blog_url": "https://thecapsulecritic.com/blog/",
+      "feed_url": "https://thecapsulecritic.com/feed/",
+      "post_title": "WE’RE NO ANGELS (1955): The Forgotten Holiday Classic",
+      "post_url": "https://thecapsulecritic.com/2026/12/11/were-no-angels-1955-the-forgotten-holiday-classic/",
+      "published": "2026-12-11T16:53:21Z"
+    },
+    {
+      "blog_title": "The Digital Antiquarian",
+      "blog_url": "https://www.filfre.net/",
+      "feed_url": "https://www.filfre.net/feed/",
+      "post_title": "This Week on The Analog Antiquarian",
+      "post_url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+      "published": "2026-12-11T16:43:50Z"
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "It's Monster Hunter season",
+      "post_url": "https://joelchrono.xyz/blog/monster-hunter-season/",
+      "published": "2026-12-11T16:30:00Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Crimson Vows And Camper Vans",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/crimson-vows-and-camper-vans.html",
+      "published": "2026-12-11T16:19:58Z"
+    },
+    {
+      "blog_title": "Syl's Blog",
+      "blog_url": "https://syls.blog/",
+      "feed_url": "https://syls.blog/feed/",
+      "post_title": "The BDS Movement and Divesting from Microsoft",
+      "post_url": "https://syls.blog/the-bds-movement-and-divesting-from-microsoft/",
+      "published": "2026-12-11T16:19:00Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "WoW Forever – More Sleeping Bags and Some Class Quests",
+      "post_url": "https://tagn.wordpress.com/2026/12/11/wow-forever-more-sleeping-bags-and-some-class-quests/",
+      "published": "2026-12-11T16:15:46Z"
+    },
+    {
+      "blog_title": "Superior Realities",
+      "blog_url": "https://superior-realities.com",
+      "feed_url": "https://superior-realities.com/feed/",
+      "post_title": "Finally Experiencing the World of Avatar (Not That Avatar, the Other One)",
+      "post_url": "https://superior-realities.com/2026/12/11/finally-experiencing-the-world-of-avatar-not-that-avatar-the-other-one/",
+      "published": "2026-12-11T15:00:46Z"
     }
   ]
 }
