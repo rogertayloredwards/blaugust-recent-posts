@@ -1,10 +1,122 @@
 {
-  "generated_at": "2026-12-12T23:05:12.026509Z",
+  "generated_at": "2026-12-13T11:22:54.486416Z",
   "feed_count": 360,
-  "successful_feeds": 327,
-  "failed_feeds": 33,
+  "successful_feeds": 329,
+  "failed_feeds": 31,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Visualize Sound with Melobytes",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/13/visualize-sound-with-melobytes/",
+      "published": "2026-12-13T11:16:39Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Bcachefs v1.40.0 Completes the Filesystem’s Move to Rust",
+      "post_url": "https://joho-todai.com/en/bcachefs-v1-40-0-rust-migration-complete/",
+      "published": "2026-12-13T10:54:00Z"
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Bcachefs v1.40.0、ファイルシステム本体のRust移行を完了",
+      "post_url": "https://joho-todai.com/bcachefs-v1-40-0-rust-migration-complete/",
+      "published": "2026-12-13T10:54:00Z"
+    },
+    {
+      "blog_title": "Parallel Spirals",
+      "blog_url": "https://pradx.in",
+      "feed_url": "https://pradx.in/feed/",
+      "post_title": "Weekly Notes 50/2026",
+      "post_url": "https://pradx.in/2026/12/13/weekly-notes-50-2026/",
+      "published": "2026-12-13T10:25:59Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Inventory Full Advent Calendar 2026 - Day 13",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01291206439.html",
+      "published": "2026-12-13T09:59:36Z"
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "Finders and Keepers 0.0.3: семь дней мира перед войной",
+      "post_url": "https://mmolist.com/ru/news/finders-and-keepers-game-update-v0-0-3-ru-fa01241/",
+      "published": "2026-12-13T09:46:08Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Stellaris Leviathans Guide (4.6): How to Beat Every Guardian, Ranked",
+      "post_url": "https://gamerofpassion.com/stellaris-leviathans/",
+      "published": "2026-12-13T08:00:00Z"
+    },
+    {
+      "blog_title": "ThinkRoot",
+      "blog_url": "https://thinkroot.xyz/",
+      "feed_url": "https://thinkroot.xyz/feed.php",
+      "post_title": "Aaron Swartz și omul anului",
+      "post_url": "https://thinkroot.xyz/jurnal/aaron-swartz-si-omul-anului",
+      "published": "2026-12-13T08:00:00Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Password manager",
+      "post_url": "https://rishidass.net/posts/password-manager",
+      "published": "2026-12-13T07:22:00Z"
+    },
+    {
+      "blog_title": "Karthik Kamalakannan & the Internet",
+      "blog_url": "https://imkarthikk.com/",
+      "feed_url": "https://imkarthikk.com/feed.xml",
+      "post_title": "How to deploy SvelteKit on Cloudflare Pages (and what Cloudflare says now)",
+      "post_url": "https://imkarthikk.com/blog/sveltekit-cloudflare-pages",
+      "published": "2026-12-13T06:30:00Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "#SilentSunday – Kenya Sunset",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/13/silentsunday-kenya-sunset/",
+      "published": "2026-12-13T06:00:33Z"
+    },
+    {
+      "blog_title": "Sal's Blog",
+      "blog_url": "https://sals.place/",
+      "feed_url": "https://sals.place/feed/",
+      "post_title": "Font waffling",
+      "post_url": "https://sals.place/blog/font-waffling/",
+      "published": "2026-12-13T05:37:56Z"
+    },
+    {
+      "blog_title": "Kelson Vibber: New Posts",
+      "blog_url": "https://kvibber.com/",
+      "feed_url": "https://kvibber.com/feed.xml",
+      "post_title": "Mosaic of the Pharaohs (game review)",
+      "post_url": "https://kvibber.com/reviews/games/mosaic-pharaohs/",
+      "published": "2026-12-13T05:16:14Z"
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "The Good Daughter (2026) — ⭐⭐⭐½ (3.5/5)",
+      "post_url": "https://michaelharley.net/watching/2026/12/12/the-good-daughter-s1/",
+      "published": "2026-12-13T03:27:00Z"
+    },
     {
       "blog_title": "Brennan Day",
       "blog_url": "https://brennan.day/",
@@ -14,12 +126,28 @@
       "published": "2026-12-13T03:00:00Z"
     },
     {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Microsoft 365のサインイン障害OP1589375が復旧、再サインインが必要な場合も",
-      "post_url": "https://joho-todai.com/microsoft-365-signin-outage-op1589375-resolved/",
-      "published": "2026-12-12T22:57:49Z"
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "My five sons are into those fancy expensive...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-12-my-five-sons-are",
+      "published": "2026-12-13T02:51:26Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - last christmas",
+      "post_url": "https://pretendtypewriter.net/note-last-christmas/",
+      "published": "2026-12-13T00:40:08Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "‘Nvidia’s Accounting Contains Flashing-Red Warnings’",
+      "post_url": "https://prospect.org/2026/12/10/nvidias-accounting-contains-flashing-red-warnings/",
+      "published": "2026-12-13T00:05:57Z"
     },
     {
       "blog_title": "A Day in the Life of Flash",
@@ -36,134 +164,6 @@
       "post_title": "On the Fifth Day of Giftmas",
       "post_url": "https://aywren.com/2026/12/12/on-the-fifth-day-of-giftmas",
       "published": "2026-12-12T22:26:50Z"
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "A Bug in GitHub Sponsors Led to Massive Underpayments to Maintainers",
-      "post_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "published": "2026-12-12T21:19:10Z"
-    },
-    {
-      "blog_title": "In Another Place",
-      "blog_url": "https://www.ivyrun.com/inanotherplace",
-      "feed_url": "https://www.ivyrun.com/inanotherplace/?feed=rss2",
-      "post_title": "Thank a Teacher",
-      "post_url": "https://www.ivyrun.com/inanotherplace/?p=2954",
-      "published": "2026-12-12T20:09:36Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Cyberattack on LOT Polish Airlines’ Complaints Contractor Exposes Some Data",
-      "post_url": "https://joho-todai.com/en/lot-polish-airline-complaint-handler-cyberattack-data-breach/",
-      "published": "2026-12-12T20:09:00Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Battle Brothers Best Builds (v1.5.2): 12 Builds Ranked With Perks, Weapons and Backgrounds",
-      "post_url": "https://gamerofpassion.com/battle-brothers-builds/",
-      "published": "2026-12-12T19:49:48Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "[Happy Caturday.]",
-      "post_url": "https://jasonjournals.com/posts/2026-12-12-happy-caturday",
-      "published": "2026-12-12T19:12:17Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Discord Again Attempts to Sum Up my year with the 2026 Checkpoint",
-      "post_url": "https://tagn.wordpress.com/2026/12/12/discord-again-attempts-to-sum-up-my-year-with-a-checkpoint/",
-      "published": "2026-12-12T16:15:00Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Winter in Focus, Day 5: Flannel ❄️",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/12/winter-in-focus-day-flannel.html",
-      "published": "2026-12-12T16:06:28Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Charting our own little webs",
-      "post_url": "https://francescrossley.com/charting-our-own-little-webs/",
-      "published": "2026-12-12T16:00:00Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Yankee Candle",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/12/yankee-candle/",
-      "published": "2026-12-12T15:13:51Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Raising A Cap For EverQuest II",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/raising-cap-for-everquest-ii.html",
-      "published": "2026-12-12T15:02:08Z"
-    },
-    {
-      "blog_title": "Lost Letters",
-      "blog_url": "https://lostletters.neocities.org/",
-      "feed_url": "https://lostletters.neocities.org/feed.xml",
-      "post_title": "2027 Goals",
-      "post_url": "https://lostletters.neocities.org/2026/12/12/2027-goals.html",
-      "published": "2026-12-12T14:27:00Z"
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "(Loading...)...",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1312",
-      "published": "2026-12-12T13:36:26Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Six ’90s movies with genuinely good CGI",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/12/six-90s-movies-with-genuinely-good-cgi/",
-      "published": "2026-12-12T13:00:50Z"
-    },
-    {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "AION 2 разъясняет санкции за RMT и будущие ограничения доступа",
-      "post_url": "https://mmolist.com/ru/news/aion-2-notice-important-update-on-strengthened-rmt-enforce-ru-787b074/",
-      "published": "2026-12-12T12:09:07Z"
-    },
-    {
-      "blog_title": "Monsterlady's Diary",
-      "blog_url": "https://monsterladysdiary.wordpress.com/",
-      "feed_url": "https://monsterladysdiary.wordpress.com/feed/",
-      "post_title": "Escaping the Jiralhanae Prison – Fly on the Wall",
-      "post_url": "https://monsterladysdiary.wordpress.com/2026/12/12/escaping-the-jiralhanae-prison-fly-on-the-wall/",
-      "published": "2026-12-12T11:56:36Z"
-    },
-    {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "O săptămână plină: Lanruj, Ratres și o grămadă de situri",
-      "post_url": "https://thinkroot.xyz/jurnal/o-saptamana-plina-lanruj-ratres-si-o-gramada-de-situri",
-      "published": "2026-12-12T11:12:00Z"
     }
   ]
 }
