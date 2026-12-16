@@ -1,191 +1,191 @@
 {
-  "generated_at": "2026-12-15T03:36:16.850155Z",
-  "source_generated_at": "2026-12-15T03:35:37.806290Z",
+  "generated_at": "2026-12-16T02:56:53.334356Z",
+  "source_generated_at": "2026-12-16T02:56:16.744468Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 18,
+  "summary_count": 19,
   "posts": [
     {
-      "blog_title": "The Works of Egan",
-      "blog_url": "https://theworksofegan.net/",
-      "feed_url": "https://theworksofegan.net/feed.xml",
-      "post_title": "What Else Is On? December 14th, 2026",
-      "post_url": "https://theworksofegan.net/posts/2026-12-14-what-else-is-on-december-14th-2026/",
-      "published": "2026-12-15T03:18:00Z",
-      "summary": "A December 2026 roundup celebrates one year of uninterrupted posts, sharing holiday media, essays, games, unusual websites, technology commentary, and assorted internet discoveries."
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "What Moral Contracts Are We Signing? On Slave Labour and Breakfast",
+      "post_url": "https://brennan.day/what-moral-contracts-are-we-signing-on-slave-labour-and-breakfast/",
+      "published": "2026-12-16T03:00:00Z",
+      "summary": "Brennan Day examines moral responsibility for exploitative production, distinguishing collective political accountability from personal guilt, consumer shame, and individualised solutions."
     },
     {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "米国40州で2026年に181件のAI関連法が成立。トランプ政権は全国共通基準を提案",
-      "post_url": "https://joho-todai.com/ai-laws-181-states-2026-trump-national-standards/",
-      "published": "2026-12-15T03:15:00Z",
-      "summary": null
-    },
-    {
-      "blog_title": "Indiecator",
-      "blog_url": "https://indiecator.org/",
-      "feed_url": "https://indiecator.home.blog/feed/",
-      "post_title": "Dressmaker is rich in detail without being tedious, and I love it (Review)",
-      "post_url": "https://indiecator.org/2026/12/15/dressmaker-review/",
-      "published": "2026-12-15T02:47:39Z",
-      "summary": "Dressmaker combines a relaxed shop simulation with detailed dress design, customer requests, crafting mechanics, accessibility options, and a narrative set in Twillford."
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "a hobby, a niche",
-      "post_url": "https://write.as/blog-x2600/a-hobby-of-niche?pk_campaign=rss-feed",
-      "published": "2026-12-15T02:28:42Z",
-      "summary": "The writer describes exploring Commodore 64 knowledge, hardware models, kernel behavior, modifications, Commodore BASIC, and hand-coded games as a niche hobby."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Global Streaming Subscription Revenue Set to Overtake Pay TV for the First Time in 2026",
-      "post_url": "https://joho-todai.com/en/streaming-subscriptions-revenue-surpass-pay-tv-2026/",
-      "published": "2026-12-15T01:30:00Z",
-      "summary": "Ampere Analysis forecasts global streaming subscription revenue will surpass traditional pay TV in 2026, driven largely by cheaper ad-supported plans and household growth."
-    },
-    {
-      "blog_title": "#デザイン 記事まとめ",
-      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
-      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
-      "post_title": "🖨️ 印刷物づくり、どこまでAIに任せられる？",
-      "post_url": "https://note.com/niccy/n/n2cb21767b83a",
-      "published": "2026-12-15T00:38:25Z",
-      "summary": null
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "Three Games I Don't Recommend",
-      "post_url": "http://josephskyrim.blogspot.com/2026/12/three-games-i-dont-recommend.html",
-      "published": "2026-12-15T00:21:55Z",
-      "summary": "JVT Workshop reviews No Mouth and I Must Scream, Home, and Bread and Fred, criticizing their puzzles, transitions, security warning, and frustrating mechanics."
-    },
-    {
-      "blog_title": "A Day in the Life of Flash",
-      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
-      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
-      "post_title": "Day 11: Mandisa (13 Days of Christmas Songs 2026).",
-      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/15/day-11-mandisa-13-days-of-christmas-songs-2026/",
-      "published": "2026-12-15T00:20:35Z",
-      "summary": "Day 11 features Mandisa’s Christmas album It’s Christmas, highlighting “Somebody’s Angel” and “Little Drummer Boy” alongside biographical details and reflections on her legacy."
-    },
-    {
-      "blog_title": "In An Age",
-      "blog_url": "https://inanage.com/",
-      "feed_url": "http://inanage.com/feed/",
-      "post_title": "Stress Loops",
-      "post_url": "https://inanage.com/2026/12/14/stress-loops/",
-      "published": "2026-12-15T00:11:40Z",
-      "summary": "A car owner describes spiraling research and stress over repairing an aging vehicle or choosing among electric, hybrid, SUV, and dealership options."
-    },
-    {
-      "blog_title": "A Pixel Nomad",
-      "blog_url": "https://pixelnomad.ca/",
-      "feed_url": "https://pixelnomad.ca/feed/",
-      "post_title": "[WoW] Gold Making Week 50 (2026)",
-      "post_url": "https://pixelnomad.ca/2026/12/14/wow-gold-making-week-50-2026-2/",
-      "published": "2026-12-14T22:46:15Z",
-      "summary": "A World of Warcraft player reports earning 4.4 million gold in week 50, mainly from pet sales and some transmog, while resuming daily auction postings."
-    },
-    {
-      "blog_title": "Going Commando",
-      "blog_url": "https://swtorcommando.blogspot.com/",
-      "feed_url": "http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "The Last Week of LotS",
-      "post_url": "https://swtorcommando.blogspot.com/2026/12/the-last-week-of-lots.html",
-      "published": "2026-12-14T21:31:14Z",
-      "summary": "The post recounts final Legacy of the Sith preparations, completing Hidden Chain achievements across servers, managing inactive alts, and anticipating Masters of the Force."
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Seventh Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/14/on-the-seventh-day-of-giftmas",
-      "published": "2026-12-14T21:19:11Z",
-      "summary": "Aywren describes Spriggan the cat helping reveal a Giftmas present: a bottle of green, fast-drying fountain-pen ink chosen to expand beyond blue shades."
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "🎬 Hot Spot (2026)",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/15/hot-spot.html",
+      "published": "2026-12-16T02:33:28Z",
+      "summary": "Agnieszka Smoczyńska’s Hot Spot follows a private eye investigating murder in an A.I.-ruled near future while uncovering rebels and a destabilizing mystery about his identity."
     },
     {
       "blog_title": "JAG’s Workshop",
       "blog_url": "https://jagsworkshop.com/",
       "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "404 Media’s Jason Koebler Takes Issue with Time’s Person of the Year",
-      "post_url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-      "published": "2026-12-14T20:44:27Z",
-      "summary": "Jason Koebler criticizes TIME’s selection of Anthropic CEO Dario Amodei as Person of the Year, citing lawsuits alleging his authorization of pirated training data."
+      "post_title": "‘In Loving Memory of Sir Patrick Stewart’",
+      "post_url": "https://youtu.be/DA6n5sc-V_w",
+      "published": "2026-12-16T02:31:20Z",
+      "summary": "Marvel pays tribute to Sir Patrick Stewart with the words, “With love and gratitude, Your students.”"
     },
     {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "Just another face",
-      "post_url": "https://wrywriter.ca/posts/just-another-face",
-      "published": "2026-12-14T20:03:00Z",
-      "summary": "A woman reflects on her unremarkable appearance, its occasional usefulness for anonymity, and the everyday frustrations and acceptance accompanying an average face."
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the Eighth Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/15/on-the-eighth-day-of-giftmas",
+      "published": "2026-12-16T01:10:47Z",
+      "summary": "Aywren opens a large blue Giftmas present containing a replacement gray floor mat for her living-room computer chair, while explaining her cat-deterrent setup."
     },
     {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "Harababură la serviciu - dar nu este prima dată :)",
-      "post_url": "https://thinkroot.xyz/jurnal/harababura-la-serviciu-dar-nu-este-prima-data",
-      "published": "2026-12-14T20:02:00Z",
-      "summary": "A workplace scheduling mix-up sends an employee from location Y to urgent duties at X, prompting misplaced blame before tensions subside without explicit apologies."
+      "blog_title": "A Day in the Life of Flash",
+      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
+      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
+      "post_title": "Day 12: TobyMac (13 Days of Christmas Songs 2026).",
+      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/16/day-12-tobymac-13-days-of-christmas-songs-2026/",
+      "published": "2026-12-16T00:32:46Z",
+      "summary": "Day 12 features TobyMac’s Christmas songs “Bring On The Holidays” and “Can’t Wait for Christmas,” alongside biographical details about his career and DC Talk."
     },
     {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Rebel internet",
-      "post_url": "https://sals.place/blog/rebel-internet/",
-      "published": "2026-12-14T19:48:06Z",
-      "summary": "Sal’s Blog considers Cal Newport’s critique of AI-generated social-media content and envisions niche, subscription-based, human-verified communities replacing attention-driven platforms."
+      "blog_title": "コーポ雪原",
+      "blog_url": "https://coop-setsugen.com/",
+      "feed_url": "https://coop-setsugen.com/feed.xml",
+      "post_title": "ブログを読んでいる",
+      "post_url": "https://coop-setsugen.com/essay/2026/12/16/",
+      "published": "2026-12-16T00:00:00Z",
+      "summary": "The writer contrasts social media with personal websites before introducing numerous independent blogs, their distinctive styles, and the pleasure of reading personal writing."
     },
     {
-      "blog_title": "Posts and notes from Nick Simson",
-      "blog_url": "https://www.nicksimson.com/",
-      "feed_url": "https://www.nicksimson.com/feed.xml",
-      "post_title": "Dedicember",
-      "post_url": "https://www.nicksimson.com//posts/2026-dedicember.html",
-      "published": "2026-12-14T19:41:53Z",
-      "summary": "Nick Simson’s Dedicember tribute celebrates Ty Finck’s fonts, web experiments, design writing, and advice on beginning type design, while highlighting their shared Upstate New York connection."
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Free Linux PDF Editor Word-Sys v1.13.0 Adds Japanese Support and Expands Direct Editing",
+      "post_url": "https://joho-todai.com/en/word-sys-pdf-editor-v1-13-0-japanese-editing/",
+      "published": "2026-12-15T23:48:00Z",
+      "summary": "word-sys PDF Editor v1.13.0 expands direct PDF text editing, adds Japanese interface and OCR support, improves navigation, comparisons, page operations, and large-document performance."
     },
     {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Silver Palace - Very First Impressions",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/silver-palace-very-first-impressions.html",
-      "published": "2026-12-14T19:33:57Z",
-      "summary": "Silver Palace’s opening combines a surprising protagonist, spoiler-sensitive narrative, investigation, traversal sequences, spectacular environments, and potentially complex combat with selectable difficulty."
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Linux向け無料PDF編集ソフト「word-sys PDF Editor」v1.13.0公開、日本語対応と直接編集機能を強化",
+      "post_url": "https://joho-todai.com/word-sys-pdf-editor-v1-13-0-japanese-editing/",
+      "published": "2026-12-15T23:48:00Z",
+      "summary": null
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Some nice songs on this album I discovered...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-15-apple-music-embed-some",
+      "published": "2026-12-15T22:43:49Z",
+      "summary": "Jason Journals highlights several songs from an album discovered a few months earlier, with an embedded Apple Music player."
     },
     {
       "blog_title": "Joelchrono's blog",
       "blog_url": "https://joelchrono.xyz/",
       "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "More monster hunting, Christmas bonus, and books! - W50",
-      "post_url": "https://joelchrono.xyz/blog/2026-w50/",
-      "published": "2026-12-14T18:00:00Z",
-      "summary": "Joelchrono’s weeknotes cover Monster Hunter gaming, purchases, church activities, reading and manga, device troubles, television, and personal observations from December 8–14, 2026."
+      "post_title": "Blood Over Bright Haven",
+      "post_url": "https://joelchrono.xyz/blog/blood-over-bright-haven/",
+      "published": "2026-12-15T22:00:00Z",
+      "summary": "Joelchrono reviews M.L. Wang’s Blood Over Bright Haven, a dark fantasy about magic, sexism, disease, colonial inequality, and Sciona Freynan’s transformative partnership with Thomil."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Palworld 1.1 Side by Side: How to Recruit Every Tower Boss and Everything New",
+      "post_url": "https://gamerofpassion.com/palworld-side-by-side-update/",
+      "published": "2026-12-15T20:49:10Z",
+      "summary": "Palworld 1.1 adds recruit missions for Tower Bosses, a late-game egg, Extreme difficulty, 22 Pal skins, and numerous base and quality-of-life changes."
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Silver Palace - More First impressions : Are You Here For The Interview?",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/silver-palace-more-first-impressions.html",
+      "published": "2026-12-15T20:32:20Z",
+      "summary": "Silver Palace impressions cover performance, gacha-game competition, city exploration, and an entertaining quest involving Detective Floradelle interviewing unconventional assistant candidates."
     },
     {
       "blog_title": "What the Fran",
       "blog_url": "https://francescrossley.com/",
       "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Squirrel business",
-      "post_url": "https://francescrossley.com/squirrel-business/",
-      "published": "2026-12-14T18:00:00Z",
-      "summary": "A humorous catalogue portrays garden squirrels’ acrobatics, theft, sabotage, noise, and trespassing as relentless jobs disrupting plants, wildlife, and household peace."
+      "post_title": "Actual aunting: Small children edition",
+      "post_url": "https://francescrossley.com/actual-aunting-small-children-edition/",
+      "published": "2026-12-15T19:00:00Z",
+      "summary": "Practical guidance on active aunting emphasizes respecting children’s autonomy, supporting parents, choosing battles, modelling empathy, and enthusiastically joining their interests and play."
+    },
+    {
+      "blog_title": "Dragonchasers",
+      "blog_url": "https://dragonchasers.com/",
+      "feed_url": "http://dragonchasers.com/feed/",
+      "post_title": "Atelier Ryza DX ends on a low note",
+      "post_url": "https://dragonchasers.com/2026/12/15/atelier-ryza-dx-ends-on-a-low-note/",
+      "published": "2026-12-15T17:13:42Z",
+      "summary": "A player reviews Atelier Ryza DX, praising its characters and crafting concept while criticizing inventory management, combat, difficulty spikes, and opaque recipe progression."
+    },
+    {
+      "blog_title": "Sal's Blog",
+      "blog_url": "https://sals.place/",
+      "feed_url": "https://sals.place/feed/",
+      "post_title": "Moved homelab to macOS and then back to Linux",
+      "post_url": "https://sals.place/blog/moved-homelab-to-macos-and-then-back-to-linux/",
+      "published": "2026-12-15T17:01:54Z",
+      "summary": "Sal moved self-hosted services from a Dell OptiPlex running Linux to a Mac mini, then returned container workloads to Linux because Orbstack consumed substantial memory."
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "FONDUE WITH FRIENDS",
+      "post_url": "https://pretendtypewriter.net/fondue-with-friends/",
+      "published": "2026-12-15T16:45:00Z",
+      "summary": "A skeptical diner revisits Swiss fondue at friends K&J’s gathering, discovering that convivial company, kirsch, varied accompaniments, and burnt cheese improve the experience."
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "Reviewing my 2026 Predictions",
+      "post_url": "https://tagn.wordpress.com/2026/12/15/reviewing-my-2026-predictions/",
+      "published": "2026-12-15T16:15:37Z",
+      "summary": "The piece reviews 2026 predictions about EA, Microsoft layoffs, World of Warcraft, Blizzard releases, pirate-server lawsuits, Daybreak, and H1Z1."
+    },
+    {
+      "blog_title": "BurgeonLab",
+      "blog_url": "https://burgeonlab.com/",
+      "feed_url": "https://burgeonlab.com/all/feed.xml",
+      "post_title": "Early Xmas Present",
+      "post_url": "https://burgeonlab.com/notes/2026/1215-2305/",
+      "published": "2026-12-15T15:05:49Z",
+      "summary": "BurgeonLab’s holiday reflection celebrates James G’s appreciation through Robert Birming’s Dedicember challenge, highlighting friendship, IndieWeb connections, specialty coffee, and online collaboration."
+    },
+    {
+      "blog_title": "Leekscosycorner",
+      "blog_url": "https://leekscosycorner.com/",
+      "feed_url": "https://leekscosycorner.com/feed/",
+      "post_title": "Sandcastle Review: A Cosy Beach Sandbox of Relaxing Chaos",
+      "post_url": "https://leekscosycorner.com/2026/12/15/sandcastle-review/",
+      "published": "2026-12-15T15:02:00Z",
+      "summary": "Sandcastle is a relaxing physics-based sandbox where players build, decorate, and explore seaside creations shaped by waves, water, collectibles, and toy boats."
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "What’s in a name?",
+      "post_url": "https://wrywriter.ca/posts/whats-in-a-name",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "Alexandra answers six questions about her name, including spelling difficulties, a past name change, preferred form, absent middle name, and nicknames."
     }
   ]
 }
