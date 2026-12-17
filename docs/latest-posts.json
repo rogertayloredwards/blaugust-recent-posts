@@ -1,10 +1,114 @@
 {
-  "generated_at": "2026-12-16T17:57:09.792838Z",
+  "generated_at": "2026-12-17T00:56:17.587617Z",
   "feed_count": 360,
-  "successful_feeds": 328,
-  "failed_feeds": 32,
+  "successful_feeds": 329,
+  "failed_feeds": 31,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "従来版Outlook for Windows、サポートを少なくとも2035年まで延長",
+      "post_url": "https://joho-todai.com/outlook-windows-support-extended-2035/",
+      "published": "2026-12-17T00:02:00Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Four U.S. States Sue Major AI Companies to Halt Training and Release of New High-Risk AI Until Its Safety Is Demonstrated",
+      "post_url": "https://joho-todai.com/en/us-states-sue-major-ai-companies-halt-high-risk-ai/",
+      "published": "2026-12-16T23:02:00Z"
+    },
+    {
+      "blog_title": "Cotswold Diary",
+      "blog_url": "https://diary.uncountable.uk/",
+      "feed_url": "https://diary.uncountable.uk/feed/",
+      "post_title": "Christmas at Budge Hill",
+      "post_url": "https://diary.uncountable.uk/2026/12/christmas-at-budge-hill/",
+      "published": "2026-12-16T22:52:48Z"
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "好きに条件なんてないし意味不明に終わる",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/17/conditions-for-love/",
+      "published": "2026-12-16T22:42:39Z"
+    },
+    {
+      "blog_title": "Battle Stance",
+      "blog_url": "https://battlestance.org/",
+      "feed_url": "https://battlestance.org/feed/",
+      "post_title": "More Forever",
+      "post_url": "https://battlestance.org/2026/12/16/more-forever/",
+      "published": "2026-12-16T22:14:38Z"
+    },
+    {
+      "blog_title": "In Another Place",
+      "blog_url": "https://www.ivyrun.com/inanotherplace",
+      "feed_url": "https://www.ivyrun.com/inanotherplace/?feed=rss2",
+      "post_title": "Learning to Paint",
+      "post_url": "https://www.ivyrun.com/inanotherplace/?p=2960",
+      "published": "2026-12-16T20:48:46Z"
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "This is cool...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-16-this-is-cool-the",
+      "published": "2026-12-16T20:09:00Z"
+    },
+    {
+      "blog_title": "Musings Over Pints and Coffee",
+      "blog_url": "https://musingsoverpintsandcoffee.wordpress.com",
+      "feed_url": "https://musingsoverpintsandcoffee.wordpress.com/feed/",
+      "post_title": "Lifting With An App For A Coach",
+      "post_url": "https://musingsoverpintsandcoffee.wordpress.com/2026/12/16/lifting-with-an-app-for-a-coach/",
+      "published": "2026-12-16T19:36:24Z"
+    },
+    {
+      "blog_title": "Dragonchasers",
+      "blog_url": "https://dragonchasers.com/",
+      "feed_url": "http://dragonchasers.com/feed/",
+      "post_title": "Silver Palace weighed, measured, and found wanting.",
+      "post_url": "https://dragonchasers.com/2026/12/16/silver-palace-weighed-measured-and-found-wanting/",
+      "published": "2026-12-16T19:03:46Z"
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "The Thinking Happens on the Reread",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/16/the-thinking-happens-on-the.html",
+      "published": "2026-12-16T18:44:32Z"
+    },
+    {
+      "blog_title": "A Day in the Life of Flash",
+      "blog_url": "https://adayinthelifeofflash.wordpress.com/",
+      "feed_url": "https://adayinthelifeofflash.wordpress.com/feed/",
+      "post_title": "Day 13: Plus One (13 Days of Christmas Songs 2026).",
+      "post_url": "https://adayinthelifeofflash.wordpress.com/2026/12/16/day-13-plus-one-13-days-of-christmas-songs-2026/",
+      "published": "2026-12-16T18:15:20Z"
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "First time at the library",
+      "post_url": "https://joelchrono.xyz/blog/first-time-at-the-library/",
+      "published": "2026-12-16T18:00:00Z"
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Trolls in the fog",
+      "post_url": "https://francescrossley.com/trolls-in-the-fog/",
+      "published": "2026-12-16T18:00:00Z"
+    },
     {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
@@ -12,6 +116,14 @@
       "post_title": "note - fortune cookie",
       "post_url": "https://pretendtypewriter.net/note-fortune-cookie/",
       "published": "2026-12-16T17:52:08Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "Over the Hill and Navigating the Aures Mountains",
+      "post_url": "https://tagn.wordpress.com/2026/12/16/over-the-hill-and-navigating-the-aures-mountains/",
+      "published": "2026-12-16T17:15:29Z"
     },
     {
       "blog_title": "Inventory Full",
@@ -30,36 +142,12 @@
       "published": "2026-12-16T17:00:00Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Windows 11 Preview Adds NtBasic and TrustedApp Subsystem Types, With Just 29 System Calls for NtBasic",
-      "post_url": "https://joho-todai.com/en/windows-11-ntbasic-trustedapp-29-system-calls/",
-      "published": "2026-12-16T16:07:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Windows 11試験版に新サブシステムNtBasicとTrustedApp、NtBasicのシステムコールは29種類",
-      "post_url": "https://joho-todai.com/windows-11-ntbasic-trustedapp-29-system-calls/",
-      "published": "2026-12-16T16:07:00Z"
-    },
-    {
       "blog_title": "Going Commando",
       "blog_url": "https://swtorcommando.blogspot.com/",
       "feed_url": "http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss",
       "post_title": "First Impressions of Masters of the Force",
       "post_url": "https://swtorcommando.blogspot.com/2026/12/first-impressions-of-masters-of-force.html",
       "published": "2026-12-16T15:40:56Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "The GoG.com Winter Sale is on for 2026",
-      "post_url": "https://tagn.wordpress.com/2026/12/16/the-gog-com-winter-sale-is-on-for-2026/",
-      "published": "2026-12-16T15:15:57Z"
     },
     {
       "blog_title": "Wry Writer",
@@ -76,94 +164,6 @@
       "post_title": "DokeV’s New Gameplay Trailer Has Me Hyped for Its 2028 Launch",
       "post_url": "https://leekscosycorner.com/2026/12/16/dokevs-gameplay-trailer/",
       "published": "2026-12-16T15:11:16Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Don’t Add macOS To The iPad",
-      "post_url": "https://jasonjournals.com/posts/dont-add-macos-to-the-ipad",
-      "published": "2026-12-16T15:00:00Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Winter in Focus, Day 9: Spices",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/16/winter-in-focus-day-spices.html",
-      "published": "2026-12-16T14:45:00Z"
-    },
-    {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "Game Master 2.0",
-      "post_url": "https://scopique.com/2026/12/16/game-master-2-0/",
-      "published": "2026-12-16T14:39:13Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "A Castle for Christmas (2021) — And all I got was a leaky snow globe",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/16/a-castle-for-christmas-2021-and-all-i-got-was-a-leaky-snow-globe/",
-      "published": "2026-12-16T13:00:17Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Origami letter",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/16/origami-letter/",
-      "published": "2026-12-16T12:16:39Z"
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "No.1314",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1314",
-      "published": "2026-12-16T11:48:01Z"
-    },
-    {
-      "blog_title": "ThinkRoot",
-      "blog_url": "https://thinkroot.xyz/",
-      "feed_url": "https://thinkroot.xyz/feed.php",
-      "post_title": "Conturi de Discord furate și giveaway-uri false cu MrBeast",
-      "post_url": "https://thinkroot.xyz/jurnal/conturi-de-discord-furate-si-giveaway-uri-false-cu-mrbeast",
-      "published": "2026-12-16T10:54:00Z"
-    },
-    {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "Aion 2: تقويم هدايا العطلات والمكافآت اليومية وطريقة استلامها",
-      "post_url": "https://mmolist.com/ar/news/aion-2-event-holiday-advent-calendar-ar-fc0bf55/",
-      "published": "2026-12-16T10:10:41Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Do the work",
-      "post_url": "https://rishidass.net/posts/do-the-work",
-      "published": "2026-12-16T06:40:00Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "No more energy",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/16/no-more-energy/",
-      "published": "2026-12-16T06:00:34Z"
-    },
-    {
-      "blog_title": "Blog - 鳥啼く頃に",
-      "blog_url": "https://torinakukoroni.blog.fc2.com/",
-      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
-      "post_title": "2026年に買って良かったもの【百均以外編】",
-      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-426.html",
-      "published": "2026-12-16T05:29:19Z"
     }
   ]
 }
