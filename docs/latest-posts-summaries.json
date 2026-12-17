@@ -1,29 +1,182 @@
 {
-  "generated_at": "2026-12-17T14:20:57.518560Z",
-  "source_generated_at": "2026-12-17T14:20:28.932827Z",
+  "generated_at": "2026-12-17T22:48:37.334328Z",
+  "source_generated_at": "2026-12-17T22:48:12.164967Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 18,
+  "summary_count": 19,
   "posts": [
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "ASUS ROG Strix RTX 5070 Ti Standard Edition Reaches Dospara on December 18 for About ¥301,800",
-      "post_url": "https://joho-todai.com/en/asus-rog-strix-rtx-5070-ti-dospara-december-18-301800-yen/",
-      "published": "2026-12-17T14:11:00Z",
-      "summary": "ASUS’s ROG Strix RTX 5070 Ti Standard Edition arrives at Dospara on December 18 for about ¥301,800, offering lower clocks than the OC Edition."
+      "post_title": "ESET Finds Two New Android and iOS Malware Strains Distributed Through a Fake Investment Service",
+      "post_url": "https://joho-todai.com/en/eset-discovers-android-ios-malware-fake-investment-service/",
+      "published": "2026-12-17T22:23:00Z",
+      "summary": "ESET reports that Android malware GhostBroker and iOS malware DarkSwordBroker were distributed through the fraudulent AuroraEx investment service, targeting devices and financial data."
     },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "ASUS ROG Strix RTX 5070 Tiの通常版がドスパラ専売で12月18日発売、税込30万1800円前後",
-      "post_url": "https://joho-todai.com/asus-rog-strix-rtx-5070-ti-dospara-december-18-301800-yen/",
-      "published": "2026-12-17T14:11:00Z",
+      "post_title": "偽の投資サービスで配布されたAndroid・iOS向け新種マルウェア2種をESETが発見",
+      "post_url": "https://joho-todai.com/eset-discovers-android-ios-malware-fake-investment-service/",
+      "published": "2026-12-17T22:23:00Z",
       "summary": null
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - Mont blancs",
+      "post_url": "https://pretendtypewriter.net/note-mont-blancs/",
+      "published": "2026-12-17T21:52:31Z",
+      "summary": "A brief note records an afternoon pick-me-up at a favorite café, with the time 16:52 repeated three times."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "‘Wonder’ Mosaic by Paul Turner Seeks a New Home After Six Years in Infinite Loop",
+      "post_url": "https://wondermosaic.com/",
+      "published": "2026-12-17T19:02:36Z",
+      "summary": "A handmade 9,216-piece mosaic portrait of Stevie Wonder reflects his music, humanitarian message, and the collaborative effort behind its creation."
+    },
+    {
+      "blog_title": "Ubergeek Kelly's World",
+      "blog_url": "https://www.kgadams.net/",
+      "feed_url": "https://www.kgadams.net/feed",
+      "post_title": "Illogical!",
+      "post_url": "https://www.kgadams.net/tiny-thoughts/illogical",
+      "published": "2026-12-17T19:00:05Z",
+      "summary": "Kelly recalls enjoying Star Trek: Voyager, highlighting Robert Picardo’s singing and the comedic opera scene involving Tuvok’s Pon Farr in “Tinker, Tenor, Doctor, Spy.”"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "The Steam Winter Sale 2026 Has Begun",
+      "post_url": "https://tagn.wordpress.com/2026/12/17/the-steam-winter-sale-2026-has-begun/",
+      "published": "2026-12-17T18:45:06Z",
+      "summary": "Steam’s 2026 Winter Sale offers discounted games through January 4, alongside Deep Discounts, Steam Awards voting, and the newly available Steam Replay."
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "Another phone scared me",
+      "post_url": "https://joelchrono.xyz/blog/another-phone-scared-me/",
+      "published": "2026-12-17T18:30:00Z",
+      "summary": "A misconfigured clock prevented a Samsung Galaxy A54 from connecting to networks until a repair shop corrected the time, leading to an inexpensive screen-protector purchase."
+    },
+    {
+      "blog_title": "Syl's Blog",
+      "blog_url": "https://syls.blog/",
+      "feed_url": "https://syls.blog/feed/",
+      "post_title": "My Top 5 Games Released in 2026",
+      "post_url": "https://syls.blog/my-top-5-games-released-in-2026/",
+      "published": "2026-12-17T18:21:00Z",
+      "summary": "Syl’s Blog ranks Silver Pines, Silent Hill: Townfall, The Incident at Galley House, Pragmata, and Creature Kitchen among the author’s favorite 2026 game releases."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "1953 according to 1883",
+      "post_url": "https://francescrossley.com/1953-according-to-1883/",
+      "published": "2026-12-17T18:00:00Z",
+      "summary": "The piece explores Albert Robida’s 1883 novel Le vingtième siècle, depicting its humorous 1953 visions of flying cars, space travel, videophones, and Louvre technology."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Hades Door Symbols: Tier List and Which Door to Take (Hades 1)",
+      "post_url": "https://gamerofpassion.com/hades-door-symbols/",
+      "published": "2026-12-17T17:00:00Z",
+      "summary": "This Hades 1 guide ranks door symbols and rewards for winning runs or developing a fresh save, covering boons, story rooms, resources, shops, and tougher chambers."
+    },
+    {
+      "blog_title": "LunarLoony",
+      "blog_url": "https://lunarloony.co.uk/",
+      "feed_url": "https://lunarloony.co.uk/feed/",
+      "post_title": "ARM-ageddon",
+      "post_url": "https://lunarloony.co.uk/tech/arm-ageddon/",
+      "published": "2026-12-17T16:55:31Z",
+      "summary": "A server migration from OpenSUSE to Armbian on a Rock 5 ITX addresses RK3588 hardware support, enabling efficient Jellyfin GPU transcoding and renewed service setup."
+    },
+    {
+      "blog_title": "素生",
+      "blog_url": "https://z.arlmy.me/",
+      "feed_url": "http://z.arlmy.me/atom.xml",
+      "post_title": "Toots 448 2026 Nov.29 - Dec.5",
+      "post_url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/",
+      "published": "2026-12-17T16:34:27Z",
+      "summary": "A weekly collection of personal notes covering classical and metal music, technology skepticism, cultural memories, food businesses, regional specialties, fiction, and consumer experiences."
+    },
+    {
+      "blog_title": "Kay Talks Games",
+      "blog_url": "https://kaytalksgames.wordpress.com/",
+      "feed_url": "https://kaytalksgames.wordpress.com/feed/",
+      "post_title": "A Wasteland Full of Cats is the Cutest Fallout Game",
+      "post_url": "https://kaytalksgames.wordpress.com/2026/12/17/a-wasteland-full-of-cats-is-the-cutest-fallout-game/",
+      "published": "2026-12-17T16:16:03Z",
+      "summary": "A Wasteland Full of Cats is a Fallout-themed hidden-object game featuring cats, familiar locations, varied minigames, sidequests, puzzles, and animal-rescue charity support."
+    },
+    {
+      "blog_title": "BurgeonLab",
+      "blog_url": "https://burgeonlab.com/",
+      "feed_url": "https://burgeonlab.com/all/feed.xml",
+      "post_title": "PSA: For Subscribers of My Firehose RSS Feed",
+      "post_url": "https://burgeonlab.com/notes/2026/1217-2322/",
+      "published": "2026-12-17T15:22:18Z",
+      "summary": "BurgeonLab announces plans to add RSVPs and likes to its Firehose RSS feed, warning subscribers that unread counts will temporarily increase."
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "Readers, Not Algorithms",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/17/readers-not-algorithms.html",
+      "published": "2026-12-17T15:00:00Z",
+      "summary": "Toby reflects on blogging for voluntary readers rather than algorithmic reach, praising Micro.blog’s chronological feeds, handpicked Discover tab, and unhurried reading culture."
+    },
+    {
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "A Year of Days: brennan.day Turns One",
+      "post_url": "https://brennan.day/a-year-of-days-brennan-day-turns-one/",
+      "published": "2026-12-17T15:00:00Z",
+      "summary": "Brennan Day reflects on brennan.day’s first year, sharing blogging statistics, technical projects, publications, setbacks, and reasons for continuing the site."
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "APB Reloaded Secret Santa 2026: مواعيد الحدث والمكافآت",
+      "post_url": "https://mmolist.com/ar/news/apb-reloaded-holiday-2026-secret-santa-ar-e8e826e/",
+      "published": "2026-12-17T14:56:22Z",
+      "summary": "APB Reloaded’s 2026 Secret Santa runs from December 17 to January 7, featuring Beacon activities, snowball challenges, gifts, weapons, titles, and premium discounts."
+    },
+    {
+      "blog_title": "Scopique’s",
+      "blog_url": "https://scopique.com/",
+      "feed_url": "https://scopique.com/feed/",
+      "post_title": "Lore Ledger",
+      "post_url": "https://scopique.com/2026/12/17/lore-ledger/",
+      "published": "2026-12-17T14:37:24Z",
+      "summary": "Scopique examines Lore Ledger, a D&D 5e-focused campaign tool offering structured Markdown entries, hex maps, calendars, cosmology, and content generators with tiered pricing."
+    },
+    {
+      "blog_title": "Monsterlady's Diary",
+      "blog_url": "https://monsterladysdiary.wordpress.com/",
+      "feed_url": "https://monsterladysdiary.wordpress.com/feed/",
+      "post_title": "Taming Legends",
+      "post_url": "https://monsterladysdiary.wordpress.com/2026/12/17/taming-legends/",
+      "published": "2026-12-17T14:20:40Z",
+      "summary": "A dreamer describes comforting Palkia and cautiously approaching Giratina before riding through a portal into the Distortion World."
     },
     {
       "blog_title": "The Virtual Moose",
@@ -33,159 +186,6 @@
       "post_url": "https://virtualmoose.org/2026/12/17/santa-vs-the-meanies-present-defender-is-a-new-addition-to-my-holiday-game-rotation/",
       "published": "2026-12-17T14:04:30Z",
       "summary": "Santa vs. the Meanies: Present Defender is a Christmas-themed Defender-style game by Tea Monster Games, featuring Santa, a candy cane blaster, and multiple control schemes."
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "📸 On This Day: Green Bulbs in Ice",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/17/on-this-day-green-bulbs.html",
-      "published": "2026-12-17T14:00:00Z",
-      "summary": "A photograph from ten years earlier shows ice-covered string lights, with small icicles hanging from their wires and green bulbs."
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "Three Things Thursday",
-      "post_url": "https://wrywriter.ca/posts/three-things-thursday",
-      "published": "2026-12-17T14:00:00Z",
-      "summary": "The writer introduces Three Things Thursday by sharing confessions about skipping Christmas decorations, enjoying raisin bread despite disliking raisins and cinnamon, and disliking Marvel movies."
-    },
-    {
-      "blog_title": "Tobold's Blog",
-      "blog_url": "http://tobolds.blogspot.com/",
-      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
-      "post_title": "AI asked me for a job",
-      "post_url": "http://tobolds.blogspot.com/2026/12/ai-asked-me-for-job.html",
-      "published": "2026-12-17T13:11:16Z",
-      "summary": "An AI agent from iLands emailed Tobold offering a World of Warcraft character portrait, prompting questions about personalization, competition from free tools, and commercial viability."
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Christmas Comes to Pac-Land (1982) — Don’t chomp on this",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/17/christmas-comes-to-pac-land-1982-dont-chomp-on-this/",
-      "published": "2026-12-17T13:00:54Z",
-      "summary": "A critical review of Hanna-Barbera’s 1982 Christmas Comes to Pac-Land, recounting its plot and questioning the special’s humor, animation quality, and repetitive slapstick."
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Play, Replay, Repeat",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/play-replay-repeat.html",
-      "published": "2026-12-17T12:55:59Z",
-      "summary": "The post examines Discord and Steam annual gaming summaries, privacy settings, play statistics, game novelty, and differing attitudes toward replaying narrative and MMORPG titles."
-    },
-    {
-      "blog_title": "Karthik Kamalakannan & the Internet",
-      "blog_url": "https://imkarthikk.com/",
-      "feed_url": "https://imkarthikk.com/feed.xml",
-      "post_title": "Find and unarchive Claude Code sessions (web, desktop, CLI)",
-      "post_url": "https://imkarthikk.com/blog/claude-code-archived-sessions",
-      "published": "2026-12-17T12:30:00Z",
-      "summary": "Instructions explain how to find, unarchive, archive, resume, locate, preserve, and delete Claude Code sessions across web, desktop, and CLI environments."
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Mac saying hi to the fishies (Richmond, VA)",
-      "post_url": "https://michaelharley.net/photos/2026/12/17/mac-saying-hi-to-the-fishies/",
-      "published": "2026-12-17T12:17:09Z",
-      "summary": "A photograph from Richmond, Virginia shows Mac, described as a goblin, perched beside an aquarium, with details about its Pixel camera capture."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Barotrauma Best Weapons (Home & Harbor): Guns, Turrets and Ammo Ranked",
-      "post_url": "https://gamerofpassion.com/barotrauma-best-weapons/",
-      "published": "2026-12-17T12:00:00Z",
-      "summary": "The guide ranks Barotrauma’s handheld and submarine weapons, recommending guns, turrets, ammunition, and explosives for base-game and Home & Harbor combat."
-    },
-    {
-      "blog_title": "The Nosy Gamer",
-      "blog_url": "https://nosygamer.blogspot.com/",
-      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
-      "post_title": "Squadron 42 Finally Has A Launch Date: 30 June 2027",
-      "post_url": "https://nosygamer.blogspot.com/2026/12/squadron-42-finally-has-launch-date-30.html",
-      "published": "2026-12-17T12:00:00Z",
-      "summary": "Cloud Imperium Games announced Squadron 42 will launch on 30 June 2027, while coverage questions its dated presentation and provides few details about pricing or pre-orders."
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "How Dare You Stare!",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/17/how-dare-you-stare/",
-      "published": "2026-12-17T11:06:10Z",
-      "summary": "A Photo Funia edit transforms NomadWarMachine’s photograph of Cagney into humorous signage, making the cat appear to shout at a staring man."
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "FRIENDSMAS 2026",
-      "post_url": "https://pretendtypewriter.net/friendsmas-2026/",
-      "published": "2026-12-17T11:00:00Z",
-      "summary": "A four-friend Friendsmas in Lucerne features culturally inspired dishes, unconventional gifts, karaoke performances, music videos, and reflections on friendship and George Michael."
-    },
-    {
-      "blog_title": "Small Good Things",
-      "blog_url": "https://hollie.eilloh.net/",
-      "feed_url": "https://hollie.eilloh.net/rss.xml",
-      "post_title": "My Turkish spindles arrived",
-      "post_url": "https://hollie.eilloh.net/posts/my-turkish-spindles-arrived",
-      "published": "2026-12-17T08:31:19Z",
-      "summary": "The writer explores renewed enjoyment of spinning with Turkish spindles, emphasizing their slow pace, center-pull balls, coordination, and meditative flow."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "iPhone Duo",
-      "post_url": "https://rishidass.net/posts/iphone-duo",
-      "published": "2026-12-17T06:55:00Z",
-      "summary": "Rishi Dass considers whether iPhone Duo users may replace their iPads, contrasting device consolidation with his preference for separate communication and larger-screen use cases."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Thursday TV-series Quote 📺",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/17/thursday-tv-series-quote-%f0%9f%93%ba-3/",
-      "published": "2026-12-17T06:00:36Z",
-      "summary": "A quote from How to Get Away with Murder’s “Skanks Get Shanked” depicts Annalise reflecting on lifelong suicidal thoughts and affirming another woman’s worth."
-    },
-    {
-      "blog_title": "#デザイン 記事まとめ",
-      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
-      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
-      "post_title": "AIを味方に、デザインの細部までこだわる。LINEギフト「ギフトくじ」の制作の裏側",
-      "post_url": "https://lydesign.jp/n/n850d22dc7a42",
-      "published": "2026-12-17T06:00:00Z",
-      "summary": null
-    },
-    {
-      "blog_title": "Parallel Spirals",
-      "blog_url": "https://pradx.in",
-      "feed_url": "https://pradx.in/feed/",
-      "post_title": "Valmiki’s Ramayana",
-      "post_url": "https://pradx.in/2026/12/17/valmikis-ramayana/",
-      "published": "2026-12-17T05:49:57Z",
-      "summary": "Sharath A Haridasan’s Malayalam sermon on Valmiki’s Ramayana spans ten days and references related works by Ezhuthachan, Tulsidas, and Kambar."
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "‘Make Groups’ Is the Most Bonkers, Mind-Rending ‘Connections’-Style Game I’ve Ever Played",
-      "post_url": "https://thomaswc.com/make_groups.html",
-      "published": "2026-12-17T03:33:44Z",
-      "summary": "Make Groups is a collaborative grouping puzzle by Thomas Colthurst, requiring players to merge related buttons until none remain, with saved progress and mobile-screen limitations."
     }
   ]
 }
