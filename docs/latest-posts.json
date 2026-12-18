@@ -1,10 +1,146 @@
 {
-  "generated_at": "2026-12-18T13:51:12.941041Z",
+  "generated_at": "2026-12-18T22:46:27.280752Z",
   "feed_count": 360,
-  "successful_feeds": 329,
-  "failed_feeds": 31,
+  "successful_feeds": 331,
+  "failed_feeds": 29,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "AleaKeys 1.0.0 Randomizes PIN and Password Keyboard Layouts in Mobile Apps",
+      "post_url": "https://joho-todai.com/en/aleakeys-1-0-0-random-pin-password-keyboard/",
+      "published": "2026-12-18T22:08:00Z"
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "ASUS、法人向けPCのSPUファームウェア検証に耐量子署名。2027年モデルの大半へ",
+      "post_url": "https://joho-todai.com/asus-spu-firmware-post-quantum-signatures-2027/",
+      "published": "2026-12-18T21:31:00Z"
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "Saying Goodbye to My Zoom",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/18/saying-goodbye-to-my-zoom.html",
+      "published": "2026-12-18T21:28:17Z"
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "2026 Week 51 Digest",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-18-week-51-digest/",
+      "published": "2026-12-18T19:35:26Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "DOJ Threatens Legal Challege to New Epstein Transparency Law",
+      "post_url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+      "published": "2026-12-18T19:30:06Z"
+    },
+    {
+      "blog_title": "Frostilyte Writes",
+      "blog_url": "https://frostilyte.ca/",
+      "feed_url": "https://frostilyte.ca/feed/",
+      "post_title": "10 Cool Indie Games From 2026",
+      "post_url": "https://frostilyte.ca/2026/12/18/10-cool-indie-games-from-2026/",
+      "published": "2026-12-18T19:10:01Z"
+    },
+    {
+      "blog_title": "Scopique’s",
+      "blog_url": "https://scopique.com/",
+      "feed_url": "https://scopique.com/feed/",
+      "post_title": "The Star Citizen Telemetry Cometh",
+      "post_url": "https://scopique.com/2026/12/18/the-star-citizen-telemetry-cometh/",
+      "published": "2026-12-18T17:58:56Z"
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Somehow this new-ish FF Resonance game from Square...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-18-somehow-this-new-ish-ff",
+      "published": "2026-12-18T17:24:21Z"
+    },
+    {
+      "blog_title": "The Digital Antiquarian",
+      "blog_url": "https://www.filfre.net/",
+      "feed_url": "https://www.filfre.net/feed/",
+      "post_title": "Baldur’s Gate II",
+      "post_url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "published": "2026-12-18T17:06:53Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Still More Silver Place First Impressions",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/still-more-silver-place-first.html",
+      "published": "2026-12-18T17:05:03Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Divinity Original Sin 2 Co-op Guide: Online, Split Screen, Crossplay and Saves",
+      "post_url": "https://gamerofpassion.com/divinity-original-sin-2-co-op/",
+      "published": "2026-12-18T17:00:00Z"
+    },
+    {
+      "blog_title": "Scormus Fails",
+      "blog_url": "https://scormey.com/",
+      "feed_url": "https://scormey.com/feed/",
+      "post_title": "Is It Too Late To Resist AI?",
+      "post_url": "https://scormey.com/2026/12/18/is-it-too-late-to-resist-ai/",
+      "published": "2026-12-18T17:00:00Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "WoW Forever and Over Level in the Ruins of Lordaeron",
+      "post_url": "https://tagn.wordpress.com/2026/12/18/wow-forever-and-over-level-in-the-ruins-of-lordaeron/",
+      "published": "2026-12-18T16:15:46Z"
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "The art of lounging",
+      "post_url": "https://wrywriter.ca/posts/the-art-of-lounging",
+      "published": "2026-12-18T15:52:13Z"
+    },
+    {
+      "blog_title": "Superior Realities",
+      "blog_url": "https://superior-realities.com",
+      "feed_url": "https://superior-realities.com/feed/",
+      "post_title": "Silver Palace Is Aesthetically Stunning but Ethically Disgusting",
+      "post_url": "https://superior-realities.com/2026/12/18/silver-palace-is-aesthetically-stunning-but-ethically-disgusting/",
+      "published": "2026-12-18T15:00:00Z"
+    },
+    {
+      "blog_title": "Sal's Blog",
+      "blog_url": "https://sals.place/",
+      "feed_url": "https://sals.place/feed/",
+      "post_title": "Third-wave decaf coffee",
+      "post_url": "https://sals.place/blog/third-wave-decaf-coffee/",
+      "published": "2026-12-18T14:47:22Z"
+    },
+    {
+      "blog_title": "Syl's Blog",
+      "blog_url": "https://syls.blog/",
+      "feed_url": "https://syls.blog/feed/",
+      "post_title": "Snow!",
+      "post_url": "https://syls.blog/snow/",
+      "published": "2026-12-18T14:02:38Z"
+    },
     {
       "blog_title": "A Pixel Nomad",
       "blog_url": "https://pixelnomad.ca/",
@@ -14,28 +150,12 @@
       "published": "2026-12-18T13:39:20Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Renesas to Buy U.S. Software Maker Aras for $2.25 Billion to Link Design, Manufacturing, and Maintenance Data",
-      "post_url": "https://joho-todai.com/en/renesas-acquires-ara-364-5-billion-yen/",
-      "published": "2026-12-18T13:30:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "ルネサスが米Arasを約3645億円で買収へ、設計から製造・保守までのデータ連携を目指す",
-      "post_url": "https://joho-todai.com/renesas-acquires-ara-364-5-billion-yen/",
-      "published": "2026-12-18T13:30:00Z"
-    },
-    {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "RealmWarden",
-      "post_url": "https://scopique.com/2026/12/18/realm-warden/",
-      "published": "2026-12-18T13:25:46Z"
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "映画『アベンジャーズ ドゥームズデイ』良～！",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-427.html",
+      "published": "2026-12-18T13:13:00Z"
     },
     {
       "blog_title": "X2600",
@@ -44,126 +164,6 @@
       "post_title": "Dedicember? ok",
       "post_url": "https://write.as/blog-x2600/dedicember-ok?pk_campaign=rss-feed",
       "published": "2026-12-18T13:02:43Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "A Christmas Wedding Date (2012) — Going time loopy with a pregnant lady",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/18/a-christmas-wedding-date-2012-going-time-loopy-with-a-pregnant-lady/",
-      "published": "2026-12-18T13:00:33Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Barotrauma Genes Tier List (Home & Harbor): Best Genes, Combinations and Gene Splicing",
-      "post_url": "https://gamerofpassion.com/barotrauma-genes-tier-list/",
-      "published": "2026-12-18T12:00:00Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 18)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-18T11:25:36Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Knitting with cats",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/18/knitting-with-cats/",
-      "published": "2026-12-18T11:00:20Z"
-    },
-    {
-      "blog_title": "Tobold's Blog",
-      "blog_url": "http://tobolds.blogspot.com/",
-      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
-      "post_title": "Is anybody letting their companions die?",
-      "post_url": "http://tobolds.blogspot.com/2026/12/is-anybody-letting-their-companions-die.html",
-      "published": "2026-12-18T09:23:34Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Inventory Full Advent Calendar 2026 - Day 18",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01724851904.html",
-      "published": "2026-12-18T08:54:28Z"
-    },
-    {
-      "blog_title": "Bavatuesdays",
-      "blog_url": "https://bavatuesdays.com",
-      "feed_url": "http://bavatuesdays.com/feed/",
-      "post_title": "Roc’n Rope for the C64",
-      "post_url": "https://bavatuesdays.com/rocn-rope-for-the-c64/",
-      "published": "2026-12-18T07:31:06Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "What bothers you?",
-      "post_url": "https://rishidass.net/posts/what-bothers-you",
-      "published": "2026-12-18T06:29:18Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Some more distractions 📺 🎬",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/18/some-more-distractions-%f0%9f%93%ba-%f0%9f%8e%ac/",
-      "published": "2026-12-18T06:00:01Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "On the subject of blog communication, Scribbles has...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-17-on-the-subject-of",
-      "published": "2026-12-18T04:12:00Z"
-    },
-    {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Shakan 3rd Stratum 177h58",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-17-smtvv/",
-      "published": "2026-12-18T03:58:15Z"
-    },
-    {
-      "blog_title": "JVT Workshop",
-      "blog_url": "http://josephskyrim.blogspot.com/",
-      "feed_url": "http://josephskyrim.blogspot.com/feeds/posts/default",
-      "post_title": "The English and Lanterns (Season 1)",
-      "post_url": "http://josephskyrim.blogspot.com/2026/12/the-english-and-lanterns-season-1.html",
-      "published": "2026-12-18T02:41:06Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "🎬 Practical Magic 2 (2026)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/17/practical-magic.html",
-      "published": "2026-12-18T01:30:00Z"
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Dedicember - Internet Friends",
-      "post_url": "https://joelchrono.xyz/blog/dedicember-internet-friends/",
-      "published": "2026-12-18T00:20:00Z"
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Ninth Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/17/on-the-ninth-day-of-giftmas",
-      "published": "2026-12-18T00:18:14Z"
     }
   ]
 }
