@@ -1,25 +1,137 @@
 {
-  "generated_at": "2026-12-18T22:46:27.280752Z",
+  "generated_at": "2026-12-19T13:14:26.387248Z",
   "feed_count": 360,
-  "successful_feeds": 331,
-  "failed_feeds": 29,
+  "successful_feeds": 298,
+  "failed_feeds": 62,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "わくパンの思考のかけら",
+      "blog_url": "https://wakupanbouquet.hatenablog.com/",
+      "feed_url": "https://wakupanbouquet.hatenablog.com/rss",
+      "post_title": "2026-W51 週報 ひさびさ",
+      "post_url": "https://wakupanbouquet.hatenablog.com/entry/2026/12/19/221426",
+      "published": "2026-12-19T13:14:26Z"
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Mutant Roundtable: Which Christmas movies do we deeply hate?",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/19/mutant-roundtable-what-christmas-movies-do-we-deeply-hate/",
+      "published": "2026-12-19T13:00:43Z"
+    },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "AleaKeys 1.0.0 Randomizes PIN and Password Keyboard Layouts in Mobile Apps",
-      "post_url": "https://joho-todai.com/en/aleakeys-1-0-0-random-pin-password-keyboard/",
-      "published": "2026-12-18T22:08:00Z"
+      "post_title": "Google Unveils Gemini Helium: Default Settings Match Its Predecessor’s Best Score With Over 40% Fewer Output Tokens",
+      "post_url": "https://joho-todai.com/en/google-gemini-helium-40-percent-output-tokens/",
+      "published": "2026-12-19T12:06:00Z"
     },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "ASUS、法人向けPCのSPUファームウェア検証に耐量子署名。2027年モデルの大半へ",
-      "post_url": "https://joho-todai.com/asus-spu-firmware-post-quantum-signatures-2027/",
-      "published": "2026-12-18T21:31:00Z"
+      "post_title": "Google、Gemini Helium発表。標準設定で前世代の最高点に並び、出力トークン40%超減",
+      "post_url": "https://joho-todai.com/google-gemini-helium-40-percent-output-tokens/",
+      "published": "2026-12-19T12:06:00Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 19)",
+      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
+      "published": "2026-12-19T10:59:43Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Inventory Full Advent Calendar 2026 - Day 19",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01340913354.html",
+      "published": "2026-12-19T08:57:50Z"
+    },
+    {
+      "blog_title": "Cubic Creativity",
+      "blog_url": "https://cubiccreativity.wordpress.com/",
+      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
+      "post_title": "Stalk’s Mini Review-Mashup 10",
+      "post_url": "https://cubiccreativity.wordpress.com/2026/12/19/stalks-mini-review-mashup-10/",
+      "published": "2026-12-19T07:00:00Z"
+    },
+    {
+      "blog_title": "20ily April",
+      "blog_url": "https://20ilyapril.wordpress.com/",
+      "feed_url": "https://20ilyapril.wordpress.com/feed/",
+      "post_title": "Dedicember",
+      "post_url": "https://20ilyapril.wordpress.com/2026/12/19/dedicember/",
+      "published": "2026-12-19T06:59:24Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "The one decision",
+      "post_url": "https://rishidass.net/posts/the-one-decision",
+      "published": "2026-12-19T06:27:28Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Some “cozy gaming” 🎮",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/19/some-cozy-gaming-%f0%9f%8e%ae/",
+      "published": "2026-12-19T06:00:07Z"
+    },
+    {
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the Tenth Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/18/on-the-tenth-day-of-giftmas",
+      "published": "2026-12-19T03:22:33Z"
+    },
+    {
+      "blog_title": "Chasing Dings!",
+      "blog_url": "https://chasingdings.com/",
+      "feed_url": "https://chasingdings.com/?feed=rss2",
+      "post_title": "Day 2: Guild Wars — Playing on my phone",
+      "post_url": "https://chasingdings.com/2026/12/18/day-2-guild-wars-playing-on-my-phone/",
+      "published": "2026-12-19T01:35:00Z"
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Saturday, 19 December 2026",
+      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-19.html",
+      "published": "2026-12-19T00:00:00Z"
+    },
+    {
+      "blog_title": "Juha-Matti Santala",
+      "blog_url": "https://hamatti.org/",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "post_title": "Decidember: read Tim’s blog",
+      "post_url": "https://hamatti.org/posts/decidember-read-tims-blog/",
+      "published": "2026-12-19T00:00:00Z"
+    },
+    {
+      "blog_title": "コーポ雪原",
+      "blog_url": "https://coop-setsugen.com/",
+      "feed_url": "https://coop-setsugen.com/feed.xml",
+      "post_title": "よい物語とは",
+      "post_url": "https://coop-setsugen.com/essay/2026/12/19/",
+      "published": "2026-12-19T00:00:00Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "Google Further Enshittifies Search Results in an Apparent Attempt to Thwart AI Scraping",
+      "post_url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "published": "2026-12-18T23:11:48Z"
     },
     {
       "blog_title": "Toby Geeks Out",
@@ -38,14 +150,6 @@
       "published": "2026-12-18T19:35:26Z"
     },
     {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "DOJ Threatens Legal Challege to New Epstein Transparency Law",
-      "post_url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-      "published": "2026-12-18T19:30:06Z"
-    },
-    {
       "blog_title": "Frostilyte Writes",
       "blog_url": "https://frostilyte.ca/",
       "feed_url": "https://frostilyte.ca/feed/",
@@ -54,116 +158,12 @@
       "published": "2026-12-18T19:10:01Z"
     },
     {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "The Star Citizen Telemetry Cometh",
-      "post_url": "https://scopique.com/2026/12/18/the-star-citizen-telemetry-cometh/",
-      "published": "2026-12-18T17:58:56Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Somehow this new-ish FF Resonance game from Square...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-18-somehow-this-new-ish-ff",
-      "published": "2026-12-18T17:24:21Z"
-    },
-    {
-      "blog_title": "The Digital Antiquarian",
-      "blog_url": "https://www.filfre.net/",
-      "feed_url": "https://www.filfre.net/feed/",
-      "post_title": "Baldur’s Gate II",
-      "post_url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "published": "2026-12-18T17:06:53Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Still More Silver Place First Impressions",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/still-more-silver-place-first.html",
-      "published": "2026-12-18T17:05:03Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Divinity Original Sin 2 Co-op Guide: Online, Split Screen, Crossplay and Saves",
-      "post_url": "https://gamerofpassion.com/divinity-original-sin-2-co-op/",
-      "published": "2026-12-18T17:00:00Z"
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Is It Too Late To Resist AI?",
-      "post_url": "https://scormey.com/2026/12/18/is-it-too-late-to-resist-ai/",
-      "published": "2026-12-18T17:00:00Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "WoW Forever and Over Level in the Ruins of Lordaeron",
-      "post_url": "https://tagn.wordpress.com/2026/12/18/wow-forever-and-over-level-in-the-ruins-of-lordaeron/",
-      "published": "2026-12-18T16:15:46Z"
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "The art of lounging",
-      "post_url": "https://wrywriter.ca/posts/the-art-of-lounging",
-      "published": "2026-12-18T15:52:13Z"
-    },
-    {
-      "blog_title": "Superior Realities",
-      "blog_url": "https://superior-realities.com",
-      "feed_url": "https://superior-realities.com/feed/",
-      "post_title": "Silver Palace Is Aesthetically Stunning but Ethically Disgusting",
-      "post_url": "https://superior-realities.com/2026/12/18/silver-palace-is-aesthetically-stunning-but-ethically-disgusting/",
-      "published": "2026-12-18T15:00:00Z"
-    },
-    {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Third-wave decaf coffee",
-      "post_url": "https://sals.place/blog/third-wave-decaf-coffee/",
-      "published": "2026-12-18T14:47:22Z"
-    },
-    {
-      "blog_title": "Syl's Blog",
-      "blog_url": "https://syls.blog/",
-      "feed_url": "https://syls.blog/feed/",
-      "post_title": "Snow!",
-      "post_url": "https://syls.blog/snow/",
-      "published": "2026-12-18T14:02:38Z"
-    },
-    {
-      "blog_title": "A Pixel Nomad",
-      "blog_url": "https://pixelnomad.ca/",
-      "feed_url": "https://pixelnomad.ca/feed/",
-      "post_title": "[EVE] Winter Nexus (again)",
-      "post_url": "https://pixelnomad.ca/2026/12/18/eve-winter-nexus-again/",
-      "published": "2026-12-18T13:39:20Z"
-    },
-    {
-      "blog_title": "Blog - 鳥啼く頃に",
-      "blog_url": "https://torinakukoroni.blog.fc2.com/",
-      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
-      "post_title": "映画『アベンジャーズ ドゥームズデイ』良～！",
-      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-427.html",
-      "published": "2026-12-18T13:13:00Z"
-    },
-    {
-      "blog_title": "X2600",
-      "blog_url": "https://write.as/blog-x2600/",
-      "feed_url": "https://write.as/blog-x2600/feed/",
-      "post_title": "Dedicember? ok",
-      "post_url": "https://write.as/blog-x2600/dedicember-ok?pk_campaign=rss-feed",
-      "published": "2026-12-18T13:02:43Z"
+      "blog_title": "Glenn Greenwald",
+      "blog_url": "https://greenwald.substack.com",
+      "feed_url": "https://greenwald.substack.com/feed/",
+      "post_title": "Jim McDermott Dies: Smeared as “Pro-Saddam” for His Prescient Opposition to the Iraq War",
+      "post_url": "https://greenwald.substack.com/p/jim-mcdermott-dies-smeared-as-pro",
+      "published": "2026-12-18T19:04:55Z"
     }
   ]
 }
