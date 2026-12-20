@@ -1,10 +1,114 @@
 {
-  "generated_at": "2026-12-20T13:17:31.515164Z",
+  "generated_at": "2026-12-20T22:21:52.351116Z",
   "feed_count": 360,
-  "successful_feeds": 329,
-  "failed_feeds": 31,
+  "successful_feeds": 311,
+  "failed_feeds": 49,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "WOCHE 51",
+      "post_url": "https://pretendtypewriter.net/2026-week-51/",
+      "published": "2026-12-20T21:21:00Z"
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Action #35 and slightly sad bike",
+      "post_url": "https://nosrednayduj.dreamwidth.org/193621.html",
+      "published": "2026-12-20T20:00:36Z"
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "My Birthplace Moved a Mountain",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/20/my-birthplace-moved-a-mountain.html",
+      "published": "2026-12-20T19:05:59Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "TAGN Fantasy Critic League 2026 – Week Fifty-One and All Titles Have Launched",
+      "post_url": "https://tagn.wordpress.com/2026/12/20/tagn-fantasy-critic-league-2026-week-fifty-one-and-all-titles-have-launched/",
+      "published": "2026-12-20T18:15:22Z"
+    },
+    {
+      "blog_title": "Alex's Review Corner",
+      "blog_url": "https://super142.wordpress.com/",
+      "feed_url": "https://super142.wordpress.com/feed/",
+      "post_title": "The Hunger Games: Catching Fire (2013)",
+      "post_url": "https://super142.wordpress.com/2026/12/20/the-hunger-games-catching-fire-2013/",
+      "published": "2026-12-20T18:00:52Z"
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "The Blog Question Challenge",
+      "post_url": "https://wrywriter.ca/posts/the-blog-question-challenge",
+      "published": "2026-12-20T17:57:14Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "An Emulated Apollo Guidance Computer Generates One Token in About 14 Seconds at 1969 Speed",
+      "post_url": "https://joho-todai.com/en/apollo-guidance-computer-emulation-language-model-14-seconds-per-token/",
+      "published": "2026-12-20T17:48:00Z"
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "アポロ誘導コンピューターを再現、当時の速度で言語モデルが1トークンを約14秒で生成",
+      "post_url": "https://joho-todai.com/apollo-guidance-computer-emulation-language-model-14-seconds-per-token/",
+      "published": "2026-12-20T17:48:00Z"
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "Good morning computer, Dec 20",
+      "post_url": "https://michaelharley.net/posts/2026/12/20/good-morning-computer-dec-20/",
+      "published": "2026-12-20T17:38:36Z"
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Fine, London",
+      "post_url": "https://francescrossley.com/fine-london/",
+      "published": "2026-12-20T17:00:00Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "SIlver Palace - There's A Story To Be Told",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/silver-palace-theres-story-to-be-told.html",
+      "published": "2026-12-20T16:38:58Z"
+    },
+    {
+      "blog_title": "Alligators and aneurysms!",
+      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
+      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
+      "post_title": "Ancient Egypt on Arrakis? The Wildest Turns in Children of Dune",
+      "post_url": "https://alligatorsandaneurysms.wordpress.com/2026/12/20/ancient-egypt-on-arrakis-the-wildest-turns-in-children-of-dune/",
+      "published": "2026-12-20T16:19:24Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "⚙︎ Trinidad-Style Ponche de Crème (Three Versions)",
+      "post_url": "https://jagsworkshop.com/2026/12/trinidad-style-ponche-de-creme/",
+      "published": "2026-12-20T15:48:53Z"
+    },
     {
       "blog_title": "Going Commando",
       "blog_url": "https://swtorcommando.blogspot.com/",
@@ -12,14 +116,6 @@
       "post_title": "Sampling 8.0's Endgame",
       "post_url": "https://swtorcommando.blogspot.com/2026/12/sampling-80s-endgame.html",
       "published": "2026-12-20T12:25:20Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "GTA VI、改造PS5 Proで最大120fps表示に対応。フレーム生成MOD公開",
-      "post_url": "https://joho-todai.com/gta-vi-ps5-pro-120fps-mod/",
-      "published": "2026-12-20T11:58:00Z"
     },
     {
       "blog_title": "NomadWarMachine",
@@ -54,14 +150,6 @@
       "published": "2026-12-20T10:16:36Z"
     },
     {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Inventory Full Advent Calendar 2026 - Day 20",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_0176859086.html",
-      "published": "2026-12-20T08:55:49Z"
-    },
-    {
       "blog_title": "Tobold's Blog",
       "blog_url": "http://tobolds.blogspot.com/",
       "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
@@ -76,94 +164,6 @@
       "post_title": "Stellaris Megacorp Build (4.6): Best Corporate and Criminal Syndicate Build",
       "post_url": "https://gamerofpassion.com/stellaris-megacorp-build/",
       "published": "2026-12-20T08:00:00Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Dedicember",
-      "post_url": "https://rishidass.net/posts/dedicember",
-      "published": "2026-12-20T07:37:00Z"
-    },
-    {
-      "blog_title": "Small Good Things",
-      "blog_url": "https://hollie.eilloh.net/",
-      "feed_url": "https://hollie.eilloh.net/rss.xml",
-      "post_title": "Neurodivergence, and how an unexpected compliment led to the relief of a lot of social anxiety",
-      "post_url": "https://hollie.eilloh.net/posts/neurodivergence-and-how-an-unexpected-compliment-led-to-the-relief-of-a-lot-of-social-anxiety",
-      "published": "2026-12-20T06:43:18Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "ASOS Used Some AI-Generated Models Without Labeling Them. Agencies Want Disclosure Required",
-      "post_url": "https://joho-todai.com/en/asos-ai-generated-models-undisclosed-agencies-demand-transparency/",
-      "published": "2026-12-20T06:32:00Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "#SilentSunday ⛪",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/20/silentsunday-%e2%9b%aa/",
-      "published": "2026-12-20T06:00:00Z"
-    },
-    {
-      "blog_title": "Chasing Dings!",
-      "blog_url": "https://chasingdings.com/",
-      "feed_url": "https://chasingdings.com/?feed=rss2",
-      "post_title": "Day 3: Dominus Automa (again)",
-      "post_url": "https://chasingdings.com/2026/12/19/day-3-dominus-automa-again/",
-      "published": "2026-12-20T04:41:48Z"
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Eleventh Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/19/on-the-eleventh-day-of-giftmas",
-      "published": "2026-12-20T03:28:00Z"
-    },
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "Creating and Hosting a Gemini:// Capsule with sourcehut and lowdown",
-      "post_url": "https://brennan.day/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown/",
-      "published": "2026-12-20T03:00:00Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - German houseparty",
-      "post_url": "https://pretendtypewriter.net/note-german-houseparty/",
-      "published": "2026-12-20T01:06:16Z"
-    },
-    {
-      "blog_title": "Daily Blogroll",
-      "blog_url": "http://westkarana.xyz",
-      "feed_url": "https://westkarana.xyz/rss.xml",
-      "post_title": "The Daily Blogroll — Sunday, 20 December 2026",
-      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-20.html",
-      "published": "2026-12-20T00:00:00Z"
-    },
-    {
-      "blog_title": "コーポ雪原",
-      "blog_url": "https://coop-setsugen.com/",
-      "feed_url": "https://coop-setsugen.com/feed.xml",
-      "post_title": "リアクション",
-      "post_url": "https://coop-setsugen.com/essay/2026/12/20/",
-      "published": "2026-12-20T00:00:00Z"
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Was it really only four years ago that ChatGPT came out?",
-      "post_url": "https://www.newsonaut.com/articles/was-it-really-only-four-years-ago-that-chatgpt-came-out",
-      "published": "2026-12-19T23:44:35Z"
     }
   ]
 }

@@ -1,12 +1,129 @@
 {
-  "generated_at": "2026-12-20T13:18:06.702303Z",
-  "source_generated_at": "2026-12-20T13:17:31.515164Z",
+  "generated_at": "2026-12-20T22:22:24.810592Z",
+  "source_generated_at": "2026-12-20T22:21:52.351116Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
   "summary_count": 20,
   "posts": [
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "WOCHE 51",
+      "post_url": "https://pretendtypewriter.net/2026-week-51/",
+      "published": "2026-12-20T21:21:00Z",
+      "summary": "A personal weekly entry covers Luzern Christmas markets, a disappointing childcare job rejection, a birthday party, holiday plans, chores, and recent media viewing."
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Action #35 and slightly sad bike",
+      "post_url": "https://nosrednayduj.dreamwidth.org/193621.html",
+      "published": "2026-12-20T20:00:36Z",
+      "summary": "Nosrednayduj describes a cold bicycle trip to a bridge promoting “peace on earth and justice for all,” along with heated clothing and malfunctioning odometer batteries."
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "My Birthplace Moved a Mountain",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/20/my-birthplace-moved-a-mountain.html",
+      "published": "2026-12-20T19:05:59Z",
+      "summary": "Pikeville’s Cut-Through reshaped Peach Orchard Mountain, rerouting the river, railroad, and highways to reduce flooding, ease congestion, and create nearly 400 acres of developable land."
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "TAGN Fantasy Critic League 2026 – Week Fifty-One and All Titles Have Launched",
+      "post_url": "https://tagn.wordpress.com/2026/12/20/tagn-fantasy-critic-league-2026-week-fifty-one-and-all-titles-have-launched/",
+      "published": "2026-12-20T18:15:22Z",
+      "summary": "The Fantasy Critic League’s 2026 standings stabilize as reviews arrive, while Squadron 42 receives a 2027 release date and preparations begin for next year’s league."
+    },
+    {
+      "blog_title": "Alex's Review Corner",
+      "blog_url": "https://super142.wordpress.com/",
+      "feed_url": "https://super142.wordpress.com/feed/",
+      "post_title": "The Hunger Games: Catching Fire (2013)",
+      "post_url": "https://super142.wordpress.com/2026/12/20/the-hunger-games-catching-fire-2013/",
+      "published": "2026-12-20T18:00:52Z",
+      "summary": "Alex’s review examines Catching Fire’s expanded arena, televised spectacle, rebellion plot, reluctant heroine, effective twist, and unsatisfying cliffhanger ending."
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "The Blog Question Challenge",
+      "post_url": "https://wrywriter.ca/posts/the-blog-question-challenge",
+      "published": "2026-12-20T17:57:14Z",
+      "summary": "Wry Writer answers questions about blogging origins, platform choices, writing habits, inspiration, favorite posts, and possible future changes while inviting others to participate."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "An Emulated Apollo Guidance Computer Generates One Token in About 14 Seconds at 1969 Speed",
+      "post_url": "https://joho-todai.com/en/apollo-guidance-computer-emulation-language-model-14-seconds-per-token/",
+      "published": "2026-12-20T17:48:00Z",
+      "summary": "Andrew Healey’s Apollo-81K-Instruct experiment runs a compact language model on an emulated Apollo Guidance Computer, generating tokens at historical speed with limited memory."
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "アポロ誘導コンピューターを再現、当時の速度で言語モデルが1トークンを約14秒で生成",
+      "post_url": "https://joho-todai.com/apollo-guidance-computer-emulation-language-model-14-seconds-per-token/",
+      "published": "2026-12-20T17:48:00Z",
+      "summary": "A browser-based Apollo Guidance Computer replica runs the Apollo-81K-Instruct language model, generating tokens slowly while fitting its parameters and software into historical memory limits."
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "Good morning computer, Dec 20",
+      "post_url": "https://michaelharley.net/posts/2026/12/20/good-morning-computer-dec-20/",
+      "published": "2026-12-20T17:38:36Z",
+      "summary": "Michael Harley reflects on irritability, site-skin updates, an automated BirdNET songbird-monitoring project, chili, and recent listening statistics."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Fine, London",
+      "post_url": "https://francescrossley.com/fine-london/",
+      "published": "2026-12-20T17:00:00Z",
+      "summary": "A visit to London for theatre, exhibitions, food, and hot chocolate prompts reflections on living there, leaving, family, costs, and favourite cultural destinations."
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "SIlver Palace - There's A Story To Be Told",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/silver-palace-theres-story-to-be-told.html",
+      "published": "2026-12-20T16:38:58Z",
+      "summary": "Silver Palace exceeds expectations through compelling early storytelling, prompting comparisons with narrative-driven gacha games including Neverness To Everness and WW."
+    },
+    {
+      "blog_title": "Alligators and aneurysms!",
+      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
+      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
+      "post_title": "Ancient Egypt on Arrakis? The Wildest Turns in Children of Dune",
+      "post_url": "https://alligatorsandaneurysms.wordpress.com/2026/12/20/ancient-egypt-on-arrakis-the-wildest-turns-in-children-of-dune/",
+      "published": "2026-12-20T16:19:24Z",
+      "summary": "Children of Dune revisits Atreides power struggles through stranger transformations, Ancient Egyptian influences, prophetic rule, and renewed concerns about thinking machines and artificial intelligence."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "⚙︎ Trinidad-Style Ponche de Crème (Three Versions)",
+      "post_url": "https://jagsworkshop.com/2026/12/trinidad-style-ponche-de-creme/",
+      "published": "2026-12-20T15:48:53Z",
+      "summary": "Three Ponche de Crème variations from Naparima Girls’ High School Cookbook, Auntie Barbara, and Anders Erickson are compared through ingredients, preparation, and a scaled tasting."
+    },
     {
       "blog_title": "Going Commando",
       "blog_url": "https://swtorcommando.blogspot.com/",
@@ -15,15 +132,6 @@
       "post_url": "https://swtorcommando.blogspot.com/2026/12/sampling-80s-endgame.html",
       "published": "2026-12-20T12:25:20Z",
       "summary": "The piece evaluates SWTOR’s 8.0 endgame gearing currencies, weekly Force shard limits, and efficient shard sources including uprisings and heroic missions."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "GTA VI、改造PS5 Proで最大120fps表示に対応。フレーム生成MOD公開",
-      "post_url": "https://joho-todai.com/gta-vi-ps5-pro-120fps-mod/",
-      "published": "2026-12-20T11:58:00Z",
-      "summary": "FGNG 1.0 is a frame-generation mod for GTA VI that targets 60–120fps display on modified PS5 and PS5 Pro consoles, with documented performance and limitations."
     },
     {
       "blog_title": "NomadWarMachine",
@@ -62,15 +170,6 @@
       "summary": "A site update adds a link to an original-fiction website, revises upcoming event information, and explains continued updates and browser-cache troubleshooting."
     },
     {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Inventory Full Advent Calendar 2026 - Day 20",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_0176859086.html",
-      "published": "2026-12-20T08:55:49Z",
-      "summary": "Inventory Full’s Advent Calendar 2026 Day 20 features the Christmas songs “My Only Wish (This Year),” “Christmas Star,” and “F U Kristmas.”"
-    },
-    {
       "blog_title": "Tobold's Blog",
       "blog_url": "http://tobolds.blogspot.com/",
       "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
@@ -87,105 +186,6 @@
       "post_url": "https://gamerofpassion.com/stellaris-megacorp-build/",
       "published": "2026-12-20T08:00:00Z",
       "summary": "A Stellaris 4.6.2 guide presents Cybernetic Creed, Worker Cooperative, and Criminal Syndicate MegaCorp builds, covering origins, ethics, civics, traits, trade policies, DLC, and early strategy."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Dedicember",
-      "post_url": "https://rishidass.net/posts/dedicember",
-      "published": "2026-12-20T07:37:00Z",
-      "summary": "Rishi Dass’s Dedicember post highlights bloggers and creators who publish daily, including Seth Godin, Alan Weiss, Jonathan Stark, Cesar Aguirre, and Herbert Lui."
-    },
-    {
-      "blog_title": "Small Good Things",
-      "blog_url": "https://hollie.eilloh.net/",
-      "feed_url": "https://hollie.eilloh.net/rss.xml",
-      "post_title": "Neurodivergence, and how an unexpected compliment led to the relief of a lot of social anxiety",
-      "post_url": "https://hollie.eilloh.net/posts/neurodivergence-and-how-an-unexpected-compliment-led-to-the-relief-of-a-lot-of-social-anxiety",
-      "published": "2026-12-20T06:43:18Z",
-      "summary": "An autistic writer examines difficulty interpreting others’ feelings, linking social anxiety, misunderstood interactions, past embarrassment, and relief after an unexpected compliment."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "ASOS Used Some AI-Generated Models Without Labeling Them. Agencies Want Disclosure Required",
-      "post_url": "https://joho-todai.com/en/asos-ai-generated-models-undisclosed-agencies-demand-transparency/",
-      "published": "2026-12-20T06:32:00Z",
-      "summary": "ASOS’s use of unlabeled AI-generated fashion models raises questions about shopper transparency, modeling work, likeness rights, consent, and emerging disclosure requirements."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "#SilentSunday ⛪",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/20/silentsunday-%e2%9b%aa/",
-      "published": "2026-12-20T06:00:00Z",
-      "summary": "A stylized photograph presents Nijmegen’s historic Sint Stevenskerk from a low angle, highlighting its Gothic architecture, dramatic sky, and edited cyan title lettering."
-    },
-    {
-      "blog_title": "Chasing Dings!",
-      "blog_url": "https://chasingdings.com/",
-      "feed_url": "https://chasingdings.com/?feed=rss2",
-      "post_title": "Day 3: Dominus Automa (again)",
-      "post_url": "https://chasingdings.com/2026/12/19/day-3-dominus-automa-again/",
-      "published": "2026-12-20T04:41:48Z",
-      "summary": "The second open alpha of Dominus Automa expands its autobattler MMO with parties, custom farming loops, social coordination, monetization options, and plans for future content."
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Eleventh Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/19/on-the-eleventh-day-of-giftmas",
-      "published": "2026-12-20T03:28:00Z",
-      "summary": "Aywren receives a blue Final Fantasy IV 35th Anniversary water bottle featuring character sprites in various poses, including defeated poses, from Square Enix’s official merchandise lineup."
-    },
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "Creating and Hosting a Gemini:// Capsule with sourcehut and lowdown",
-      "post_url": "https://brennan.day/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown/",
-      "published": "2026-12-20T03:00:00Z",
-      "summary": "Brennan Day explains creating a Gemini capsule and HTTPS site using SourceHut Pages, Markdown, lowdown, and command-line publishing workflows."
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - German houseparty",
-      "post_url": "https://pretendtypewriter.net/note-german-houseparty/",
-      "published": "2026-12-20T01:06:16Z",
-      "summary": "A personal note describes returning from a mostly German house party, dancing through a DJ set, and feeling exhausted and happy before Christmas."
-    },
-    {
-      "blog_title": "Daily Blogroll",
-      "blog_url": "http://westkarana.xyz",
-      "feed_url": "https://westkarana.xyz/rss.xml",
-      "post_title": "The Daily Blogroll — Sunday, 20 December 2026",
-      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-20.html",
-      "published": "2026-12-20T00:00:00Z",
-      "summary": "The roundup highlights gaming, online communities, technology, books, personal reflections, hobbies, and notable recommendations from bloggers during December 2026."
-    },
-    {
-      "blog_title": "コーポ雪原",
-      "blog_url": "https://coop-setsugen.com/",
-      "feed_url": "https://coop-setsugen.com/feed.xml",
-      "post_title": "リアクション",
-      "post_url": "https://coop-setsugen.com/essay/2026/12/20/",
-      "published": "2026-12-20T00:00:00Z",
-      "summary": "The piece reflects on reactions to others’ troubles, the difficulty of empathic communication, and finding mental comfort in natural sounds and outdoor settings."
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Was it really only four years ago that ChatGPT came out?",
-      "post_url": "https://www.newsonaut.com/articles/was-it-really-only-four-years-ago-that-chatgpt-came-out",
-      "published": "2026-12-19T23:44:35Z",
-      "summary": "The piece reflects on ChatGPT’s rapid impact, recommends Sebastian Mallaby’s The Infinity Machine, and describes resources for understanding AI’s history, development, risks, and operation."
     }
   ]
 }
