@@ -1,10 +1,130 @@
 {
-  "generated_at": "2026-12-19T22:07:01.669209Z",
+  "generated_at": "2026-12-20T13:17:31.515164Z",
   "feed_count": 360,
-  "successful_feeds": 312,
-  "failed_feeds": 48,
+  "successful_feeds": 329,
+  "failed_feeds": 31,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "Going Commando",
+      "blog_url": "https://swtorcommando.blogspot.com/",
+      "feed_url": "http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Sampling 8.0's Endgame",
+      "post_url": "https://swtorcommando.blogspot.com/2026/12/sampling-80s-endgame.html",
+      "published": "2026-12-20T12:25:20Z"
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "GTA VI、改造PS5 Proで最大120fps表示に対応。フレーム生成MOD公開",
+      "post_url": "https://joho-todai.com/gta-vi-ps5-pro-120fps-mod/",
+      "published": "2026-12-20T11:58:00Z"
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Spiral Art",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/20/spiral-art/",
+      "published": "2026-12-20T11:43:52Z"
+    },
+    {
+      "blog_title": "The Tangent Space",
+      "blog_url": "https://thetangent.space/",
+      "feed_url": "https://thetangent.space/feed.xml",
+      "post_title": "Weekly digest 82",
+      "post_url": "https://thetangent.space/2026/digest82/",
+      "published": "2026-12-20T11:16:53Z"
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "توسعة Living Lands في Ashram Online: مناطق وزعماء وفعاليات",
+      "post_url": "https://mmolist.com/ar/news/ashram-online-living-lands-ar-2de7165/",
+      "published": "2026-12-20T10:50:17Z"
+    },
+    {
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "#サイト更新履歴",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1316",
+      "published": "2026-12-20T10:16:36Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Inventory Full Advent Calendar 2026 - Day 20",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_0176859086.html",
+      "published": "2026-12-20T08:55:49Z"
+    },
+    {
+      "blog_title": "Tobold's Blog",
+      "blog_url": "http://tobolds.blogspot.com/",
+      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
+      "post_title": "Negative value board games",
+      "post_url": "http://tobolds.blogspot.com/2026/12/negative-value-board-games.html",
+      "published": "2026-12-20T08:39:39Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Stellaris Megacorp Build (4.6): Best Corporate and Criminal Syndicate Build",
+      "post_url": "https://gamerofpassion.com/stellaris-megacorp-build/",
+      "published": "2026-12-20T08:00:00Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Dedicember",
+      "post_url": "https://rishidass.net/posts/dedicember",
+      "published": "2026-12-20T07:37:00Z"
+    },
+    {
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "Neurodivergence, and how an unexpected compliment led to the relief of a lot of social anxiety",
+      "post_url": "https://hollie.eilloh.net/posts/neurodivergence-and-how-an-unexpected-compliment-led-to-the-relief-of-a-lot-of-social-anxiety",
+      "published": "2026-12-20T06:43:18Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "ASOS Used Some AI-Generated Models Without Labeling Them. Agencies Want Disclosure Required",
+      "post_url": "https://joho-todai.com/en/asos-ai-generated-models-undisclosed-agencies-demand-transparency/",
+      "published": "2026-12-20T06:32:00Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "#SilentSunday ⛪",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/20/silentsunday-%e2%9b%aa/",
+      "published": "2026-12-20T06:00:00Z"
+    },
+    {
+      "blog_title": "Chasing Dings!",
+      "blog_url": "https://chasingdings.com/",
+      "feed_url": "https://chasingdings.com/?feed=rss2",
+      "post_title": "Day 3: Dominus Automa (again)",
+      "post_url": "https://chasingdings.com/2026/12/19/day-3-dominus-automa-again/",
+      "published": "2026-12-20T04:41:48Z"
+    },
+    {
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the Eleventh Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/19/on-the-eleventh-day-of-giftmas",
+      "published": "2026-12-20T03:28:00Z"
+    },
     {
       "blog_title": "Brennan Day",
       "blog_url": "https://brennan.day/",
@@ -14,156 +134,36 @@
       "published": "2026-12-20T03:00:00Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "$199 Windows 11 Laptop Had About 200 MB Free Out of the Box in Hands-On Test, With 4 GB at the Minimum",
-      "post_url": "https://joho-todai.com/en/windows-11-notebook-199-dollars-200mb-memory-4gb-minimum/",
-      "published": "2026-12-19T22:04:00Z"
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "The Family Stone (2005) — ⭐⭐⭐ (3/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/19/the-family-stone/",
-      "published": "2026-12-19T21:17:02Z"
-    },
-    {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Holiday memories",
-      "post_url": "https://www.kgadams.net/life/holiday-memories",
-      "published": "2026-12-19T20:08:57Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Is That Supposed To Be Some Kind Of Threat?",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/is-that-supposed-to-be-some-kind-of.html",
-      "published": "2026-12-19T19:46:50Z"
-    },
-    {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "MLB Bans Pride Night Uniform Exceptions Because Some Players Are Homophobic Twits",
-      "post_url": "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/",
-      "published": "2026-12-19T19:38:54Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "I didn’t buy FF Resonance (yet)...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-19-i-didnt-buy-ff",
-      "published": "2026-12-19T19:16:00Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Links: Joy and the web",
-      "post_url": "https://francescrossley.com/links-joy-and-the-web/",
-      "published": "2026-12-19T18:00:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Immich 4.0公開、外部ライブラリの再スキャンを最大約14倍高速化。パスキーにも対応",
-      "post_url": "https://joho-todai.com/immich-4-0-external-library-rescan-14x-faster-passkey-support/",
-      "published": "2026-12-19T17:56:00Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Friday Bullet Points on Saturday About the End of EA and Other Items",
-      "post_url": "https://tagn.wordpress.com/2026/12/19/friday-bullet-points-on-saturday-about-the-end-of-ea-and-other-items/",
-      "published": "2026-12-19T17:15:28Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Divinity Original Sin 2 Companions Tier List (Definitive Edition): Every Origin Ranked and Where to Recruit Them",
-      "post_url": "https://gamerofpassion.com/divinity-original-sin-2-companions/",
-      "published": "2026-12-19T17:00:00Z"
-    },
-    {
-      "blog_title": "Words Under My Name",
-      "blog_url": "https://wordsundermyname.wordpress.com/",
-      "feed_url": "https://wordsundermyname.wordpress.com/feed/",
-      "post_title": "12/19/2026 – Post-Game Carnage Report",
-      "post_url": "https://wordsundermyname.wordpress.com/2026/12/19/12-19-2026-post-game-carnage-report/",
-      "published": "2026-12-19T16:31:16Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Winter in Focus, Day 12: Belonging",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/19/winter-in-focus-day-belonging.html",
-      "published": "2026-12-19T15:52:48Z"
-    },
-    {
-      "blog_title": "Aeternus Gaming",
-      "blog_url": "http://aeternusgaming.nl/",
-      "feed_url": "http://aeternusgaming.nl/feed/",
-      "post_title": "Back in the Valley",
-      "post_url": "http://aeternusgaming.nl/2026/12/19/back-in-the-valley/",
-      "published": "2026-12-19T14:58:10Z"
-    },
-    {
-      "blog_title": "Sal's Blog",
-      "blog_url": "https://sals.place/",
-      "feed_url": "https://sals.place/feed/",
-      "post_title": "Added search",
-      "post_url": "https://sals.place/blog/added-search/",
-      "published": "2026-12-19T14:51:37Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Happy Birthday CC Creative Commons @ 25",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/19/happy-birthday-cc-creative-commons-25/",
-      "published": "2026-12-19T14:14:14Z"
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "一次創作オンリーの裏でWEBコミ同人祭のネップリの作業をして…",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1315",
-      "published": "2026-12-19T13:44:55Z"
-    },
-    {
-      "blog_title": "わくパンの思考のかけら",
-      "blog_url": "https://wakupanbouquet.hatenablog.com/",
-      "feed_url": "https://wakupanbouquet.hatenablog.com/rss",
-      "post_title": "2026-W51 週報 ひさびさ",
-      "post_url": "https://wakupanbouquet.hatenablog.com/entry/2026/12/19/221426",
-      "published": "2026-12-19T13:14:26Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Mutant Roundtable: Which Christmas movies do we deeply hate?",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/19/mutant-roundtable-what-christmas-movies-do-we-deeply-hate/",
-      "published": "2026-12-19T13:00:43Z"
-    },
-    {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
       "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 19)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-19T10:59:43Z"
+      "post_title": "note - German houseparty",
+      "post_url": "https://pretendtypewriter.net/note-german-houseparty/",
+      "published": "2026-12-20T01:06:16Z"
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Sunday, 20 December 2026",
+      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-20.html",
+      "published": "2026-12-20T00:00:00Z"
+    },
+    {
+      "blog_title": "コーポ雪原",
+      "blog_url": "https://coop-setsugen.com/",
+      "feed_url": "https://coop-setsugen.com/feed.xml",
+      "post_title": "リアクション",
+      "post_url": "https://coop-setsugen.com/essay/2026/12/20/",
+      "published": "2026-12-20T00:00:00Z"
+    },
+    {
+      "blog_title": "Newsonaut",
+      "blog_url": "https://www.newsonaut.com/",
+      "feed_url": "https://www.newsonaut.com/rss",
+      "post_title": "Was it really only four years ago that ChatGPT came out?",
+      "post_url": "https://www.newsonaut.com/articles/was-it-really-only-four-years-ago-that-chatgpt-came-out",
+      "published": "2026-12-19T23:44:35Z"
     }
   ]
 }
