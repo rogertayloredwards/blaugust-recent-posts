@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:59:31.161020Z",
-  "source_generated_at": "2026-12-22T14:58:58.631139Z",
+  "generated_at": "2026-12-22T23:49:48.114596Z",
+  "source_generated_at": "2026-12-22T23:49:20.237847Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
@@ -8,13 +8,157 @@
   "summary_count": 19,
   "posts": [
     {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Toxic relationships",
+      "post_url": "https://rishidass.net/posts/toxic-relationships",
+      "published": "2026-12-22T23:41:00Z",
+      "summary": "Rishi Dass describes toxic relationship patterns involving blame, unresolved hurt, unmet assumptions, refusal to accept responsibility, and the need for professional help."
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "7連勤！！ 今年もお疲れ！！",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/23/at-the-end-of-december/",
+      "published": "2026-12-22T23:00:00Z",
+      "summary": "The post reflects on relationship grievances, financial losses, emotional recovery, and plans to visit Himeji Castle while considering local history, food, transportation, and winter travel."
+    },
+    {
+      "blog_title": "Ubergeek Kelly's World",
+      "blog_url": "https://www.kgadams.net/",
+      "feed_url": "https://www.kgadams.net/feed",
+      "post_title": "Mental stability",
+      "post_url": "https://www.kgadams.net/life/mental-stability",
+      "published": "2026-12-22T20:53:42Z",
+      "summary": "Kelly reflects on a psychotic breakdown, bipolar diagnosis, ongoing treatment with mood stabilizers and escitalopram, side effects, and lingering fears about mental stability and aging."
+    },
+    {
+      "blog_title": "Endgame Viable",
+      "blog_url": "https://endgameviable.com/",
+      "feed_url": "http://endgameviable.com/feed/",
+      "post_title": "NFL Week 15, End of the Road",
+      "post_url": "https://endgameviable.com/post/2026/12/nfl-week-15/",
+      "published": "2026-12-22T20:12:58Z",
+      "summary": "NFL Week 15 examines Washington’s collapse against Atlanta, the Giants’ NFC East lead, playoff standings, eliminated teams, and a fantasy football semifinal loss."
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "One thing I’m looking forward to with time...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-22-one-thing-im-looking",
+      "published": "2026-12-22T19:52:00Z",
+      "summary": "Jason looks forward to cycling more during Christmas time off, since darkness limits weekday rides, and shares a photograph of his bicycle."
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Cards, Papers, Letters - Silverian Ephemera",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/cards-papers-letters-silverian-ephemera.html",
+      "published": "2026-12-22T19:22:40Z",
+      "summary": "The writer examines Silver Palace’s noncombat activities, including Scarlet Gambit, newspaper publishing, Floradelle’s mail, and progressing the team’s Reputation."
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "For the love of the written word",
+      "post_url": "https://wrywriter.ca/posts/for-the-love-of-the-written-word",
+      "published": "2026-12-22T19:11:54Z",
+      "summary": "Blogging is portrayed as a spontaneous compulsion to share thoughts, preserve experiences, express creativity, and find therapy through writing whenever inspiration arises."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "Midwinter",
+      "post_url": "https://francescrossley.com/midwinter-winter-2026/",
+      "published": "2026-12-22T18:00:00Z",
+      "summary": "A personal reflection on the winter solstice covers seasonal celebrations, Christmas and New Year plans, winter reading, and coping with the difficult months ahead."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Grim Dawn Roguelike Dungeons Ranked (1.3): Keys, Locations and Best Loot",
+      "post_url": "https://gamerofpassion.com/grim-dawn-roguelike-dungeons/",
+      "published": "2026-12-22T17:49:50Z",
+      "summary": "Grim Dawn’s roguelike dungeons are ranked by loot value, difficulty, locations, Skeleton Key costs, exclusive drops, crafting materials, and entry rules."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Malicious Code Runs on piwheels for Raspberry Pi, Prompting Rebuilds of About 600 Package Versions",
+      "post_url": "https://joho-todai.com/en/raspberry-pi-piwheels-malicious-code-600-versions-rebuilt/",
+      "published": "2026-12-22T16:36:00Z",
+      "summary": "Malicious code in four PyPI packages compromised piwheels build machines, prompting investigation, removal of 14 packages, and rebuilding approximately 600 potentially affected versions."
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Raspberry Pi向けのpiwheelsで不正コードが実行され、約600バージョンを再ビルド",
+      "post_url": "https://joho-todai.com/raspberry-pi-piwheels-malicious-code-600-versions-rebuilt/",
+      "published": "2026-12-22T16:36:00Z",
+      "summary": null
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "Over the Hill Desert Cruising, Updates, and Plans",
+      "post_url": "https://tagn.wordpress.com/2026/12/22/over-the-hill-desert-cruising-updates-and-plans/",
+      "published": "2026-12-22T16:15:08Z",
+      "summary": "The post recounts desert driving in Over the Hill to photograph wildlife and collect meteorites, alongside Winter Update features and the game’s 2027 roadmap."
+    },
+    {
+      "blog_title": "Newsonaut",
+      "blog_url": "https://www.newsonaut.com/",
+      "feed_url": "https://www.newsonaut.com/rss",
+      "post_title": "Now I know why so many people don’t change the name of their Wi-Fi network",
+      "post_url": "https://www.newsonaut.com/articles/now-i-know-why-so-many-people-dont-change-the-name-of-their-wi-fi-network",
+      "published": "2026-12-22T16:14:12Z",
+      "summary": "A homeowner recounts struggling to rename their Wi-Fi network, discovering that complicated router apps and reconnecting every device make the process burdensome."
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "Now hosted on Polymaths Pages",
+      "post_url": "https://joelchrono.xyz/blog/now-hosted-on-polymaths-pages/",
+      "published": "2026-12-22T15:30:00Z",
+      "summary": "Joelchrono describes moving the website from Vercel to Polymaths Pages after exceeding free CDN limits, configuring DNS, and developing a manual Jekyll upload workflow."
+    },
+    {
+      "blog_title": "Musings Over Pints and Coffee",
+      "blog_url": "https://musingsoverpintsandcoffee.wordpress.com",
+      "feed_url": "https://musingsoverpintsandcoffee.wordpress.com/feed/",
+      "post_title": "My Year in Blogging",
+      "post_url": "https://musingsoverpintsandcoffee.wordpress.com/2026/12/22/my-year-in-blogging/",
+      "published": "2026-12-22T15:24:48Z",
+      "summary": "A year-end review examines blogging consistency, readership growth, LinkedIn referrals, popular posts about retirement, changing subjects, reader engagement, and plans for 2027."
+    },
+    {
+      "blog_title": "Orbital Martian",
+      "blog_url": "https://orbitalmartian.polymaths.page/",
+      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
+      "post_title": "Week Notes - 51",
+      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-22-week-notes-51/",
+      "published": "2026-12-22T15:20:00Z",
+      "summary": "Week Notes - 51 covers a Christmas-break week involving FlightGear development, YouTube viewing, Pocket Pilots, no reading or writing, podcasts, and reduced work hours."
+    },
+    {
       "blog_title": "Toby Geeks Out",
       "blog_url": "https://tobygeeksout.micro.blog/",
       "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Word Nerd Alert: Conscientious",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/22/word-nerd-alert-conscientious.html",
-      "published": "2026-12-22T14:57:48Z",
-      "summary": "The post defines “conscientious,” explaining its meanings as careful and meticulous behavior and conduct guided by conscience."
+      "post_title": "📸 On This Day: Elkhorn City Riverwalk",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/22/on-this-day-elkhorn-city.html",
+      "published": "2026-12-22T15:09:10Z",
+      "summary": "A photograph from ten years ago recalls Elkhorn City’s Riverwalk, or Blue Line Trail, its community art origins, features, and railroad-inspired name."
     },
     {
       "blog_title": "MMOList",
@@ -42,150 +186,6 @@
       "post_url": "https://eofftvreview.wordpress.com/2026/12/22/slaughter-claus-2011/",
       "published": "2026-12-22T13:13:58Z",
       "summary": "Slaughter Claus follows a murderous Santa figure and Bi-Polar Elf #19 through disconnected violent vignettes, emphasizing crude effects, poor acting, and deliberately chaotic storytelling."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Windows 11 December Updates Fail With 0x800736b3 on Some PCs, With No Known-Issue Listing",
-      "post_url": "https://joho-todai.com/en/windows-11-december-update-0x800736b3-error/",
-      "published": "2026-12-22T13:09:00Z",
-      "summary": "Windows 11 26H2 users report December updates KB5143579 and KB5143899 failing with error 0x800736b3, while Microsoft’s repair coverage remains unclear."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Windows 11の12月更新、一部PCで0x800736b3が出て失敗 既知の問題に記載なし",
-      "post_url": "https://joho-todai.com/windows-11-december-update-0x800736b3-error/",
-      "published": "2026-12-22T13:09:00Z",
-      "summary": null
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Silent Night, Deadly Night (1984) — Have you been naughty or nice this year?",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/22/silent-night-deadly-night-1984-have-you-been-naughty-or-nice-this-year/",
-      "published": "2026-12-22T13:00:40Z",
-      "summary": "Mutant Reviewers examines Silent Night, Deadly Night, recounting its controversial release, traumatic Santa-themed premise, murderous protagonist, and subsequent cult following."
-    },
-    {
-      "blog_title": "The Nosy Gamer",
-      "blog_url": "https://nosygamer.blogspot.com/",
-      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
-      "post_title": "The Three Epochs of New Eden: A Macroeconomic History of EVE Online",
-      "post_url": "https://nosygamer.blogspot.com/2026/12/the-three-epochs-of-new-eden.html",
-      "published": "2026-12-22T12:00:00Z",
-      "summary": "The article presents EVE Online’s history through three macroeconomic epochs, linking sovereignty mechanics, geopolitical conflicts, corporate finances, monetization controversies, and subscription trends."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Keeping data local",
-      "post_url": "https://rishidass.net/posts/keeping-data-local",
-      "published": "2026-12-22T11:39:00Z",
-      "summary": "Rishi Dass weighs cloud-service data breaches against local storage, advocating regular backups and selective syncing while acknowledging cloud convenience across devices."
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "HOMAGO",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/22/homago-3/",
-      "published": "2026-12-22T11:22:06Z",
-      "summary": "A doodle from NomadWarMachine’s study walls responds to a Daily Create prompt about expressing affection for the Daily Creates without mentioning #DS106."
-    },
-    {
-      "blog_title": "Bavatuesdays",
-      "blog_url": "https://bavatuesdays.com",
-      "feed_url": "http://bavatuesdays.com/feed/",
-      "post_title": "Digital Freedom Across Time",
-      "post_url": "https://bavatuesdays.com/digital-freedom-across-time/",
-      "published": "2026-12-22T10:17:56Z",
-      "summary": "The SFSCON exhibition explored digital preservation through hands-on displays featuring Super Mario Bros., DOOM, vintage hardware, emulation, and FPGA recreations."
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Inventory Full Advent Calendar 2026 - Day 22",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01600418007.html",
-      "published": "2026-12-22T09:07:06Z",
-      "summary": "Day 22 features “Mistletoe” by Sophia Stel and “Mistletoe” by Indigo Girls."
-    },
-    {
-      "blog_title": "Overage-Gaming",
-      "blog_url": "https://overage-gaming.com/",
-      "feed_url": "https://overage-gaming.com/feed/",
-      "post_title": "Golden Swirl – Dodge, Draw, Destroy – The Deckbuilder That Fights Back (Gameplay)",
-      "post_url": "https://overage-gaming.com/2026/12/22/golden-swirl-dodge-draw-destroy-the-deckbuilder-that-fights-back-gameplay/",
-      "published": "2026-12-22T08:01:00Z",
-      "summary": "A gameplay feature presents Golden Swirl, a dark-fantasy action deckbuilder combining tactical movement, semi-real-time combat, customizable heroes, relics, runes, and branching dungeon runs."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Stellaris Hive Mind Build (4.6): Best Hive, Devouring Swarm and Terravore Builds",
-      "post_url": "https://gamerofpassion.com/stellaris-hive-mind-build/",
-      "published": "2026-12-22T08:00:00Z",
-      "summary": "The guide presents four Stellaris 4.6.2 Hive Mind builds, covering origins, traits, civics, ascension paths, DLC requirements, and strategies for wide expansion, warfare, and planetary consumption."
-    },
-    {
-      "blog_title": "Beyond the Horizon",
-      "blog_url": "https://blog.spencermagnusson.com",
-      "feed_url": "https://blog.spencermagnusson.com/feed.xml",
-      "post_title": "Transitioning from Windows to Linux",
-      "post_url": "https://blog.spencermagnusson.com/transitioning_to_linux/",
-      "published": "2026-12-22T07:00:00Z",
-      "summary": "The article recounts a Windows user’s planned transition to Linux, covering hardware and software audits, NVIDIA compatibility, alternatives, emulation, distributions, and desktop environments."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Journal – Week 51, December 2026",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/22/journal-week-51-december-2026/",
-      "published": "2026-12-22T06:00:00Z",
-      "summary": "Cynni describes a difficult week with depression, exhaustion, missed family celebrations, cancelled physical therapy, caregiving for Koa, supportive friends, and gradual efforts to rest and recover."
-    },
-    {
-      "blog_title": "Tobold's Blog",
-      "blog_url": "http://tobolds.blogspot.com/",
-      "feed_url": "http://feeds2.feedburner.com/ToboldsBlog",
-      "post_title": "Getting value out of new tools",
-      "post_url": "http://tobolds.blogspot.com/2026/12/getting-value-out-of-new-tools.html",
-      "published": "2026-12-22T05:30:00Z",
-      "summary": "The piece critiques Paradox management’s forced AI adoption, arguing that new tools require training, workflow adjustments, oversight, and safeguards rather than threats and individual experimentation."
-    },
-    {
-      "blog_title": "Chasing Dings!",
-      "blog_url": "https://chasingdings.com/",
-      "feed_url": "https://chasingdings.com/?feed=rss2",
-      "post_title": "Day 5: Torturing Family with 3D Printing",
-      "post_url": "https://chasingdings.com/2026/12/21/day-5-torturing-family-with-3d-printing/",
-      "published": "2026-12-22T03:51:11Z",
-      "summary": "A grandparent describes using 3D printing to create elaborate gift-card puzzles, culminating in a challenging nested-cylinder maze for an eldest grandson’s birthday and Christmas."
-    },
-    {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Ueno 180h11",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-21-smtvv/",
-      "published": "2026-12-22T03:09:00Z",
-      "summary": "A gaming diary recounts progress through Shin Megami Tensei V: Vengeance’s Ueno area, covering story developments, battles, party changes, quests, grinding, and plans for the Empyrean."
-    },
-    {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "XKCD, CJ the X, and Anna's Archive: INTERNET 2027",
-      "post_url": "https://brennan.day/xkcd-cj-the-x-and-annas-archive-internet-2027/",
-      "published": "2026-12-22T03:00:00Z",
-      "summary": "Brennan Day connects Anna’s Archive’s shutdown, corporate Internet design, generative AI, and IndieWeb debates to concerns about creating a more humane digital space."
     }
   ]
 }
