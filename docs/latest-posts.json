@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-22T23:49:20.237847Z",
+  "generated_at": "2026-12-23T14:53:02.853156Z",
   "feed_count": 360,
-  "successful_feeds": 328,
-  "failed_feeds": 32,
+  "successful_feeds": 313,
+  "failed_feeds": 47,
   "post_count": 20,
   "posts": [
     {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Toxic relationships",
-      "post_url": "https://rishidass.net/posts/toxic-relationships",
-      "published": "2026-12-22T23:41:00Z"
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "note - Xmas groceries",
+      "post_url": "https://pretendtypewriter.net/note-xmas-groceries/",
+      "published": "2026-12-23T14:49:58Z"
     },
     {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "7連勤！！ 今年もお疲れ！！",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/23/at-the-end-of-december/",
-      "published": "2026-12-22T23:00:00Z"
-    },
-    {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Mental stability",
-      "post_url": "https://www.kgadams.net/life/mental-stability",
-      "published": "2026-12-22T20:53:42Z"
-    },
-    {
-      "blog_title": "Endgame Viable",
-      "blog_url": "https://endgameviable.com/",
-      "feed_url": "http://endgameviable.com/feed/",
-      "post_title": "NFL Week 15, End of the Road",
-      "post_url": "https://endgameviable.com/post/2026/12/nfl-week-15/",
-      "published": "2026-12-22T20:12:58Z"
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Flying Dalek Cat",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/23/flying-dalek-cat/",
+      "published": "2026-12-23T14:33:57Z"
     },
     {
       "blog_title": "JASON JOURNALS",
       "blog_url": "https://jasonjournals.com/",
       "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "One thing I’m looking forward to with time...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-22-one-thing-im-looking",
-      "published": "2026-12-22T19:52:00Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Cards, Papers, Letters - Silverian Ephemera",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/cards-papers-letters-silverian-ephemera.html",
-      "published": "2026-12-22T19:22:40Z"
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "For the love of the written word",
-      "post_url": "https://wrywriter.ca/posts/for-the-love-of-the-written-word",
-      "published": "2026-12-22T19:11:54Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Midwinter",
-      "post_url": "https://francescrossley.com/midwinter-winter-2026/",
-      "published": "2026-12-22T18:00:00Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Grim Dawn Roguelike Dungeons Ranked (1.3): Keys, Locations and Best Loot",
-      "post_url": "https://gamerofpassion.com/grim-dawn-roguelike-dungeons/",
-      "published": "2026-12-22T17:49:50Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Malicious Code Runs on piwheels for Raspberry Pi, Prompting Rebuilds of About 600 Package Versions",
-      "post_url": "https://joho-todai.com/en/raspberry-pi-piwheels-malicious-code-600-versions-rebuilt/",
-      "published": "2026-12-22T16:36:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Raspberry Pi向けのpiwheelsで不正コードが実行され、約600バージョンを再ビルド",
-      "post_url": "https://joho-todai.com/raspberry-pi-piwheels-malicious-code-600-versions-rebuilt/",
-      "published": "2026-12-22T16:36:00Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Over the Hill Desert Cruising, Updates, and Plans",
-      "post_url": "https://tagn.wordpress.com/2026/12/22/over-the-hill-desert-cruising-updates-and-plans/",
-      "published": "2026-12-22T16:15:08Z"
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Now I know why so many people don’t change the name of their Wi-Fi network",
-      "post_url": "https://www.newsonaut.com/articles/now-i-know-why-so-many-people-dont-change-the-name-of-their-wi-fi-network",
-      "published": "2026-12-22T16:14:12Z"
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Now hosted on Polymaths Pages",
-      "post_url": "https://joelchrono.xyz/blog/now-hosted-on-polymaths-pages/",
-      "published": "2026-12-22T15:30:00Z"
-    },
-    {
-      "blog_title": "Musings Over Pints and Coffee",
-      "blog_url": "https://musingsoverpintsandcoffee.wordpress.com",
-      "feed_url": "https://musingsoverpintsandcoffee.wordpress.com/feed/",
-      "post_title": "My Year in Blogging",
-      "post_url": "https://musingsoverpintsandcoffee.wordpress.com/2026/12/22/my-year-in-blogging/",
-      "published": "2026-12-22T15:24:48Z"
-    },
-    {
-      "blog_title": "Orbital Martian",
-      "blog_url": "https://orbitalmartian.polymaths.page/",
-      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
-      "post_title": "Week Notes - 51",
-      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-22-week-notes-51/",
-      "published": "2026-12-22T15:20:00Z"
+      "post_title": "A Tech Review Opportunity Declined",
+      "post_url": "https://jasonjournals.com/posts/a-tech-review-opportunity-declined",
+      "published": "2026-12-23T14:33:53Z"
     },
     {
       "blog_title": "Toby Geeks Out",
       "blog_url": "https://tobygeeksout.micro.blog/",
       "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "📸 On This Day: Elkhorn City Riverwalk",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/22/on-this-day-elkhorn-city.html",
-      "published": "2026-12-22T15:09:10Z"
+      "post_title": "Word Nerd Alert: Clepe",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/23/word-nerd-alert-clepe.html",
+      "published": "2026-12-23T14:30:00Z"
     },
     {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "عيد الميلاد في Mabinogi لعام 2026 وكيفية الحصول على القبعة في عشر مهمات يومية",
-      "post_url": "https://mmolist.com/ar/news/mabinogi-sleighing-across-erinn-ar-40a1efe/",
-      "published": "2026-12-22T14:50:36Z"
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "人の言葉選びはChatGPTに似てきたのか 73万時間を超す英語の会話を分析",
+      "post_url": "https://joho-todai.com/chatgpt-language-patterns-730000-hours-english-analysis/",
+      "published": "2026-12-23T13:50:00Z"
     },
     {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "DECORATING FOR XMAS: BLOG EDITION",
-      "post_url": "https://pretendtypewriter.net/decorating-for-xmas-blog-edition/",
-      "published": "2026-12-22T13:35:00Z"
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "ネップリの作業全然進んでない！！！",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1318",
+      "published": "2026-12-23T13:12:14Z"
     },
     {
-      "blog_title": "The EOFFTV Review",
-      "blog_url": "https://eofftvreview.wordpress.com",
-      "feed_url": "https://eofftvreview.wordpress.com/feed/",
-      "post_title": "Slaughter Claus (2011)",
-      "post_url": "https://eofftvreview.wordpress.com/2026/12/22/slaughter-claus-2011/",
-      "published": "2026-12-22T13:13:58Z"
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Holly’s Holiday (2011) — Mannequins are oblivious perfectionists",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/23/hollys-holiday-2011-mannequins-are-oblivious-perfectionists/",
+      "published": "2026-12-23T13:00:36Z"
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Inventory Full Advent Calendar 2026 - Day 23",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/inventory-full-advent-calendar-2026-day_01546766174.html",
+      "published": "2026-12-23T12:02:34Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "November Microsoft 365 Outage Directly Affected 43% of UK Businesses With 10 or More Employees",
+      "post_url": "https://joho-todai.com/en/microsoft-365-outage-november-43-percent-uk-companies/",
+      "published": "2026-12-23T09:44:00Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Stellaris Council Positions Tier List (4.6): Every Councilor Ranked",
+      "post_url": "https://gamerofpassion.com/stellaris-council-positions/",
+      "published": "2026-12-23T08:00:00Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Some Koa snaps and vids 🐾",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/23/some-koa-snaps-and-vids-%f0%9f%90%be/",
+      "published": "2026-12-23T06:00:39Z"
+    },
+    {
+      "blog_title": "Chasing Dings!",
+      "blog_url": "https://chasingdings.com/",
+      "feed_url": "https://chasingdings.com/?feed=rss2",
+      "post_title": "Day 6: Kunark in EverQuest Legends",
+      "post_url": "https://chasingdings.com/2026/12/22/day-6-kunark-in-everquest-legends/",
+      "published": "2026-12-23T04:22:32Z"
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "Shin Megami Tensei V: Vengeance - Shinobazu Pond - 181h45",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-22-smtvv/",
+      "published": "2026-12-23T03:58:29Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "‘The Night Steve Jobs Returned to Apple’—A Photographic Treasure Trove",
+      "post_url": "https://www.flickr.com/photos/tpoholmes/albums/72157633089256151/",
+      "published": "2026-12-23T02:44:02Z"
+    },
+    {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "Something is Wrong With the Library thoughts",
+      "post_url": "https://virtualmoose.org/2026/12/22/something-is-wrong-with-the-library-thoughts/",
+      "published": "2026-12-23T02:33:23Z"
+    },
+    {
+      "blog_title": "Aywren's Nook",
+      "blog_url": "https://www.aywren.com/",
+      "feed_url": "https://aywren.com/feed.xml",
+      "post_title": "On the Thirteenth Day of Giftmas",
+      "post_url": "https://aywren.com/2026/12/22/on-the-thirteenth-day-of-giftmas",
+      "published": "2026-12-23T01:14:53Z"
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "Club Kid (2026) — ⭐⭐⭐⭐ (4/5)",
+      "post_url": "https://michaelharley.net/watching/2026/12/22/club-kid/",
+      "published": "2026-12-23T00:47:40Z"
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Wednesday, 23 December 2026",
+      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-23.html",
+      "published": "2026-12-23T00:00:00Z"
+    },
+    {
+      "blog_title": "Juha-Matti Santala",
+      "blog_url": "https://hamatti.org/",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "post_title": "Merry Christmas and happy holidays",
+      "post_url": "https://hamatti.org/posts/merry-christmas-2026/",
+      "published": "2026-12-23T00:00:00Z"
+    },
+    {
+      "blog_title": "Tommyeveryday",
+      "blog_url": "https://tommyeveryday.mataroa.blog",
+      "feed_url": "https://tommyeveryday.mataroa.blog/rss/",
+      "post_title": "Wednesday December 23, 2025",
+      "post_url": "https://tommyeveryday.mataroa.blog/blog/wednesday-december-23-2025/",
+      "published": "2026-12-23T00:00:00Z"
     }
   ]
 }
