@@ -1,10 +1,146 @@
 {
-  "generated_at": "2026-12-24T14:50:07.000530Z",
+  "generated_at": "2026-12-24T23:27:18.300867Z",
   "feed_count": 360,
-  "successful_feeds": 327,
-  "failed_feeds": 33,
+  "successful_feeds": 329,
+  "failed_feeds": 31,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "姫路城前夜～千姫～",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/25/himeji-castle1/",
+      "published": "2026-12-24T23:08:57Z"
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "My Gingerbread Snowmen Look Like Ghosts",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/24/my-gingerbread-snowmen-look-like.html",
+      "published": "2026-12-24T22:59:14Z"
+    },
+    {
+      "blog_title": "Kimberly Hirsh",
+      "blog_url": "https://kimberlyhirsh.com/",
+      "feed_url": "https://kimberlyhirsh.com/feed.xml",
+      "post_title": "2026 in review",
+      "post_url": "https://kimberlyhirsh.com/2026/12/24/in-review.html",
+      "published": "2026-12-24T21:16:51Z"
+    },
+    {
+      "blog_title": "Frostilyte Writes",
+      "blog_url": "https://frostilyte.ca/",
+      "feed_url": "https://frostilyte.ca/feed/",
+      "post_title": "Handshakes: Hands On Review",
+      "post_url": "https://frostilyte.ca/2026/12/24/handshakes-hands-on-review/",
+      "published": "2026-12-24T19:59:31Z"
+    },
+    {
+      "blog_title": "Leekscosycorner",
+      "blog_url": "https://leekscosycorner.com/",
+      "feed_url": "https://leekscosycorner.com/feed/",
+      "post_title": "Indie Games: Highlights, Thanks and Looking Back on 2026",
+      "post_url": "https://leekscosycorner.com/2026/12/24/indie-games-highlights-and-thanks/",
+      "published": "2026-12-24T19:00:08Z"
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Crown prep on #2",
+      "post_url": "https://nosrednayduj.dreamwidth.org/194062.html",
+      "published": "2026-12-24T18:44:36Z"
+    },
+    {
+      "blog_title": "The Capsule Critic",
+      "blog_url": "https://thecapsulecritic.com/blog/",
+      "feed_url": "https://thecapsulecritic.com/feed/",
+      "post_title": "NIGHT OF THE EAGLE / BURN, WITCH, BURN (1962): Forgotten Occult Thriller Is Worth Rediscovering",
+      "post_url": "https://thecapsulecritic.com/2026/12/24/night-of-the-eagle-burn-witch-burn-1962-forgotten-occult-thriller-is-worth-rediscovering/",
+      "published": "2026-12-24T17:28:38Z"
+    },
+    {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "Did my annual playthrough of the Jazz Jackrabbit holiday episodes",
+      "post_url": "https://virtualmoose.org/2026/12/24/did-my-annual-playthrough-of-the-jazz-jackrabbit-holiday-episodes/",
+      "published": "2026-12-24T17:23:22Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Divinity Original Sin 2 Respec Guide: Magic Mirror, When You Can Respec and What Resets",
+      "post_url": "https://gamerofpassion.com/dos2-respec/",
+      "published": "2026-12-24T17:00:00Z"
+    },
+    {
+      "blog_title": "Gridranger",
+      "blog_url": "https://blog.gridranger.dev/",
+      "feed_url": "https://gridranger.frama.io/feeds/all.atom.xml",
+      "post_title": "Christmas baking fusion",
+      "post_url": "https://blog.gridranger.dev/eyespace-2026/?focus=post-2026-12-24",
+      "published": "2026-12-24T16:55:00Z"
+    },
+    {
+      "blog_title": "BurgeonLab",
+      "blog_url": "https://burgeonlab.com/",
+      "feed_url": "https://burgeonlab.com/all/feed.xml",
+      "post_title": "Cyberattacks in Hong Kong: Patterns & Risk Reduction",
+      "post_url": "https://burgeonlab.com/blog/layperson-thoughts-action-on-cyberattacks/",
+      "published": "2026-12-24T16:44:03Z"
+    },
+    {
+      "blog_title": "Kay Talks Games",
+      "blog_url": "https://kaytalksgames.wordpress.com/",
+      "feed_url": "https://kaytalksgames.wordpress.com/feed/",
+      "post_title": "Happy Holidays!",
+      "post_url": "https://kaytalksgames.wordpress.com/2026/12/24/happy-holidays/",
+      "published": "2026-12-24T16:23:24Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "First Evidence of a Star's Magnetic Field Drawing Away a Planet's Atmosphere? Hubble Observes Infalling Hydrogen",
+      "post_url": "https://joho-todai.com/en/stellar-magnetic-field-strips-planet-atmosphere-hubble/",
+      "published": "2026-12-24T16:22:00Z"
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "恒星の磁場が惑星の大気を引き込む初の例か。ハッブルが恒星へ落ちる水素を観測",
+      "post_url": "https://joho-todai.com/stellar-magnetic-field-strips-planet-atmosphere-hubble/",
+      "published": "2026-12-24T16:22:00Z"
+    },
+    {
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "WoW Forever, Returning to the Ruins of Lordaeron, and Some Levels",
+      "post_url": "https://tagn.wordpress.com/2026/12/24/wow-forever-returning-to-the-ruins-of-lordaeron-and-some-levels/",
+      "published": "2026-12-24T16:15:46Z"
+    },
+    {
+      "blog_title": "The EOFFTV Review",
+      "blog_url": "https://eofftvreview.wordpress.com",
+      "feed_url": "https://eofftvreview.wordpress.com/feed/",
+      "post_title": "The Man with the Bag (2026)",
+      "post_url": "https://eofftvreview.wordpress.com/2026/12/24/the-man-with-the-bag-2026/",
+      "published": "2026-12-24T15:55:36Z"
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "You Don't Need a Blank Page to Start Writing",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/24/you-dont-need-a-blank.html",
+      "published": "2026-12-24T15:00:00Z"
+    },
     {
       "blog_title": "African Music Forum",
       "blog_url": "https://amf.didiermary.fr/",
@@ -14,28 +150,12 @@
       "published": "2026-12-24T14:30:00Z"
     },
     {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Plans for Thousands of Offshore AI Data Centers Raise Concerns for Whales and Seabirds",
-      "post_url": "https://joho-todai.com/en/offshore-ai-data-centers-whale-seabird-concerns/",
-      "published": "2026-12-24T14:23:00Z"
-    },
-    {
       "blog_title": "The Tangent Space",
       "blog_url": "https://thetangent.space/",
       "feed_url": "https://thetangent.space/feed.xml",
-      "post_title": "A TangentSpace Christmas",
+      "post_title": "A TangentSpace Christmas potpourri",
       "post_url": "https://thetangent.space/2026/xmas/",
       "published": "2026-12-24T14:15:55Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Best Buyで64GB表記のCORSAIR再生PC、届いたのは32GB",
-      "post_url": "https://joho-todai.com/corsair-refurbished-pc-64gb-label-32gb-received/",
-      "published": "2026-12-24T14:08:00Z"
     },
     {
       "blog_title": "Inventory Full",
@@ -44,126 +164,6 @@
       "post_title": "When You Say You're A Casual Player, What Exactly Do You Mean By That?",
       "post_url": "https://bhagpuss.blogspot.com/2026/12/when-you-say-youre-casual-player-what.html",
       "published": "2026-12-24T13:56:12Z"
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Prepare for new year",
-      "post_url": "https://rishidass.net/posts/prepare-for-new-year",
-      "published": "2026-12-24T13:42:00Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "The Guardians of the Galaxy Holiday Special (2022) — I am Groot.",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/24/the-guardians-of-the-galaxy-holiday-special-2022-i-am-groot/",
-      "published": "2026-12-24T13:00:41Z"
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "2026 BLOGGING ADVENT CALENDAR (DAY 24)",
-      "post_url": "https://pretendtypewriter.net/2026-blogging-advent-calendar/",
-      "published": "2026-12-24T12:57:16Z"
-    },
-    {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "VerseMFD",
-      "post_url": "https://scopique.com/2026/12/24/versemfd/",
-      "published": "2026-12-24T12:55:37Z"
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "The Squirrrel on the Xmas Tree",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/24/the-squirrrel-on-the-xmas-tree/",
-      "published": "2026-12-24T12:27:04Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Hades Daedalus Hammers: Tier List and Best Pick for Every Weapon (Hades 1)",
-      "post_url": "https://gamerofpassion.com/hades-daedalus-hammer-tier-list/",
-      "published": "2026-12-24T08:00:00Z"
-    },
-    {
-      "blog_title": "Orbital Martian",
-      "blog_url": "https://orbitalmartian.polymaths.page/",
-      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
-      "post_title": "PC Planning",
-      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-24-pc-planning/",
-      "published": "2026-12-24T07:00:00Z"
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "Thursday 📺 Quote",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/24/thursday-%f0%9f%93%ba-quote/",
-      "published": "2026-12-24T06:00:00Z"
-    },
-    {
-      "blog_title": "I wonder, if I draw a line…",
-      "blog_url": "https://sheri42.net",
-      "feed_url": "https://sheri42.net/feed/",
-      "post_title": "Weekly WrapUp Art Gift Tags",
-      "post_url": "https://sheri42.net/2026/12/23/weekly-wrapup-art-gift-tags/",
-      "published": "2026-12-24T05:21:02Z"
-    },
-    {
-      "blog_title": "Chasing Dings!",
-      "blog_url": "https://chasingdings.com/",
-      "feed_url": "https://chasingdings.com/?feed=rss2",
-      "post_title": "Day 7: The worst Frosthaven scenario",
-      "post_url": "https://chasingdings.com/2026/12/23/day-7-the-worst-frosthaven-scenario/",
-      "published": "2026-12-24T03:47:30Z"
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Fourteenth Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/23/on-the-fourteenth-day-of-giftmas",
-      "published": "2026-12-24T03:00:00Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "The Biggest Full Moon of 2026 (And I Missed It)",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/23/the-biggest-full-moon-of.html",
-      "published": "2026-12-24T02:25:19Z"
-    },
-    {
-      "blog_title": "Divergent Rays' Blog",
-      "blog_url": "https://divergentrays.com/blog/",
-      "feed_url": "https://divergentrays.com/blog/blogfeed.xml",
-      "post_title": "Odds and Ends Tiaras",
-      "post_url": "https://divergentrays.com/blog/posts/2026-12-23-Odds-and-Ends-Tiaras.html",
-      "published": "2026-12-24T02:18:00Z"
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Unforgiven (1992) — ⭐⭐⭐⭐⭐ (5/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/23/unforgiven/",
-      "published": "2026-12-24T01:53:54Z"
-    },
-    {
-      "blog_title": "The Friendly Necromancer",
-      "blog_url": "http://thefriendlynecromancer.blogspot.com/",
-      "feed_url": "http://thefriendlynecromancer.blogspot.com/feeds/posts/default",
-      "post_title": "Arising to VR once again in Lumines Arise",
-      "post_url": "http://thefriendlynecromancer.blogspot.com/2026/12/arising-to-vr-once-again-in-lumines.html",
-      "published": "2026-12-24T00:18:28Z"
     }
   ]
 }
