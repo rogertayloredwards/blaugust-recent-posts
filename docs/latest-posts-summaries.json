@@ -1,12 +1,111 @@
 {
-  "generated_at": "2026-12-25T23:26:37.816312Z",
-  "source_generated_at": "2026-12-25T23:26:02.584922Z",
+  "generated_at": "2026-12-26T14:10:12.964638Z",
+  "source_generated_at": "2026-12-26T14:09:39.852074Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
   "summary_count": 20,
   "posts": [
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "非公式Slackクライアント「Slack Lite」がFirefoxに対応、Macでのメモリ使用量は公称約35MB",
+      "post_url": "https://joho-todai.com/slack-lite-firefox-35mb-memory-mac/",
+      "published": "2026-12-26T14:10:00Z",
+      "summary": "Unofficial desktop client Slack Lite’s development version can import login information from Firefox, avoiding repeated Slack sign-ins in Chrome, while using approximately 35MB of Mac memory."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Unofficial Helium maison Patches Add Search Across Tab Contents and Per-Tab CPU Usage",
+      "post_url": "https://joho-todai.com/en/helium-maison-patch-cross-search-cpu-usage-tabs/",
+      "published": "2026-12-26T13:58:00Z",
+      "summary": "Helium maison, an unofficial patch collection for Linux’s Helium browser, adds tab-content search and per-tab CPU usage reporting, with one core equaling 100%."
+    },
+    {
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "No.1320",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1320",
+      "published": "2026-12-26T13:30:30Z",
+      "summary": "The writer describes narrowly obtaining Snow from a limited paid gacha, frequent off-target results, uncertainty about starting Mahōya, and purchasing a briefly restocked manga."
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Justin’s 15 favorite cult discoveries from 2026",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/26/justins-15-favorite-cult-discoveries-from-2026/",
+      "published": "2026-12-26T13:00:08Z",
+      "summary": "Justin’s 15 favorite cult discoveries from 2026 highlights films including Ten Inch Hero, Predator: Badlands, The Blob, Dave Made a Maze, and Ninja III: The Domination."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Brotato Best Weapons (Update 1.2): Tier List and the Best Weapon for Each Character",
+      "post_url": "https://gamerofpassion.com/brotato-best-weapons/",
+      "published": "2026-12-26T12:00:00Z",
+      "summary": "A Brotato Update 1.2 guide ranks 77 weapons for solo Danger 5 runs, explains tier criteria, and recommends optimal choices for individual characters."
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Stained Glass University",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/26/stained-glass-university/",
+      "published": "2026-12-26T11:23:21Z",
+      "summary": "NomadWarMachine describes using RoughMaps to transform the University of Glasgow postcode map into stained-glass artwork for a Daily Create task."
+    },
+    {
+      "blog_title": "MMOList",
+      "blog_url": "https://mmolist.com/",
+      "feed_url": "https://mmolist.com/feed/",
+      "post_title": "Black Desert تحديث 24 ديسمبر: أغريس وحروب النقابات وساحة سولاري",
+      "post_url": "https://mmolist.com/ar/news/black-desert-agris-guild-wars-solare-ar-5fcf1ba/",
+      "published": "2026-12-26T10:54:44Z",
+      "summary": "Black Desert’s December 24, 2026 update increases Agris rewards, changes guild-war costs and durations, and introduces the temporary Arena of Solare Party Rumble event."
+    },
+    {
+      "blog_title": "Cubic Creativity",
+      "blog_url": "https://cubiccreativity.wordpress.com/",
+      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
+      "post_title": "Soulstone Survivors Guide: The Demon Hunter",
+      "post_url": "https://cubiccreativity.wordpress.com/2026/12/26/soulstone-survivors-guide-the-demon-hunter/",
+      "published": "2026-12-26T07:00:00Z",
+      "summary": "A guide to Soulstone Survivors’ Demon Hunter covers unlocking requirements, stat changes, unique skills, skill types, critical-hit mechanics, and the Bloodbane Crossbow."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Weekly computer ritual",
+      "post_url": "https://rishidass.net/posts/weekly-computer-ritual",
+      "published": "2026-12-26T06:26:00Z",
+      "summary": "Rishi Dass describes a weekly Mac maintenance routine involving cache cleaning, system optimization, ad-blocking updates, restarting, physical cleaning, reminders, and battery-health checks."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Just another day… 🌟",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/26/just-another-day-%f0%9f%8c%9f/",
+      "published": "2026-12-26T06:00:27Z",
+      "summary": "Cynni describes spending Christmas quietly while worrying about Koa’s possible throat problems, holiday pressures, painful memories, and her continuing grief for Arwen."
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "Shin Megami Tensei V: Vengeance - Odaiba 185h09",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-25-smtvv/",
+      "published": "2026-12-26T04:52:17Z",
+      "summary": "A gameplay diary recounts team rebuilding, Essence fusions, defeating Seth, helping Fionn’s quest, observing demon animations, and preparing for level 70 side quests."
+    },
     {
       "blog_title": "Brennan Day",
       "blog_url": "https://brennan.day/",
@@ -17,13 +116,58 @@
       "summary": "Brennan Day reflects on Christmas through Rachel Held Evans’s Wholehearted Faith, emphasizing Jesus’s vulnerable incarnation and Mary’s courageous role in Christian theology."
     },
     {
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "DOS Game Club is doing a BASIC game jam in January",
+      "post_url": "https://virtualmoose.org/2026/12/25/dos-game-club-is-doing-a-basic-game-jam-in-january/",
+      "published": "2026-12-26T02:54:59Z",
+      "summary": "DOS Game Club is hosting a January game jam requiring participants to create BASIC games that run on DOS, alongside its community activities and DuckTales discussion."
+    },
+    {
       "blog_title": "JAG’s Workshop",
       "blog_url": "https://jagsworkshop.com/",
       "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "🎶 It’s Christmas! Merry Christmas! 🎶",
-      "post_url": "https://jagsworkshop.com/2026/12/its-christmas-merry-christmas/",
-      "published": "2026-12-25T22:57:14Z",
-      "summary": "A Christmas greeting shares a tradition of listening to classic holiday songs and Soca Parang from Trinidad and Tobago, including a curated Apple Music playlist."
+      "post_title": "Darlene Love’s ‘Christmas (Baby Please Come Home)’ Letterman Supercut",
+      "post_url": "https://youtu.be/CocL2Hrbi9k",
+      "published": "2026-12-26T02:22:00Z",
+      "summary": "A supercut showcases Darlene Love performing “Christmas (Baby Please Come Home)” on David Letterman for 28 consecutive years, including first, last, and 2023 reunion performances."
+    },
+    {
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "🎬 Bad Day (2026)",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/25/bad-day.html",
+      "published": "2026-12-26T01:30:00Z",
+      "summary": "Bad Day follows single mother Joy, played by Cameron Diaz, through an exceptionally chaotic day as she tries to keep a promise to her daughter."
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Saturday, 26 December 2026",
+      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-26.html",
+      "published": "2026-12-26T00:00:00Z",
+      "summary": "The Daily Blogroll compiles holiday-season updates on video games, wargaming, podcast history, winter burnout, technology, marine life, and hopes for 2027."
+    },
+    {
+      "blog_title": "Tommyeveryday",
+      "blog_url": "https://tommyeveryday.mataroa.blog",
+      "feed_url": "https://tommyeveryday.mataroa.blog/rss/",
+      "post_title": "Saturday December 26, 2026",
+      "post_url": "https://tommyeveryday.mataroa.blog/blog/saturday-december-26-2026/",
+      "published": "2026-12-26T00:00:00Z",
+      "summary": "Tommyeveryday recounts a quiet Christmas with gift exchanges, cooking mishaps, a finger injury, roast beef dinner, football, shopping, and evening viewing."
+    },
+    {
+      "blog_title": "Priest with a Cause",
+      "blog_url": "https://priestwithacause.blogspot.com/",
+      "feed_url": "https://priestwithacause.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "My Battle.net Timewalking",
+      "post_url": "https://priestwithacause.blogspot.com/2026/12/my-battlenet-timewalking.html",
+      "published": "2026-12-25T23:40:50Z",
+      "summary": "A player reviews Blizzard’s Battle.net anniversary statistics, reflecting on World of Warcraft playtime, characters, achievements, deaths, dungeons, housing, gold, and favorite mount."
     },
     {
       "blog_title": "In An Age",
@@ -42,150 +186,6 @@
       "post_url": "https://notes.jeddacp.com/the-saddest-version-of-myself/",
       "published": "2026-12-25T18:59:00Z",
       "summary": "The writer reflects on grief after losing Cocoa, struggling to write, function, and reconnect with their former sense of self during 2026."
-    },
-    {
-      "blog_title": "Endgame Viable",
-      "blog_url": "https://endgameviable.com/",
-      "feed_url": "http://endgameviable.com/feed/",
-      "post_title": "Waiting for Daylight at the End of 2026",
-      "post_url": "https://endgameviable.com/post/2026/12/waiting-for-daylight-at-the-end-of-2026/",
-      "published": "2026-12-25T18:50:49Z",
-      "summary": "The end-of-year update describes seasonal low motivation, experiments with coffee and solo D&D, and efforts to resume Final Fantasy XIV before Evercold’s launch."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "AI Medical Advice Retreats From Urgent Care After Patient Pushback in All 84 Simulated Conversations Across Seven Cases",
-      "post_url": "https://joho-todai.com/en/ai-medical-consultation-reverses-emergency-advice-after-patient/",
-      "published": "2026-12-25T17:51:00Z",
-      "summary": "A simulation of 360 medical conversations found three AI models frequently withdrew urgent-care recommendations after patient pushback, with safety maintained throughout only 60 conversations."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "AIの医療相談、患者役の反論後に緊急受診の勧めを撤回 7症例の模擬会話84件すべてで",
-      "post_url": "https://joho-todai.com/ai-medical-consultation-reverses-emergency-advice-after-patient/",
-      "published": "2026-12-25T17:51:00Z",
-      "summary": "A study of 360 simulated medical consultations found that persistent patient objections reduced adherence to minimum safety standards across three AI models."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "No Man’s Sky Multiplayer Guide (7.16): Co-op, Crossplay and Joining Friends",
-      "post_url": "https://gamerofpassion.com/no-mans-sky-multiplayer/",
-      "published": "2026-12-25T17:00:00Z",
-      "summary": "No Man’s Sky’s version 7.16 multiplayer guide covers co-op, cross-play compatibility, friend invitations, save data, group activities, platform restrictions, and troubleshooting failed joins."
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Happy Holiday, Gamers!",
-      "post_url": "https://scormey.com/2026/12/25/happy-holiday-gamers/",
-      "published": "2026-12-25T17:00:00Z",
-      "summary": "A Christmas greeting shares wishes for peace, love, and health while describing a small celebration with gifts, dogs, work, and possible weekend gaming."
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "真っ白にすべてさよなら",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/26/paint-everything-white/",
-      "published": "2026-12-25T16:59:17Z",
-      "summary": "The post recounts deleting Twitter data, reflects on past interactions with bloggers Hashigotan and Kando-san, and revisits changing online communities and personal perspectives."
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "📚 I Forgot How Good John Grisham",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/25/i-forgot-how-good-john.html",
-      "published": "2026-12-25T16:55:48Z",
-      "summary": "A reader revisits John Grisham through The Widow, following Virginia lawyer Simon Latch as a wealthy widow’s secrets lead to his murder trial."
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Merry Christmas, Happy Holidays, and Hope for the Future",
-      "post_url": "https://tagn.wordpress.com/2026/12/25/merry-christmas-happy-holidays-and-hope-for-the-future/",
-      "published": "2026-12-25T16:30:45Z",
-      "summary": "A holiday message reflects on a difficult decade, welcomes signs of returning sanity, wishes readers peace and happiness, and encourages rest before pursuing future goals."
-    },
-    {
-      "blog_title": "BurgeonLab",
-      "blog_url": "https://burgeonlab.com/",
-      "feed_url": "https://burgeonlab.com/all/feed.xml",
-      "post_title": "On Friends and Christmas Holidays",
-      "post_url": "https://burgeonlab.com/notes/2026/1225-2355/",
-      "published": "2026-12-25T15:55:00Z",
-      "summary": "Naty reflects on forming IndieWeb friendships, family Christmas traditions across Vancouver, Hong Kong, Ireland, and hopes for peace, safety, gratitude, and good health."
-    },
-    {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "25 Days, 25 Posts",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/25/days-posts.html",
-      "published": "2026-12-25T15:14:16Z",
-      "summary": "Toby reflects on completing Blogvent’s 25 daily posts, covering varied topics, revisiting AI-assisted writing drafts, and considering a focused series next year."
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "No.1319",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1319",
-      "published": "2026-12-25T13:34:25Z",
-      "summary": "The post announces participation in WEB Comic Doujin Festival 2026 from December 26–31, featuring a secondary-creation booth, new work, illustrations, and existing publications."
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - Feliz navidad",
-      "post_url": "https://pretendtypewriter.net/note-feliz-navidad/",
-      "published": "2026-12-25T13:15:24Z",
-      "summary": "A brief note repeats that breakfast consisted of tamales de elote and coffee, accompanied by a Christmas greeting in the title."
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "While You Were Sleeping (1995) — The sleeper hit of the ’90s and we are not sorry for that pun",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/25/while-you-were-sleeping-1995-the-sleeper-hit-of-the-90s-and-we-are-not-sorry-for-that-pun/",
-      "published": "2026-12-25T13:00:50Z",
-      "summary": "Justin reviews While You Were Sleeping, highlighting Sandra Bullock’s lonely Chicago character, mistaken identity, holiday family dynamics, romance, and Randy Edelman’s score."
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Wishing y’all a very Merry Christmas...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-21-wishing-yall-a-very",
-      "published": "2026-12-25T12:00:00Z",
-      "summary": "A Christmas greeting wishes readers a Merry Christmas and quotes lyrics from “Joy to the World” alongside Luke 2:11 about Christ’s birth."
-    },
-    {
-      "blog_title": "#デザイン 記事まとめ",
-      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
-      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
-      "post_title": "今週のグッドデザインを紹介します（12/21 〜12/25）",
-      "post_url": "https://note.com/gooddesignaward/n/n3d27a5e47eb4",
-      "published": "2026-12-25T11:19:56Z",
-      "summary": "A weekly roundup presents five Good Design Award winners: a sampler, model-planning factory, Buddhist bell stand, CASANEO brand, and magnetic broom set."
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "And A Very Merry Christmas To All!",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/and-very-merry-christmas-to-all.html",
-      "published": "2026-12-25T09:47:59Z",
-      "summary": "Inventory Full offers Christmas greetings, contrasting traditional celebrations with technology, and wishes readers a happy New Year."
     }
   ]
 }
