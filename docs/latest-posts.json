@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-27T14:33:48.931901Z",
+  "generated_at": "2026-12-27T22:51:53.128682Z",
   "feed_count": 360,
-  "successful_feeds": 304,
-  "failed_feeds": 56,
+  "successful_feeds": 326,
+  "failed_feeds": 34,
   "post_count": 20,
   "posts": [
     {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Telling Stories",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/telling-stories.html",
-      "published": "2026-12-27T14:22:03Z"
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "トランプ政権、半導体輸出規制法案で中国の台湾攻撃は避けられないと共和党議員に警告か",
+      "post_url": "https://joho-todai.com/trump-administration-semiconductor-export-restrictions-china-taiwan/",
+      "published": "2026-12-27T22:20:00Z"
+    },
+    {
+      "blog_title": "Portrait of the Man as a...",
+      "blog_url": "https://angrybunnyman.com/",
+      "feed_url": "https://angrybunnyman.com/feed/",
+      "post_title": "Well, 2026 definitely happened... I occasionally think in numbers so have some.",
+      "post_url": "https://angrybunnyman.com/2026-definitely-happened/",
+      "published": "2026-12-27T19:28:00Z"
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "Adoration",
+      "post_url": "https://wrywriter.ca/posts/adoration",
+      "published": "2026-12-27T18:58:34Z"
+    },
+    {
+      "blog_title": "Frostilyte Writes",
+      "blog_url": "https://frostilyte.ca/",
+      "feed_url": "https://frostilyte.ca/feed/",
+      "post_title": "The Artisan of Glimmith: Lunar Lights Expansion First Impressions",
+      "post_url": "https://frostilyte.ca/2026/12/27/the-artisan-of-glimmith-lunar-lights-expansion-first-impressions/",
+      "published": "2026-12-27T18:54:00Z"
+    },
+    {
+      "blog_title": "Notes by JCProbably",
+      "blog_url": "https://notes.jeddacp.com/",
+      "feed_url": "https://notes.jeddacp.com/feed/",
+      "post_title": "2026 Year in Books",
+      "post_url": "https://notes.jeddacp.com/2026-year-in-books/",
+      "published": "2026-12-27T18:06:00Z"
+    },
+    {
+      "blog_title": "Alex's Review Corner",
+      "blog_url": "https://super142.wordpress.com/",
+      "feed_url": "https://super142.wordpress.com/feed/",
+      "post_title": "Night of the Living Dead (1990) Review",
+      "post_url": "https://super142.wordpress.com/2026/12/27/night-of-the-living-dead-1990-review/",
+      "published": "2026-12-27T18:00:59Z"
+    },
+    {
+      "blog_title": "20ily April",
+      "blog_url": "https://20ilyapril.wordpress.com/",
+      "feed_url": "https://20ilyapril.wordpress.com/feed/",
+      "post_title": "Dunesday Chit Chat",
+      "post_url": "https://20ilyapril.wordpress.com/2026/12/27/dunesday-chit-chat/",
+      "published": "2026-12-27T17:13:14Z"
     },
     {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
       "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "ONE YEAR BEARIVERSARY",
-      "post_url": "https://pretendtypewriter.net/one-year-beariversary/",
-      "published": "2026-12-27T14:03:00Z"
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "Word Nerd Alert: Betoken",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/27/word-nerd-alert-betoken.html",
-      "published": "2026-12-27T13:52:13Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "B&M Shopper Wrongly Listed as a Shoplifter in Facial Recognition System; UK Regulator Investigates",
-      "post_url": "https://joho-todai.com/en/bm-facial-recognition-false-arrest-investigation/",
-      "published": "2026-12-27T13:08:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "英B&Mで買い物客を万引き犯と誤認 顔認識の監視リストに誤登録、英当局が調査",
-      "post_url": "https://joho-todai.com/bm-facial-recognition-false-arrest-investigation/",
-      "published": "2026-12-27T13:08:00Z"
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Thomas ranks every Marvel Cinematic Universe main theme",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/27/thomas-ranks-every-marvel-cinematic-universe-main-theme/",
-      "published": "2026-12-27T13:00:34Z"
+      "post_title": "WEEK 52",
+      "post_url": "https://pretendtypewriter.net/2026-week-52/",
+      "published": "2026-12-27T17:03:46Z"
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Titan Quest 2 Best Summoner Builds (Early Access), Ranked",
-      "post_url": "https://gamerofpassion.com/titan-quest-2-summoner-builds/",
-      "published": "2026-12-27T12:00:00Z"
+      "post_title": "Hades Fishing Guide: Every Fish, Where to Fish and What They Are Worth (Hades 1)",
+      "post_url": "https://gamerofpassion.com/hades-fishing/",
+      "published": "2026-12-27T17:00:00Z"
     },
     {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "A line of stars",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/27/a-line-of-stars/",
-      "published": "2026-12-27T11:32:20Z"
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "We are a little island",
+      "post_url": "https://francescrossley.com/we-are-a-little-island/",
+      "published": "2026-12-27T17:00:00Z"
     },
     {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Quiet mornings",
-      "post_url": "https://rishidass.net/posts/quiet-mornings",
-      "published": "2026-12-27T06:34:00Z"
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Singapore Police Confirm Misuse of ARTEX and Other AI Tools in Multiple Data Breaches",
+      "post_url": "https://joho-todai.com/en/singapore-police-confirm-ai-tool-artex-misuse-data-breaches/",
+      "published": "2026-12-27T16:30:00Z"
     },
     {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "#SilentSunday – New Featured Image",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/27/silentsunday-new-featured-image/",
-      "published": "2026-12-27T06:00:00Z"
+      "blog_title": "Just Text",
+      "blog_url": "https://justtext.net/",
+      "feed_url": "https://justtext.net/feed.atom",
+      "post_title": "The End of iOS Access for All After 14 Years",
+      "post_url": "https://www.iosaccessbook.com/ios-access-for-all-ending-publication/",
+      "published": "2026-12-27T16:26:34Z"
     },
     {
-      "blog_title": "The Friendly Necromancer",
-      "blog_url": "http://thefriendlynecromancer.blogspot.com/",
-      "feed_url": "http://thefriendlynecromancer.blogspot.com/feeds/posts/default",
-      "post_title": "Poetry Slammers Launches on the Android Store",
-      "post_url": "http://thefriendlynecromancer.blogspot.com/2026/12/poetry-slammers-launches-on-android.html",
-      "published": "2026-12-27T04:57:11Z"
+      "blog_title": "Toby Geeks Out",
+      "blog_url": "https://tobygeeksout.micro.blog/",
+      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
+      "post_title": "DNF, for Now 📚",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/27/dnf-for-now.html",
+      "published": "2026-12-27T16:25:48Z"
     },
     {
-      "blog_title": "Chasing Dings!",
-      "blog_url": "https://chasingdings.com/",
-      "feed_url": "https://chasingdings.com/?feed=rss2",
-      "post_title": "Day 9: Epic weekend",
-      "post_url": "https://chasingdings.com/2026/12/26/day-9-epic-weekend/",
-      "published": "2026-12-27T04:50:12Z"
+      "blog_title": "The Ancient Gaming Noob",
+      "blog_url": "https://tagn.wordpress.com/",
+      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
+      "post_title": "TAGN Fantasy Critic League 2027 – Sign up and Rules for 2027",
+      "post_url": "https://tagn.wordpress.com/2026/12/27/tagn-fantasy-critic-league-2027-sign-up-and-rules-for-2027/",
+      "published": "2026-12-27T16:15:37Z"
     },
     {
-      "blog_title": "JAG’s Workshop",
-      "blog_url": "https://jagsworkshop.com/",
-      "feed_url": "https://jagsworkshop.com/rss/",
-      "post_title": "Adam Mosseri’s ‘$300 Negroni’",
-      "post_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "published": "2026-12-27T04:41:58Z"
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "これから",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/28/next-elve/",
+      "published": "2026-12-27T16:09:30Z"
     },
     {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Took some time to get reacquainted with Tiny...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-26-took-some-time-to",
-      "published": "2026-12-27T04:22:00Z"
+      "blog_title": "The Virtual Moose",
+      "blog_url": "https://virtualmoose.org/",
+      "feed_url": "https://virtualmoose.org/feed/",
+      "post_title": "MovieBuff is a nice little letterboxd replacement",
+      "post_url": "https://virtualmoose.org/2026/12/27/moviebuff-is-a-nice-little-letterboxd-replacement/",
+      "published": "2026-12-27T15:59:16Z"
     },
     {
-      "blog_title": "An Archaeopteryx",
-      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
-      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
-      "post_title": "Shin Megami Tensei V: Vengeance - Ueno 186h40",
-      "post_url": "https://anarchaeopteryx.bearblog.dev/2026-12-26-smtvv/",
-      "published": "2026-12-27T03:36:00Z"
+      "blog_title": "Technbuzz.com",
+      "blog_url": "https://www.technbuzz.com/",
+      "feed_url": "https://www.technbuzz.com/feed/",
+      "post_title": "Story of polyfills in Angular",
+      "post_url": "https://www.technbuzz.com/2026/12/27/story-of-polyfills-in-angular/",
+      "published": "2026-12-27T15:21:57Z"
     },
     {
-      "blog_title": "Daily Blogroll",
-      "blog_url": "http://westkarana.xyz",
-      "feed_url": "https://westkarana.xyz/rss.xml",
-      "post_title": "The Daily Blogroll — Sunday, 27 December 2026",
-      "post_url": "https://westkarana.xyz/2026/12/daily-blogroll-2026-12-27.html",
-      "published": "2026-12-27T00:00:00Z"
+      "blog_title": "Alligators and aneurysms!",
+      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
+      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
+      "post_title": "Burning the Bridge to Arrakis: Why Dune: Part 3 Is a Great, But Bittersweet Finale",
+      "post_url": "https://alligatorsandaneurysms.wordpress.com/2026/12/27/burning-the-bridge-to-arrakis-why-dune-part-3-is-a-great-but-bittersweet-finale/",
+      "published": "2026-12-27T15:00:10Z"
     },
     {
-      "blog_title": "Tommyeveryday",
-      "blog_url": "https://tommyeveryday.mataroa.blog",
-      "feed_url": "https://tommyeveryday.mataroa.blog/rss/",
-      "post_title": "Sunday December 27, 2026",
-      "post_url": "https://tommyeveryday.mataroa.blog/blog/sunday-december-27-2026/",
-      "published": "2026-12-27T00:00:00Z"
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "Gaming Recap 2026 - Part 1",
+      "post_url": "https://joelchrono.xyz/blog/gaming-recap-2026-part-1/",
+      "published": "2026-12-27T15:00:00Z"
     },
     {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "Nocturne (2026) — ⭐⭐⭐ (3/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/26/nocturne-s1/",
-      "published": "2026-12-26T23:42:39Z"
-    },
-    {
-      "blog_title": "Aeternus Gaming",
-      "blog_url": "http://aeternusgaming.nl/",
-      "feed_url": "http://aeternusgaming.nl/feed/",
-      "post_title": "Making Steady Progress",
-      "post_url": "http://aeternusgaming.nl/2026/12/27/making-steady-progress/",
-      "published": "2026-12-26T23:06:38Z"
-    },
-    {
-      "blog_title": "Going Commando",
-      "blog_url": "https://swtorcommando.blogspot.com/",
-      "feed_url": "http://swtorcommando.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Children of Nul Appreciation Post",
-      "post_url": "https://swtorcommando.blogspot.com/2026/12/children-of-nul-appreciation-post.html",
-      "published": "2026-12-26T20:52:01Z"
+      "blog_title": "わくパンの思考のかけら",
+      "blog_url": "https://wakupanbouquet.hatenablog.com/",
+      "feed_url": "https://wakupanbouquet.hatenablog.com/rss",
+      "post_title": "2026-W52 週報 体調悪くなってきた",
+      "post_url": "https://wakupanbouquet.hatenablog.com/entry/2026/12/27/234539",
+      "published": "2026-12-27T14:45:39Z"
     }
   ]
 }
