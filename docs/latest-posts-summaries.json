@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T22:52:20.410035Z",
-  "source_generated_at": "2026-12-27T22:51:53.128682Z",
+  "generated_at": "2026-12-28T17:47:16.905952Z",
+  "source_generated_at": "2026-12-28T17:46:51.537793Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
@@ -8,184 +8,184 @@
   "summary_count": 20,
   "posts": [
     {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "トランプ政権、半導体輸出規制法案で中国の台湾攻撃は避けられないと共和党議員に警告か",
-      "post_url": "https://joho-todai.com/trump-administration-semiconductor-export-restrictions-china-taiwan/",
-      "published": "2026-12-27T22:20:00Z",
-      "summary": "The Trump administration reportedly warned Republican lawmakers that semiconductor export restrictions on China could heighten risks of a Chinese attack on Taiwan."
+      "blog_title": "Alessandro Cuzzocrea",
+      "blog_url": "https://alessandrocuzzocrea.com",
+      "feed_url": "https://alessandrocuzzocrea.com/feed.xml",
+      "post_title": "2026: Year in Review",
+      "post_url": "https://alessandrocuzzocrea.com/2026-year-in-review/",
+      "published": "2026-12-29T00:00:00Z",
+      "summary": "Alessandro Cuzzocrea reviews a hand-drawing challenge, a DIY sunrise alarm using Home Assistant, and his mixed reactions to Black Mirror’s “Common People.”"
     },
     {
-      "blog_title": "Portrait of the Man as a...",
-      "blog_url": "https://angrybunnyman.com/",
-      "feed_url": "https://angrybunnyman.com/feed/",
-      "post_title": "Well, 2026 definitely happened... I occasionally think in numbers so have some.",
-      "post_url": "https://angrybunnyman.com/2026-definitely-happened/",
-      "published": "2026-12-27T19:28:00Z",
-      "summary": "A year-end reflection describes distilling selected digital writings into a 200-page book, reorganizing an Obsidian database, and assessing 2026 through personal statistics and cautious hope."
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "Adoration",
-      "post_url": "https://wrywriter.ca/posts/adoration",
-      "published": "2026-12-27T18:58:34Z",
-      "summary": "A photograph features Valery, the writer’s sister-in-law, alongside her beloved Newfoundland dog, Bilbo, portraying their affectionate companionship."
-    },
-    {
-      "blog_title": "Frostilyte Writes",
-      "blog_url": "https://frostilyte.ca/",
-      "feed_url": "https://frostilyte.ca/feed/",
-      "post_title": "The Artisan of Glimmith: Lunar Lights Expansion First Impressions",
-      "post_url": "https://frostilyte.ca/2026/12/27/the-artisan-of-glimmith-lunar-lights-expansion-first-impressions/",
-      "published": "2026-12-27T18:54:00Z",
-      "summary": "The Lunar Lights expansion for The Artisan of Glimmith adds over a dozen mechanics and hundreds of puzzles, including the author’s favorite Anchor mechanic."
-    },
-    {
-      "blog_title": "Notes by JCProbably",
-      "blog_url": "https://notes.jeddacp.com/",
-      "feed_url": "https://notes.jeddacp.com/feed/",
-      "post_title": "2026 Year in Books",
-      "post_url": "https://notes.jeddacp.com/2026-year-in-books/",
-      "published": "2026-12-27T18:06:00Z",
-      "summary": "JCProbably reviews their 2026 reading, highlighting favorite books, statistics, unfinished titles, genre discoveries, and plans for future recommendations."
-    },
-    {
-      "blog_title": "Alex's Review Corner",
-      "blog_url": "https://super142.wordpress.com/",
-      "feed_url": "https://super142.wordpress.com/feed/",
-      "post_title": "Night of the Living Dead (1990) Review",
-      "post_url": "https://super142.wordpress.com/2026/12/27/night-of-the-living-dead-1990-review/",
-      "published": "2026-12-27T18:00:59Z",
-      "summary": "Tom Savini’s 1990 remake preserves the original’s scrappy horror tone while revising character dynamics, particularly Barbara’s role, but lacks Romero’s tension and originality."
-    },
-    {
-      "blog_title": "20ily April",
-      "blog_url": "https://20ilyapril.wordpress.com/",
-      "feed_url": "https://20ilyapril.wordpress.com/feed/",
-      "post_title": "Dunesday Chit Chat",
-      "post_url": "https://20ilyapril.wordpress.com/2026/12/27/dunesday-chit-chat/",
-      "published": "2026-12-27T17:13:14Z",
-      "summary": "A personal weekly reflection covers watching Doomsday and Dune, family rituals, menstrual health, ancestral memory, genetics, cooking, and a post-film outing with her brother."
-    },
-    {
-      "blog_title": "Pretend Typewriter",
-      "blog_url": "https://pretendtypewriter.net/",
-      "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "WEEK 52",
-      "post_url": "https://pretendtypewriter.net/2026-week-52/",
-      "published": "2026-12-27T17:03:46Z",
-      "summary": "A year-end diary recounts coding a new blog, volunteering for a friend’s wedding, monitoring Boba’s health, celebrating Christmas, and planning New Year’s karaoke."
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "🔁 Reposted: Let's use Signal",
+      "post_url": "https://michaelharley.net/links/2026/12/28/lets-use-signal/",
+      "published": "2026-12-28T17:03:58Z",
+      "summary": "Michael Harley supports using Signal with willing friends and family but considers it imperfect, preferring a federated service and an excellent XMPP client."
     },
     {
       "blog_title": "Gamer Of Passion",
       "blog_url": "https://gamerofpassion.com/",
       "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Hades Fishing Guide: Every Fish, Where to Fish and What They Are Worth (Hades 1)",
-      "post_url": "https://gamerofpassion.com/hades-fishing/",
-      "published": "2026-12-27T17:00:00Z",
-      "summary": "This Hades 1 fishing guide explains rod requirements, fishing mechanics, bite timing, regional fish locations, catch probabilities, and rewards."
+      "post_title": "Don’t Starve Together Character Tier List: Best Characters for Beginners and Late Game (2026)",
+      "post_url": "https://gamerofpassion.com/dst-character-tier-list/",
+      "published": "2026-12-28T17:00:00Z",
+      "summary": "The tier list ranks Don’t Starve Together characters separately for beginner and late-game play, highlighting strengths, weaknesses, abilities, and recommended roles."
     },
     {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "We are a little island",
-      "post_url": "https://francescrossley.com/we-are-a-little-island/",
-      "published": "2026-12-27T17:00:00Z",
-      "summary": "Reflections on Britain’s island geography, migration, trade, coastal heritage, lighthouses, seaside towns, erosion, and the shared human history shaped by the sea."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Singapore Police Confirm Misuse of ARTEX and Other AI Tools in Multiple Data Breaches",
-      "post_url": "https://joho-todai.com/en/singapore-police-confirm-ai-tool-artex-misuse-data-breaches/",
-      "published": "2026-12-27T16:30:00Z",
-      "summary": "Singapore authorities confirmed attackers used ARTEX and other AI tools to identify and exploit misconfigurations and exposed credentials in multiple data breaches."
-    },
-    {
-      "blog_title": "Just Text",
-      "blog_url": "https://justtext.net/",
-      "feed_url": "https://justtext.net/feed.atom",
-      "post_title": "The End of iOS Access for All After 14 Years",
-      "post_url": "https://www.iosaccessbook.com/ios-access-for-all-ending-publication/",
-      "published": "2026-12-27T16:26:34Z",
-      "summary": "Shelly Brisbin announces the end of new editions of iOS Access for All after 14 years, citing limited time while keeping iOS 18 editions available."
-    },
-    {
-      "blog_title": "Toby Geeks Out",
-      "blog_url": "https://tobygeeksout.micro.blog/",
-      "feed_url": "https://tobygeeksout.micro.blog/feed.xml",
-      "post_title": "DNF, for Now 📚",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/27/dnf-for-now.html",
-      "published": "2026-12-27T16:25:48Z",
-      "summary": "Toby Geeks Out lists four books left unfinished due to distractions, considers returning to Havoc, and mentions recently completing The Ferryman’s Daughter."
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "TAGN Fantasy Critic League 2027 – Sign up and Rules for 2027",
-      "post_url": "https://tagn.wordpress.com/2026/12/27/tagn-fantasy-critic-league-2027-sign-up-and-rules-for-2027/",
-      "published": "2026-12-27T16:15:37Z",
-      "summary": "The 2027 TAGN Fantasy Critic League outlines roster limits, counter-pick and automatic-drop rules, eligibility changes, registration requirements, and draft procedures."
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "これから",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/28/next-elve/",
-      "published": "2026-12-27T16:09:30Z",
-      "summary": "The writer reflects on lessons about lending money, discussing others, unrequited feelings, ending a difficult relationship, and upcoming travel and Korean restaurant posts."
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "MovieBuff is a nice little letterboxd replacement",
-      "post_url": "https://virtualmoose.org/2026/12/27/moviebuff-is-a-nice-little-letterboxd-replacement/",
-      "published": "2026-12-27T15:59:16Z",
-      "summary": "MovieBuff is presented as a quieter federated alternative to Letterboxd, offering effective imports, appealing statistics, and fewer popularity-driven reviews despite some unpolished features."
-    },
-    {
-      "blog_title": "Technbuzz.com",
-      "blog_url": "https://www.technbuzz.com/",
-      "feed_url": "https://www.technbuzz.com/feed/",
-      "post_title": "Story of polyfills in Angular",
-      "post_url": "https://www.technbuzz.com/2026/12/27/story-of-polyfills-in-angular/",
-      "published": "2026-12-27T15:21:57Z",
-      "summary": "Angular’s polyfill history covers support for older browsers, changes from polyfills.ts to module arrays, Zone.js defaults, and their removal through Angular versions 13 to 15."
-    },
-    {
-      "blog_title": "Alligators and aneurysms!",
-      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
-      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
-      "post_title": "Burning the Bridge to Arrakis: Why Dune: Part 3 Is a Great, But Bittersweet Finale",
-      "post_url": "https://alligatorsandaneurysms.wordpress.com/2026/12/27/burning-the-bridge-to-arrakis-why-dune-part-3-is-a-great-but-bittersweet-finale/",
-      "published": "2026-12-27T15:00:10Z",
-      "summary": "Dune: Part 3 receives enthusiastic yet bittersweet analysis, examining its major departures from Dune Messiah, expanded character arcs, and apparent closure of the film series."
+      "blog_title": "Scormus Fails",
+      "blog_url": "https://scormey.com/",
+      "feed_url": "https://scormey.com/feed/",
+      "post_title": "Scormey’s “Game of the Year” 2026",
+      "post_url": "https://scormey.com/2026/12/28/scormeys-game-of-the-year-2026/",
+      "published": "2026-12-28T17:00:00Z",
+      "summary": "Scormey names Cosmere its 2026 tabletop roleplaying game of the year and Avowed its video game of the year, praising their presentation, depth, exploration, and replayability."
     },
     {
       "blog_title": "Joelchrono's blog",
       "blog_url": "https://joelchrono.xyz/",
       "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Gaming Recap 2026 - Part 1",
-      "post_url": "https://joelchrono.xyz/blog/gaming-recap-2026-part-1/",
-      "published": "2026-12-27T15:00:00Z",
-      "summary": "Joelchrono recounts his 2026 gaming year through June and July, highlighting progress, completions, discoveries, gaming challenges, and major titles including Resident Evil, Outer Wilds, and Fire Emblem Awakening."
+      "post_title": "Christmas, movies, and recaps - W52",
+      "post_url": "https://joelchrono.xyz/blog/2026-w52/",
+      "published": "2026-12-28T16:15:00Z",
+      "summary": "Joelchrono’s weeknotes cover Christmas purchases, family activities, gaming, reading manga, yearly recaps, and movie viewings including The Muppet Christmas Carol and Dune: Part Three."
     },
     {
-      "blog_title": "わくパンの思考のかけら",
-      "blog_url": "https://wakupanbouquet.hatenablog.com/",
-      "feed_url": "https://wakupanbouquet.hatenablog.com/rss",
-      "post_title": "2026-W52 週報 体調悪くなってきた",
-      "post_url": "https://wakupanbouquet.hatenablog.com/entry/2026/12/27/234539",
-      "published": "2026-12-27T14:45:39Z",
-      "summary": "A weekly reflection records vomiting after eating ice cream, writing two short stories, disrupted sleep, frequent anger, low activity, poor hydration, and planned exercise."
+      "blog_title": "Mailvaltar",
+      "blog_url": "https://mailvaltar.wordpress.com/",
+      "feed_url": "https://mailvaltar.wordpress.com/feed/",
+      "post_title": "Please call me “Detective” from now on!",
+      "post_url": "https://mailvaltar.wordpress.com/2026/12/28/please-call-me-detective-from-now-on/",
+      "published": "2026-12-28T15:37:45Z",
+      "summary": "The writer praises Silver Palace’s Victorian London-inspired setting, Sherlock Holmes-like Detective, accessible case-solving gameplay, compelling story, and tensions between narrative continuity and gacha character releases."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "TU Wien Students Take Control of Starlink Terminals Without Touching Them; SpaceX Patches the Same Day",
+      "post_url": "https://joho-todai.com/en/starlink-terminal-hacking-spacex-patched/",
+      "published": "2026-12-28T14:44:00Z",
+      "summary": "TU Wien students gained administrator privileges on Starlink terminals through network access by chaining vulnerabilities, which SpaceX patched the same day after disclosure."
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "ウィーン工科大学の学生がStarlink端末に触れずに制御権を取得、SpaceXは即日修正",
+      "post_url": "https://joho-todai.com/starlink-terminal-hacking-spacex-patched/",
+      "published": "2026-12-28T14:44:00Z",
+      "summary": "Two students at TU Wien gained administrator access to a Starlink antenna terminal remotely over its network, prompting SpaceX to issue a same-day fix."
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "Played a new game: Skyrise...",
+      "post_url": "https://jasonjournals.com/posts/2026-12-28-played-a-new-game",
+      "published": "2026-12-28T14:40:37Z",
+      "summary": "Jason Journals recounts playing Skyrise, noting that despite finishing last place, the writer enjoyed the game."
+    },
+    {
+      "blog_title": "Inventory Full",
+      "blog_url": "https://bhagpuss.blogspot.com/",
+      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
+      "post_title": "Cats, Kids And Captain Kaboom!",
+      "post_url": "https://bhagpuss.blogspot.com/2026/12/cats-kids-and-captain-kaboom.html",
+      "published": "2026-12-28T14:22:07Z",
+      "summary": "A Silver Palace storyline about recovering a noble girl’s missing cats explores class, childhood, social expectations, poverty, and the city’s carefully developed lore."
+    },
+    {
+      "blog_title": "20ily April",
+      "blog_url": "https://20ilyapril.wordpress.com/",
+      "feed_url": "https://20ilyapril.wordpress.com/feed/",
+      "post_title": "Tracking the beats for ya!",
+      "post_url": "https://20ilyapril.wordpress.com/2026/12/28/tracking-the-beats-for-ya/",
+      "published": "2026-12-28T14:17:51Z",
+      "summary": "A music roundup shares beloved and frequently played tracks, background scores, Spotify listening statistics, and personal reflections on discovering songs across languages and genres."
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "ちょ（別サイド姫路）",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/28/another-himeji/",
+      "published": "2026-12-28T14:01:02Z",
+      "summary": "The entry describes observing Erube-san watching a video from the side, noticing a distinctive feature, and hesitating whether to mention it."
+    },
+    {
+      "blog_title": "Blogging on Toby Geeks Out!",
+      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
+      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
+      "post_title": "Unplugged Until January 11",
+      "post_url": "https://tobygeeksout.micro.blog/2026/12/28/unplugged-until-january-11.html",
+      "published": "2026-12-28T14:00:00Z",
+      "summary": "Toby Geeks Out! announces a publishing break until January 11, while mentioning possible draft work and offering New Year greetings to readers."
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Last Seen in Idaho (2018) — Racing to prevent your own murder",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/28/last-seen-in-idaho-2018/",
+      "published": "2026-12-28T13:00:56Z",
+      "summary": "Last Seen in Idaho follows an amnesiac woman racing to uncover a murder witnessed before a car crash, amid assassins, suspects, plot twists, and brutal action."
+    },
+    {
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "(Loading...)...",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1321",
+      "published": "2026-12-28T12:29:59Z",
+      "summary": "TGLG announces a collaborative Net Print release for WEBコミ同人祭2026, available at Seven-Eleven stores as postcard-sized prints through January 26, 2027."
+    },
+    {
+      "blog_title": "The Nosy Gamer",
+      "blog_url": "https://nosygamer.blogspot.com/",
+      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
+      "post_title": "Preparing for Evercold: Lasers, Ventures, and Levelling Sage",
+      "post_url": "https://nosygamer.blogspot.com/2026/12/preparing-for-evercold-lasers-ventures.html",
+      "published": "2026-12-28T12:00:00Z",
+      "summary": "The gamer levels Sage toward Dawntrail’s cap, farming dungeons, quests, ventures, and Poetics to prepare for Evercold and later advance Pictomancer."
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Lacey Muppet",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/28/lacey-muppet/",
+      "published": "2026-12-28T10:47:53Z",
+      "summary": "A Daily Create project places Lacey Cat as a Muppet into a classic television image, inspired by browsing the Classic TV database."
+    },
+    {
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "日間賀島に行ってきたよ",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-435.html",
+      "published": "2026-12-28T08:33:33Z",
+      "summary": "A family trip to Himakajima covers its ferry access, octopus monuments, shirasu foods, clear waters, fugu cuisine, lodging, and local traffic concerns."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Choose privacy",
+      "post_url": "https://rishidass.net/posts/choose-privacy",
+      "published": "2026-12-28T06:29:00Z",
+      "summary": "Rishi Dass’s post urges readers to leave WhatsApp for Signal, arguing that WhatsApp collects users’ and contacts’ personal information despite encryption and privacy concerns."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "If only he could tell me…",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/28/if-only-he-could-tell-me/",
+      "published": "2026-12-28T06:00:02Z",
+      "summary": "Cynni worries that Koa’s increasingly frequent whining, clinginess, and throat-related behaviors may indicate discomfort rather than ordinary puppy communication."
     }
   ]
 }
