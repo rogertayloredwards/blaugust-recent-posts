@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-28T17:47:16.905952Z",
-  "source_generated_at": "2026-12-28T17:46:51.537793Z",
+  "generated_at": "2026-12-29T02:24:41.377674Z",
+  "source_generated_at": "2026-12-29T02:24:01.135027Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 20,
+  "summary_count": 19,
   "posts": [
+    {
+      "blog_title": "Brennan Day",
+      "blog_url": "https://brennan.day/",
+      "feed_url": "https://brennan.day/feed.xml",
+      "post_title": "Keeping House at the End of the Year",
+      "post_url": "https://brennan.day/keeping-house-at-the-end-of-the-year/",
+      "published": "2026-12-29T03:00:00Z",
+      "summary": "Brennan Day announces the Good Day Webring, consultation services, renewed Toonie Club newsletters, and an opt-in supporter wall for 2027."
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Action #36: no war in cuba",
+      "post_url": "https://nosrednayduj.dreamwidth.org/194466.html",
+      "published": "2026-12-29T01:57:23Z",
+      "summary": "A firsthand account describes attending two antiwar protests at Boston’s Park Street station, including speeches, chanting, rainy weather, turnout, and struggles staying warm."
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "姫路城周辺で撮った植物とか",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/29/around-himejijyo/",
+      "published": "2026-12-29T00:41:57Z",
+      "summary": null
+    },
     {
       "blog_title": "Alessandro Cuzzocrea",
       "blog_url": "https://alessandrocuzzocrea.com",
@@ -20,10 +47,136 @@
       "blog_title": "Michael Harley",
       "blog_url": "https://michaelharley.net",
       "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "🔁 Reposted: Let's use Signal",
-      "post_url": "https://michaelharley.net/links/2026/12/28/lets-use-signal/",
-      "published": "2026-12-28T17:03:58Z",
-      "summary": "Michael Harley supports using Signal with willing friends and family but considers it imperfect, preferring a federated service and an excellent XMPP client."
+      "post_title": "🔁 Reposted: End Of An Era",
+      "post_url": "https://michaelharley.net/links/2026/12/28/end-of-an-era/",
+      "published": "2026-12-28T23:46:25Z",
+      "summary": "Michael Harley reflects on how agent-driven development may undermine open-source maintainers’ long-term work while potentially accelerating feature development and reducing maintenance burdens."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "Trump Bombs Cuban Military Facility",
+      "post_url": "https://www.politico.com/news/2026/12/28/trump-announces-strike-on-cuba-01228208",
+      "published": "2026-12-28T23:39:42Z",
+      "summary": "The post reports a purported U.S. strike on a Havana military installation, examines Trump’s stated rationale, and speculates about Cuba’s cobalt and nickel reserves."
+    },
+    {
+      "blog_title": "Battle Stance",
+      "blog_url": "https://battlestance.org/",
+      "feed_url": "https://battlestance.org/feed/",
+      "post_title": "Trying out Path of Exile 2",
+      "post_url": "https://battlestance.org/2026/12/28/trying-out-path-of-exile-2/",
+      "published": "2026-12-28T22:57:29Z",
+      "summary": "A player describes trying Path of Exile 2, finding it challenging but enjoyable, experimenting with classes, and progressing through Act 2 with a Ranger poison build."
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "Optimizing Fedora zram Settings: Revisiting the Limit on PCs With More Than 8 GB of RAM",
+      "post_url": "https://joho-todai.com/en/fedora-zram-optimization-8gb-memory/",
+      "published": "2026-12-28T22:20:00Z",
+      "summary": "The article examines Fedora’s 8 GiB zram swap limit on systems with more than 8 GB of RAM and considers raising capacity with zstd compression."
+    },
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "Fedoraのzram設定を最適化する方法、メモリが8GBを超えるPCで上限を見直す",
+      "post_url": "https://joho-todai.com/fedora-zram-optimization-8gb-memory/",
+      "published": "2026-12-28T22:20:00Z",
+      "summary": "The article examines Fedora’s 8 GiB zram limit on computers with more than 8 GB of memory and considers how raising it affects memory available to applications."
+    },
+    {
+      "blog_title": "Noisy Deadlines",
+      "blog_url": "https://noisydeadlines.net/",
+      "feed_url": "https://noisydeadlines.net/feed/",
+      "post_title": "Week Notes - Dec 05 to Dec 28 2026",
+      "post_url": "https://noisydeadlines.net/week-notes-dec-05-to-dec-28-2026?pk_campaign=rss-feed",
+      "published": "2026-12-28T21:51:38Z",
+      "summary": "Noisy Deadlines recounts December work travel, holiday rest, reading, household projects, puzzles, tabletop gaming, journaling, exercise, and entertainment."
+    },
+    {
+      "blog_title": "LOTRO Players",
+      "blog_url": "https://lotroplayers.com",
+      "feed_url": "http://lotroplayers.com/feed/",
+      "post_title": "LOTRO Players News Episode 697: 2026 in Review",
+      "post_url": "https://lotroplayers.com/2026/12/28/lotro-players-news-episode-697-2026-in-review/?utm_source=rss&utm_medium=rss&utm_campaign=lotro-players-news-episode-697-2026-in-review",
+      "published": "2026-12-28T21:35:04Z",
+      "summary": "LOTRO Players News Episode 697 reviews The Lord of the Rings Online’s 2026 updates, including expansions, festivals, class changes, housing, and the hosts’ gaming activities."
+    },
+    {
+      "blog_title": "The Capsule Critic",
+      "blog_url": "https://thecapsulecritic.com/blog/",
+      "feed_url": "https://thecapsulecritic.com/feed/",
+      "post_title": "EYE OF THE DEVIL (1966): A Precursor To THE WICKER MAN (1973)",
+      "post_url": "https://thecapsulecritic.com/2026/12/28/eye-of-the-devil-1966-a-precursor-to-the-wicker-man-1973/",
+      "published": "2026-12-28T21:33:38Z",
+      "summary": "Eye of the Devil (1966), starring David Niven and Deborah Kerr, follows an aristocratic family confronting secrecy, pagan rituals, and unsettling events at an ancestral French estate."
+    },
+    {
+      "blog_title": "Peterson Reviews",
+      "blog_url": "https://petersonreviews.com/",
+      "feed_url": "https://petersonreviews.com/feed/",
+      "post_title": "‘La Gradiva’: An Assured Debut",
+      "post_url": "https://petersonreviews.com/2026/12/28/la-gradiva-2026-movie-review/",
+      "published": "2026-12-28T20:19:13Z",
+      "summary": "Marine Atlan’s La Gradiva follows French students on a Pompeii school trip, exploring youthful anxieties, classroom tensions, teacher dedication, and varied adolescent struggles."
+    },
+    {
+      "blog_title": "JASON JOURNALS",
+      "blog_url": "https://jasonjournals.com/",
+      "feed_url": "https://jasonjournals.com/feed/",
+      "post_title": "A New EDC Bag",
+      "post_url": "https://jasonjournals.com/posts/a-new-edc-bag",
+      "published": "2026-12-28T20:17:56Z",
+      "summary": "Jason Journals introduces a North Face Berkeley Field Bag as a new everyday-carry sling, comparing its size and compartments with a longtime Tom Bihn Small Café bag."
+    },
+    {
+      "blog_title": "Ubergeek Kelly's World",
+      "blog_url": "https://www.kgadams.net/",
+      "feed_url": "https://www.kgadams.net/feed",
+      "post_title": "Cuba in the crosshairs",
+      "post_url": "https://www.kgadams.net/global-events/cuba-in-the-crosshairs",
+      "published": "2026-12-28T19:50:30Z",
+      "summary": "The piece examines a purported U.S. attack on Cuba, questioning its timing, potential international repercussions, stated justification, and possible connection to Epstein files coverage."
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "WHAT A DAY (I ALMOST PASSED OUT AT THE VET)",
+      "post_url": "https://pretendtypewriter.net/what-a-day-i-almost-passed-out-at-the-vet/",
+      "published": "2026-12-28T18:54:00Z",
+      "summary": "The writer recounts Boba’s reassuring veterinary ultrasound, nearly fainting from the clinic’s heat, reflecting on vulnerability, and helping plan N’s upcoming wedding."
+    },
+    {
+      "blog_title": "Christopher Himes",
+      "blog_url": "http://christopherhimes.com/",
+      "feed_url": "https://christopherhimes.com/feed.xml",
+      "post_title": "Caveat",
+      "post_url": "http://christopherhimes.com/blog/2026/12/28/caveat.html",
+      "published": "2026-12-28T18:49:05Z",
+      "summary": "Christopher Himes praises Damian McCarthy’s Caveat for its atmospheric presentation, unsettling quality, and effective execution, despite initially approaching the film with skepticism."
+    },
+    {
+      "blog_title": "What the Fran",
+      "blog_url": "https://francescrossley.com/",
+      "feed_url": "https://francescrossley.com/feed/",
+      "post_title": "69 Questions for Writers on the IndieWeb",
+      "post_url": "https://francescrossley.com/69-questions-for-writers-on-the-indieweb/",
+      "published": "2026-12-28T18:00:00Z",
+      "summary": "Agnes answers 69 questions about writing, fiction and fanfiction, blogging, IndieWeb practices, creative influences, communities, and future projects."
+    },
+    {
+      "blog_title": "Sylvia's Studio",
+      "blog_url": "https://sylvia.studio/",
+      "feed_url": "https://sylvia.studio/feed.xml",
+      "post_title": "Five joyful things for week 52",
+      "post_url": "https://sylvia.studio/blog/five-joyful-things-for-week-52/",
+      "published": "2026-12-28T17:38:59Z",
+      "summary": "Sylvia celebrates moving to Neato, Christmas gatherings, ordering a new bed, enjoying a notepad for lists and doodles, and finishing three books."
     },
     {
       "blog_title": "Gamer Of Passion",
@@ -33,159 +186,6 @@
       "post_url": "https://gamerofpassion.com/dst-character-tier-list/",
       "published": "2026-12-28T17:00:00Z",
       "summary": "The tier list ranks Don’t Starve Together characters separately for beginner and late-game play, highlighting strengths, weaknesses, abilities, and recommended roles."
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Scormey’s “Game of the Year” 2026",
-      "post_url": "https://scormey.com/2026/12/28/scormeys-game-of-the-year-2026/",
-      "published": "2026-12-28T17:00:00Z",
-      "summary": "Scormey names Cosmere its 2026 tabletop roleplaying game of the year and Avowed its video game of the year, praising their presentation, depth, exploration, and replayability."
-    },
-    {
-      "blog_title": "Joelchrono's blog",
-      "blog_url": "https://joelchrono.xyz/",
-      "feed_url": "https://joelchrono.xyz/feed.xml",
-      "post_title": "Christmas, movies, and recaps - W52",
-      "post_url": "https://joelchrono.xyz/blog/2026-w52/",
-      "published": "2026-12-28T16:15:00Z",
-      "summary": "Joelchrono’s weeknotes cover Christmas purchases, family activities, gaming, reading manga, yearly recaps, and movie viewings including The Muppet Christmas Carol and Dune: Part Three."
-    },
-    {
-      "blog_title": "Mailvaltar",
-      "blog_url": "https://mailvaltar.wordpress.com/",
-      "feed_url": "https://mailvaltar.wordpress.com/feed/",
-      "post_title": "Please call me “Detective” from now on!",
-      "post_url": "https://mailvaltar.wordpress.com/2026/12/28/please-call-me-detective-from-now-on/",
-      "published": "2026-12-28T15:37:45Z",
-      "summary": "The writer praises Silver Palace’s Victorian London-inspired setting, Sherlock Holmes-like Detective, accessible case-solving gameplay, compelling story, and tensions between narrative continuity and gacha character releases."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "TU Wien Students Take Control of Starlink Terminals Without Touching Them; SpaceX Patches the Same Day",
-      "post_url": "https://joho-todai.com/en/starlink-terminal-hacking-spacex-patched/",
-      "published": "2026-12-28T14:44:00Z",
-      "summary": "TU Wien students gained administrator privileges on Starlink terminals through network access by chaining vulnerabilities, which SpaceX patched the same day after disclosure."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "ウィーン工科大学の学生がStarlink端末に触れずに制御権を取得、SpaceXは即日修正",
-      "post_url": "https://joho-todai.com/starlink-terminal-hacking-spacex-patched/",
-      "published": "2026-12-28T14:44:00Z",
-      "summary": "Two students at TU Wien gained administrator access to a Starlink antenna terminal remotely over its network, prompting SpaceX to issue a same-day fix."
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Played a new game: Skyrise...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-28-played-a-new-game",
-      "published": "2026-12-28T14:40:37Z",
-      "summary": "Jason Journals recounts playing Skyrise, noting that despite finishing last place, the writer enjoyed the game."
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Cats, Kids And Captain Kaboom!",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/cats-kids-and-captain-kaboom.html",
-      "published": "2026-12-28T14:22:07Z",
-      "summary": "A Silver Palace storyline about recovering a noble girl’s missing cats explores class, childhood, social expectations, poverty, and the city’s carefully developed lore."
-    },
-    {
-      "blog_title": "20ily April",
-      "blog_url": "https://20ilyapril.wordpress.com/",
-      "feed_url": "https://20ilyapril.wordpress.com/feed/",
-      "post_title": "Tracking the beats for ya!",
-      "post_url": "https://20ilyapril.wordpress.com/2026/12/28/tracking-the-beats-for-ya/",
-      "published": "2026-12-28T14:17:51Z",
-      "summary": "A music roundup shares beloved and frequently played tracks, background scores, Spotify listening statistics, and personal reflections on discovering songs across languages and genres."
-    },
-    {
-      "blog_title": "スナックエルベ",
-      "blog_url": "https://elve.club/",
-      "feed_url": "https://elve.club/feed",
-      "post_title": "ちょ（別サイド姫路）",
-      "post_url": "https://elve.xsrv.jp/entry/2026/12/28/another-himeji/",
-      "published": "2026-12-28T14:01:02Z",
-      "summary": "The entry describes observing Erube-san watching a video from the side, noticing a distinctive feature, and hesitating whether to mention it."
-    },
-    {
-      "blog_title": "Blogging on Toby Geeks Out!",
-      "blog_url": "https://tobygeeksout.micro.blog/categories/blogging/",
-      "feed_url": "https://tobygeeksout.micro.blog/categories/blogging/feed.xml",
-      "post_title": "Unplugged Until January 11",
-      "post_url": "https://tobygeeksout.micro.blog/2026/12/28/unplugged-until-january-11.html",
-      "published": "2026-12-28T14:00:00Z",
-      "summary": "Toby Geeks Out! announces a publishing break until January 11, while mentioning possible draft work and offering New Year greetings to readers."
-    },
-    {
-      "blog_title": "Mutant Reviewers",
-      "blog_url": "https://mutantreviewersmovies.com",
-      "feed_url": "https://mutantreviewersmovies.com/feed/",
-      "post_title": "Last Seen in Idaho (2018) — Racing to prevent your own murder",
-      "post_url": "https://mutantreviewersmovies.com/2026/12/28/last-seen-in-idaho-2018/",
-      "published": "2026-12-28T13:00:56Z",
-      "summary": "Last Seen in Idaho follows an amnesiac woman racing to uncover a murder witnessed before a car crash, amid assassins, suspects, plot twists, and brutal action."
-    },
-    {
-      "blog_title": "TGLG",
-      "blog_url": "https://392ms.witchserver.jp/kb/",
-      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
-      "post_title": "(Loading...)...",
-      "post_url": "https://392ms.witchserver.jp/kb/?postid=1321",
-      "published": "2026-12-28T12:29:59Z",
-      "summary": "TGLG announces a collaborative Net Print release for WEBコミ同人祭2026, available at Seven-Eleven stores as postcard-sized prints through January 26, 2027."
-    },
-    {
-      "blog_title": "The Nosy Gamer",
-      "blog_url": "https://nosygamer.blogspot.com/",
-      "feed_url": "https://nosygamer.blogspot.com/feeds/posts/default",
-      "post_title": "Preparing for Evercold: Lasers, Ventures, and Levelling Sage",
-      "post_url": "https://nosygamer.blogspot.com/2026/12/preparing-for-evercold-lasers-ventures.html",
-      "published": "2026-12-28T12:00:00Z",
-      "summary": "The gamer levels Sage toward Dawntrail’s cap, farming dungeons, quests, ventures, and Poetics to prepare for Evercold and later advance Pictomancer."
-    },
-    {
-      "blog_title": "NomadWarMachine",
-      "blog_url": "https://nomadwarmachine.co.uk/",
-      "feed_url": "https://nomadwarmachine.co.uk/feed/",
-      "post_title": "Lacey Muppet",
-      "post_url": "https://nomadwarmachine.co.uk/2026/12/28/lacey-muppet/",
-      "published": "2026-12-28T10:47:53Z",
-      "summary": "A Daily Create project places Lacey Cat as a Muppet into a classic television image, inspired by browsing the Classic TV database."
-    },
-    {
-      "blog_title": "Blog - 鳥啼く頃に",
-      "blog_url": "https://torinakukoroni.blog.fc2.com/",
-      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
-      "post_title": "日間賀島に行ってきたよ",
-      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-435.html",
-      "published": "2026-12-28T08:33:33Z",
-      "summary": "A family trip to Himakajima covers its ferry access, octopus monuments, shirasu foods, clear waters, fugu cuisine, lodging, and local traffic concerns."
-    },
-    {
-      "blog_title": "Rishi Dass",
-      "blog_url": "https://rishidass.net",
-      "feed_url": "https://rishidass.net/posts_feed",
-      "post_title": "Choose privacy",
-      "post_url": "https://rishidass.net/posts/choose-privacy",
-      "published": "2026-12-28T06:29:00Z",
-      "summary": "Rishi Dass’s post urges readers to leave WhatsApp for Signal, arguing that WhatsApp collects users’ and contacts’ personal information despite encryption and privacy concerns."
-    },
-    {
-      "blog_title": "Cynni’s Blog",
-      "blog_url": "https://cynnisblog.wordpress.com/",
-      "feed_url": "https://cynnisblog.wordpress.com/feed/",
-      "post_title": "If only he could tell me…",
-      "post_url": "https://cynnisblog.wordpress.com/2026/12/28/if-only-he-could-tell-me/",
-      "published": "2026-12-28T06:00:02Z",
-      "summary": "Cynni worries that Koa’s increasingly frequent whining, clinginess, and throat-related behaviors may indicate discomfort rather than ordinary puppy communication."
     }
   ]
 }
