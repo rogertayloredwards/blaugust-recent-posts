@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:07:12.368852Z",
-  "blog_count": 362,
+  "generated_at": "2026-12-30T19:48:56.325645Z",
+  "blog_count": 363,
   "other_language_count": 10,
   "blogs": [
     {
@@ -887,6 +887,14 @@
       "name": "Geek on a Harley",
       "site_url": "https://geekonaharley.org/",
       "feed_url": "https://geekonaharley.org/feed/",
+      "language": "Unspecified",
+      "directory_group": "alphabetical",
+      "initial": "G"
+    },
+    {
+      "name": "GirlyGG",
+      "site_url": "https://girlygg.com",
+      "feed_url": "https://girlygg.com/feed/",
       "language": "Unspecified",
       "directory_group": "alphabetical",
       "initial": "G"
