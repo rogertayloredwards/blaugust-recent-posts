@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-31T00:27:30.938450Z",
+  "generated_at": "2026-12-31T15:16:41.876683Z",
   "feed_count": 361,
-  "successful_feeds": 330,
-  "failed_feeds": 31,
+  "successful_feeds": 315,
+  "failed_feeds": 46,
   "post_count": 20,
   "posts": [
-    {
-      "blog_title": "Priest with a Cause",
-      "blog_url": "https://priestwithacause.blogspot.com/",
-      "feed_url": "https://priestwithacause.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Retail WoW & Me in 2026",
-      "post_url": "https://priestwithacause.blogspot.com/2026/12/retail-wow-me-in-2026.html",
-      "published": "2026-12-30T23:01:06Z"
-    },
-    {
-      "blog_title": "The Works of Egan",
-      "blog_url": "https://theworksofegan.net/",
-      "feed_url": "https://theworksofegan.net/feed.xml",
-      "post_title": "Thank you Neocities for letting me block AI crawlers",
-      "post_url": "https://theworksofegan.net/posts/2026-12-30-neocities-ai-crawlers/",
-      "published": "2026-12-30T22:00:00Z"
-    },
-    {
-      "blog_title": "Ubergeek Kelly's World",
-      "blog_url": "https://www.kgadams.net/",
-      "feed_url": "https://www.kgadams.net/feed",
-      "post_title": "Getting hacked…",
-      "post_url": "https://www.kgadams.net/sitenews/getting-hacked",
-      "published": "2026-12-30T21:03:41Z"
-    },
-    {
-      "blog_title": "Small Good Things",
-      "blog_url": "https://hollie.eilloh.net/",
-      "feed_url": "https://hollie.eilloh.net/rss.xml",
-      "post_title": "Bernadette Banner’s excellent video on WOOL🧶",
-      "post_url": "https://hollie.eilloh.net/posts/bernadette-banners-excellent-video-on-wool",
-      "published": "2026-12-30T20:36:00Z"
-    },
-    {
-      "blog_title": "Michael Harley",
-      "blog_url": "https://michaelharley.net",
-      "feed_url": "https://obsolete29.com/feed/feed.xml",
-      "post_title": "📺 Downton Abbey (2011) — ⭐⭐⭐⭐ (4/5)",
-      "post_url": "https://michaelharley.net/watching/2026/12/30/downton-abbey-s2/",
-      "published": "2026-12-30T20:17:05Z"
-    },
-    {
-      "blog_title": "Scopique’s",
-      "blog_url": "https://scopique.com/",
-      "feed_url": "https://scopique.com/feed/",
-      "post_title": "What the Hell is Space Anvil?",
-      "post_url": "https://scopique.com/2026/12/30/what-the-hell-is-space-anvil/",
-      "published": "2026-12-30T20:13:41Z"
-    },
-    {
-      "blog_title": "Newsonaut",
-      "blog_url": "https://www.newsonaut.com/",
-      "feed_url": "https://www.newsonaut.com/rss",
-      "post_title": "Getting Reddit back in my RSS feed reader is harder than I expected",
-      "post_url": "https://www.newsonaut.com/articles/getting-reddit-back-in-my-rss-feed-reader-is-harder-than-i-expected",
-      "published": "2026-12-30T19:28:02Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Looking Back at 2026 – Highs and Lows",
-      "post_url": "https://tagn.wordpress.com/2026/12/30/looking-back-at-2026-highs-and-lows/",
-      "published": "2026-12-30T19:15:06Z"
-    },
-    {
-      "blog_title": "Varun Barad - Curious Developer",
-      "blog_url": "https://varunbarad.com/",
-      "feed_url": "https://varunbarad.com/feed.xml",
-      "post_title": "Is my Cloudflare Tunnel slowing down my NAS?",
-      "post_url": "https://varunbarad.com/blog/tunnel-tester.html",
-      "published": "2026-12-30T19:14:00Z"
-    },
-    {
-      "blog_title": "Reay Jespersen",
-      "blog_url": "https://www.reayjespersen.com/",
-      "feed_url": "https://www.reayjespersen.com/feed/",
-      "post_title": "Top 10 books of 2026",
-      "post_url": "https://www.reayjespersen.com/blog-1/2026/12/30/top-10-books-of-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-books-of-2026",
-      "published": "2026-12-30T18:55:35Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "Started learning a new game yesterday that I...",
-      "post_url": "https://jasonjournals.com/posts/2026-12-30-started-learning-a-new",
-      "published": "2026-12-30T18:42:41Z"
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "2026 was weird but mostly ok for me",
-      "post_url": "https://virtualmoose.org/2026/12/30/2026-was-weird-but-mostly-ok-for-me/",
-      "published": "2026-12-30T18:25:51Z"
-    },
-    {
-      "blog_title": "Peterson Reviews",
-      "blog_url": "https://petersonreviews.com/",
-      "feed_url": "https://petersonreviews.com/feed/",
-      "post_title": "Bad Vibes",
-      "post_url": "https://petersonreviews.com/2026/12/30/the-further-misadventures-of-cliff-booth-werwulf-2026-movie-reviews/",
-      "published": "2026-12-30T18:24:13Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Favourites of 2026",
-      "post_url": "https://francescrossley.com/favourites-of-2026/",
-      "published": "2026-12-30T18:00:00Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "No Man’s Sky Shipbreaking Guide (7.15): Space Hulks, Salvage Contracts and Selling",
-      "post_url": "https://gamerofpassion.com/no-mans-sky-shipbreaking/",
-      "published": "2026-12-30T17:00:00Z"
-    },
-    {
-      "blog_title": "vmphil",
-      "blog_url": "https://vmphilblog.wordpress.com/",
-      "feed_url": "https://vmphilblog.wordpress.com/feed/",
-      "post_title": "Sitcom sniffiness",
-      "post_url": "https://vmphilblog.wordpress.com/2026/12/30/sitcom-sniffiness/",
-      "published": "2026-12-30T16:41:51Z"
-    },
-    {
-      "blog_title": "Gridranger",
-      "blog_url": "https://blog.gridranger.dev/",
-      "feed_url": "https://gridranger.frama.io/feeds/all.atom.xml",
-      "post_title": "Yearly summary 2026",
-      "post_url": "https://blog.gridranger.dev/yearly-summary-2026",
-      "published": "2026-12-30T16:30:00Z"
-    },
-    {
-      "blog_title": "Inventory Full",
-      "blog_url": "https://bhagpuss.blogspot.com/",
-      "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Orange Is The New Gray or You Call This Justice?",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/orange-is-new-gray-or-you-call-this.html",
-      "published": "2026-12-30T15:41:47Z"
-    },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "26-Year-Old glibc Flaw Can Give Linux Users Root Privileges Without a Password",
-      "post_url": "https://joho-todai.com/en/linux-glibc-26-year-old-vulnerability-root-access/",
-      "published": "2026-12-30T14:41:00Z"
+      "post_title": "California Regulates Generative AI Distribution From January 1, Barring Provision Despite Known Watermarking and Other Disclosure Violations",
+      "post_url": "https://joho-todai.com/en/california-generative-ai-distribution-regulation-january-1/",
+      "published": "2026-12-31T15:15:00Z"
     },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "Linuxのglibcに26年前からの欠陥、パスワードなしでroot権限を奪われる恐れ",
-      "post_url": "https://joho-todai.com/linux-glibc-26-year-old-vulnerability-root-access/",
-      "published": "2026-12-30T14:41:00Z"
+      "post_title": "カリフォルニア州、生成AIの配布を1月1日から規制。電子透かしなどの要件違反を知りながらの提供を禁止",
+      "post_url": "https://joho-todai.com/california-generative-ai-distribution-regulation-january-1/",
+      "published": "2026-12-31T15:15:00Z"
+    },
+    {
+      "blog_title": "スナックエルベ",
+      "blog_url": "https://elve.club/",
+      "feed_url": "https://elve.club/feed",
+      "post_title": "一区切り",
+      "post_url": "https://elve.xsrv.jp/entry/2026/12/31/finalize/",
+      "published": "2026-12-31T14:59:00Z"
+    },
+    {
+      "blog_title": "Wry Writer",
+      "blog_url": "https://wrywriter.ca",
+      "feed_url": "https://wrywriter.ca/posts_feed",
+      "post_title": "New Year’s Intentions",
+      "post_url": "https://wrywriter.ca/posts/new-years-intentions",
+      "published": "2026-12-31T14:34:00Z"
+    },
+    {
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "#wip #女体化 #NSFW",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1323",
+      "published": "2026-12-31T14:04:53Z"
+    },
+    {
+      "blog_title": "GirlyGG",
+      "blog_url": "https://girlygg.com",
+      "feed_url": "https://girlygg.com/feed/",
+      "post_title": "Axolittle Haven: A Q&A With the Solo Developer Behind the Cozy Axolotl Game",
+      "post_url": "https://girlygg.com/axolittle-haven-developer-interview/",
+      "published": "2026-12-31T14:00:00Z"
+    },
+    {
+      "blog_title": "Valentine's days",
+      "blog_url": "https://valentine.bearblog.dev/",
+      "feed_url": "https://valentine.bearblog.dev/feed/",
+      "post_title": "excerpts from pieces i never published, vol. 3",
+      "post_url": "https://valentine.bearblog.dev/excerpts-from-pieces-i-never-published-vol-3/",
+      "published": "2026-12-31T13:57:27Z"
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "The Chase (1994) — Stockholm syndrome and love at 90 mph",
+      "post_url": "https://mutantreviewersmovies.com/2026/12/31/the-chase-1994-stockholm-syndrome-and-love-at-90-mph/",
+      "published": "2026-12-31T13:00:43Z"
+    },
+    {
+      "blog_title": "Monsterlady's Diary",
+      "blog_url": "https://monsterladysdiary.wordpress.com/",
+      "feed_url": "https://monsterladysdiary.wordpress.com/feed/",
+      "post_title": "Launchpad Still Under Construction",
+      "post_url": "https://monsterladysdiary.wordpress.com/2026/12/31/launchpad-still-under-construction/",
+      "published": "2026-12-31T13:00:41Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Bannerlord Total Conversion Mods (v1.5.7): The Best Ones Ranked",
+      "post_url": "https://gamerofpassion.com/bannerlord-total-conversion-mods/",
+      "published": "2026-12-31T12:00:00Z"
+    },
+    {
+      "blog_title": "In An Age",
+      "blog_url": "https://inanage.com/",
+      "feed_url": "http://inanage.com/feed/",
+      "post_title": "End of Year: 2026 Edition",
+      "post_url": "https://inanage.com/2026/12/31/end-of-year-2026-edition/",
+      "published": "2026-12-31T12:00:00Z"
+    },
+    {
+      "blog_title": "Notes by druchan",
+      "blog_url": "https://notes.druchan.com/",
+      "feed_url": "https://notes.druchan.com/feed.xml",
+      "post_title": "Do post-AI humans dream of LLM sheep?",
+      "post_url": "https://notes.druchan.com/post-ai-humans-llm-sheep",
+      "published": "2026-12-31T12:00:00Z"
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Heart Maps",
+      "post_url": "https://nomadwarmachine.co.uk/2026/12/31/heart-maps/",
+      "published": "2026-12-31T11:12:02Z"
+    },
+    {
+      "blog_title": "Pretend Typewriter",
+      "blog_url": "https://pretendtypewriter.net/",
+      "feed_url": "https://pretendtypewriter.net/feed/",
+      "post_title": "ANSWERING 40 QUESTIONS FOR 2026",
+      "post_url": "https://pretendtypewriter.net/answering-40-questions-for-2026/",
+      "published": "2026-12-31T11:07:00Z"
+    },
+    {
+      "blog_title": "Cheshire Gaming",
+      "blog_url": "https://www.cheshiregaming.com/",
+      "feed_url": "https://www.cheshiregaming.com/feeds/posts/default",
+      "post_title": "Wintersday in Guild Wars 2",
+      "post_url": "https://www.cheshiregaming.com/2026/12/wintersday-in-guild-wars-2.html",
+      "published": "2026-12-31T09:49:14Z"
+    },
+    {
+      "blog_title": "Blog - 鳥啼く頃に",
+      "blog_url": "https://torinakukoroni.blog.fc2.com/",
+      "feed_url": "https://torinakukoroni.blog.fc2.com/?xml",
+      "post_title": "2026年の振り返り＆2027年にしたいこと",
+      "post_url": "https://torinakukoroni.blog.fc2.com/blog-entry-438.html",
+      "published": "2026-12-31T09:18:15Z"
+    },
+    {
+      "blog_title": "Sylvia's Studio",
+      "blog_url": "https://sylvia.studio/",
+      "feed_url": "https://sylvia.studio/feed.xml",
+      "post_title": "In and out (2027 version)",
+      "post_url": "https://sylvia.studio/in-and-out-2027-version/",
+      "published": "2026-12-31T08:36:34Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Don’t “improve” yourself",
+      "post_url": "https://rishidass.net/posts/dont-improve-yourself",
+      "published": "2026-12-31T06:15:30Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "Thursday “Scandal” 📺 Quote",
+      "post_url": "https://cynnisblog.wordpress.com/2026/12/31/thursday-scandal-%f0%9f%93%ba-quote/",
+      "published": "2026-12-31T06:00:00Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "⚙︎ Lucas Museum of Narrative Art",
+      "post_url": "https://jagsworkshop.com/2026/12/lucas-museum-of-narrative-art/",
+      "published": "2026-12-31T05:44:18Z"
     }
   ]
 }
