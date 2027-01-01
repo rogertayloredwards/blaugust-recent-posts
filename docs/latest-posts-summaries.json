@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T00:33:45.306151Z",
-  "source_generated_at": "2027-01-01T00:33:20.645106Z",
+  "generated_at": "2027-01-01T15:49:16.544614Z",
+  "source_generated_at": "2027-01-01T15:48:40.935658Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
@@ -8,184 +8,184 @@
   "summary_count": 20,
   "posts": [
     {
-      "blog_title": "Brennan Day",
-      "blog_url": "https://brennan.day/",
-      "feed_url": "https://brennan.day/feed.xml",
-      "post_title": "Dedicember: It's Shen's World, We're All Just Living In It",
-      "post_url": "https://brennan.day/dedicember-its-shens-world-we-re-all-just-living-in-it/",
-      "published": "2027-01-01T03:00:00Z",
-      "summary": "Brennan Day dedicates a Dedicember post to Shen, highlighting his sprawling handmade website, community campaigns, web history, webmaster interviews, and goldfish shrine."
+      "blog_title": "Posts and notes from Nick Simson",
+      "blog_url": "https://www.nicksimson.com/",
+      "feed_url": "https://www.nicksimson.com/feed.xml",
+      "post_title": "Books finished in 2026",
+      "post_url": "https://www.nicksimson.com//posts/2026-in-books.html",
+      "published": "2027-01-01T15:36:38Z",
+      "summary": "Nick Simson lists six books finished in 2026, notes his reading habits and formats, and shares children’s chapter-book series read with his daughter."
     },
     {
       "blog_title": "情報の灯台",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "OpenAI研究者、2027年末までにAIが主要文学賞に値する長編小説を独力で書けると予測",
-      "post_url": "https://joho-todai.com/openai-researcher-predicts-ai-write-novel-literary-award-2027/",
-      "published": "2027-01-01T00:31:00Z",
-      "summary": "OpenAI researcher Noam Brown revised his earlier prediction, forecasting that AI will independently write a novel worthy of a major literary prize by late 2027."
+      "post_title": "中国、AI法案の全文を公表。最高1000万元の制裁金やAIの廃棄命令、国外からの提供も対象",
+      "post_url": "https://joho-todai.com/china-ai-law-full-text-10-million-yuan-penalties-disposal-orders/",
+      "published": "2027-01-01T15:27:00Z",
+      "summary": "China’s AI bill covers companies providing AI to China from Japan, with severe safety violations potentially bringing fines up to 10 million yuan and destruction orders."
     },
     {
-      "blog_title": "Cotswold Diary",
-      "blog_url": "https://diary.uncountable.uk/",
-      "feed_url": "https://diary.uncountable.uk/feed/",
-      "post_title": "Reflections on 2026",
-      "post_url": "https://diary.uncountable.uk/2026/12/reflections-on-2026/",
-      "published": "2026-12-31T23:15:54Z",
-      "summary": "Reflections on 2026 cover reduced conservation work, expanded community projects in Dursley, conservation data science, family responsibilities, and an unsuccessful house purchase."
-    },
-    {
-      "blog_title": "Martin Schuhmann",
-      "blog_url": "https://martinschuhmann.com/",
-      "feed_url": "https://martinschuhmann.com/feed/",
-      "post_title": "Martin Schuhmann - January 01, 2027 00:05",
-      "post_url": "https://martinschuhmann.com/blog/13f533d3094d9984b01280138ecc31e2",
-      "published": "2026-12-31T23:05:00Z",
-      "summary": "Martin Schuhmann’s post encourages readers to restart or begin blogging today, adapting the familiar maxim that yesterday was the ideal time."
-    },
-    {
-      "blog_title": "African Music Forum",
-      "blog_url": "https://amf.didiermary.fr/",
-      "feed_url": "https://amf.didiermary.fr/feed/",
-      "post_title": "Lokassa Ya M’bongo – Bonne année",
-      "post_url": "https://amf.didiermary.fr/lokassa-ya-mbongo-bonne-annee/",
-      "published": "2026-12-31T22:59:00Z",
-      "summary": "Lokassa Ya M’Bongo’s festive soukous album Bonne année features three tracks, Sam Mangwana, African All Stars musicians, and Ivorian collaborators recorded in Abidjan in 1983."
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "2026 Hindsight",
-      "post_url": "https://jasonjournals.com/posts/2026-hindsight",
-      "published": "2026-12-31T22:34:38Z",
-      "summary": "Jason reflects on 2026 through changing technology, gaming, health, family milestones, reading habits, social media breaks, faith, and hopes for 2027."
+      "blog_title": "Alligators and aneurysms!",
+      "blog_url": "https://alligatorsandaneurysms.wordpress.com/",
+      "feed_url": "http://alligatorsandaneurysms.wordpress.com/feed/",
+      "post_title": "My Bookish Things in 2026 + Goals for 2027",
+      "post_url": "https://alligatorsandaneurysms.wordpress.com/2027/01/01/my-bookish-things-in-2026-goals-for-2027/",
+      "published": "2027-01-01T15:04:00Z",
+      "summary": "A year-in-review recounts burnout, creative and makerspace activities, 2026 writing and reading statistics, and goals to finish a novel and explore reading in 2027."
     },
     {
       "blog_title": "Pretend Typewriter",
       "blog_url": "https://pretendtypewriter.net/",
       "feed_url": "https://pretendtypewriter.net/feed/",
-      "post_title": "note - karafun",
-      "post_url": "https://pretendtypewriter.net/note-karafun/",
-      "published": "2026-12-31T22:20:00Z",
-      "summary": "A note dated December 31, 2026 describes singing karaoke for three hours, taking a food break, and waiting for Daniel to join before midnight."
+      "post_title": "DEC >> JAN",
+      "post_url": "https://pretendtypewriter.net/2026-dec-jan/",
+      "published": "2027-01-01T14:50:08Z",
+      "summary": "December reflection covers holiday activities, creative projects, health struggles, career setbacks, upcoming events, travel uncertainty, and January goals involving organization, work, choir, and Peigeboxd."
     },
     {
-      "blog_title": "Nosrednayduj's Blog",
-      "blog_url": "https://nosrednayduj.dreamwidth.org/",
-      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
-      "post_title": "Year wrapup",
-      "post_url": "https://nosrednayduj.dreamwidth.org/194993.html",
-      "published": "2026-12-31T21:17:47Z",
-      "summary": "A year-end recap records 2,231 bicycle miles, listed destinations and purposes, a Goodreads reading summary, and 36 political actions."
-    },
-    {
-      "blog_title": "Priest with a Cause",
-      "blog_url": "https://priestwithacause.blogspot.com/",
-      "feed_url": "https://priestwithacause.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Classic WoW & Me in 2026",
-      "post_url": "https://priestwithacause.blogspot.com/2026/12/classic-wow-me-in-2026.html",
-      "published": "2026-12-31T19:01:59Z",
-      "summary": "A year-end roundup chronicles extensive WoW Forever character progress, limited Mists of Pandaria Classic and Hardcore play, and earlier Turtle WoW involvement."
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "December 2026 in Review",
-      "post_url": "https://tagn.wordpress.com/2026/12/31/december-2026-in-review/",
-      "published": "2026-12-31T18:15:20Z",
-      "summary": "December 2026 reviews the site's traffic, bot activity, blogging platforms, and restored EVE Bloggers feed, alongside gaming coverage from prior years."
-    },
-    {
-      "blog_title": "Valentine's days",
-      "blog_url": "https://valentine.bearblog.dev/",
-      "feed_url": "https://valentine.bearblog.dev/feed/",
-      "post_title": "hello, 2027",
-      "post_url": "https://valentine.bearblog.dev/hello-2027/",
-      "published": "2026-12-31T18:08:00Z",
-      "summary": "A New Year’s reflection welcomes 2027 after a difficult, chaotic year, mentioning ongoing neighborhood fireworks, exhaustion, and hope for improvement."
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "The Books Log: December 2026",
-      "post_url": "https://virtualmoose.org/2026/12/31/the-books-log-december-2026/",
-      "published": "2026-12-31T17:18:44Z",
-      "summary": "The December 2026 reading log reviews ten books spanning science fiction, fantasy, comics, children’s literature, maritime history, and Ryuichi Sakamoto’s reflections on music and mortality."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Divinity Original Sin 2 Gift Bags Tier List (Definitive Edition): Every Feature Ranked and Which Disable Achievements",
-      "post_url": "https://gamerofpassion.com/dos2-gift-bags/",
-      "published": "2026-12-31T17:00:00Z",
-      "summary": "A tier list ranks Divinity: Original Sin 2’s sixteen switchable Gift Bag features, explaining their effects, achievement consequences, permanence, and activation across platforms."
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "December 2026 monthlog",
-      "post_url": "https://francescrossley.com/december-2026-monthlog/",
-      "published": "2026-12-31T17:00:00Z",
-      "summary": "A December 2026 monthlog recounts blogging milestones, site maintenance, festive activities, cultural favourites, music, and plans for January 2027."
-    },
-    {
-      "blog_title": "Kay Talks Games",
-      "blog_url": "https://kaytalksgames.wordpress.com/",
-      "feed_url": "https://kaytalksgames.wordpress.com/feed/",
-      "post_title": "A Nostalgic New Year’s Eve",
-      "post_url": "https://kaytalksgames.wordpress.com/2026/12/31/a-nostalgic-new-years-eve/",
-      "published": "2026-12-31T16:43:38Z",
-      "summary": "A nostalgic New Year’s Eve replay of Dreamcast classic Jet Grind Radio compares its original release with the HD remaster and recalls childhood memories."
-    },
-    {
-      "blog_title": "Aywren's Nook",
-      "blog_url": "https://www.aywren.com/",
-      "feed_url": "https://aywren.com/feed.xml",
-      "post_title": "On the Last Day of Giftmas",
-      "post_url": "https://aywren.com/2026/12/31/on-the-last-day-of-giftmas",
-      "published": "2026-12-31T16:39:37Z",
-      "summary": "Aywren concludes her Giftmas series by highlighting gifts of Dragon Quest and a 35th anniversary Final Fantasy IV shirt received over Christmas."
+      "blog_title": "Monsterlady's Diary",
+      "blog_url": "https://monsterladysdiary.wordpress.com/",
+      "feed_url": "https://monsterladysdiary.wordpress.com/feed/",
+      "post_title": "2027",
+      "post_url": "https://monsterladysdiary.wordpress.com/2027/01/01/2027/",
+      "published": "2027-01-01T14:47:10Z",
+      "summary": "Emily outlines plans for 2027 to relax perfectionism, write more often, use her premium blog plan, and replace some phone activities with blogging."
     },
     {
       "blog_title": "Joho Todai (English)",
       "blog_url": "https://joho-todai.com/",
       "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "Claude Desktop Removes Glistening Summit Device Identification, With Signs It Also Ran in the Browser",
-      "post_url": "https://joho-todai.com/en/claude-desktop-glistening-summit-device-identification-removed/",
-      "published": "2026-12-31T16:28:00Z",
-      "summary": "Anthropic’s proprietary Glistening Summit device-identification code disappeared from Claude Desktop on Windows and macOS, while Firefox timestamp evidence suggests browser execution received a server response."
+      "post_title": "Browser-Based docomo mail Ends Two-Step Authentication January 28: Passkeys Required on Wi-Fi and PCs",
+      "post_url": "https://joho-todai.com/en/docomo-mail-browser-two-factor-authentication-passkey-january-28/",
+      "published": "2027-01-01T14:20:00Z",
+      "summary": "NTT DOCOMO will end two-step authentication for browser-based docomo mail on January 28, 2027, requiring passkeys over Wi-Fi while cellular users enter their network PIN."
+    },
+    {
+      "blog_title": "An Archaeopteryx",
+      "blog_url": "https://anarchaeopteryx.bearblog.dev/",
+      "feed_url": "https://anarchaeopteryx.bearblog.dev/feed/",
+      "post_title": "2026 in Media",
+      "post_url": "https://anarchaeopteryx.bearblog.dev/2027-01-01-annual-media/",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "A yearly media roundup reviews 73 books, extensive unscripted television viewing, and additional movies, music, podcasts, and video games tracked during 2026."
+    },
+    {
+      "blog_title": "Michael Harley",
+      "blog_url": "https://michaelharley.net",
+      "feed_url": "https://obsolete29.com/feed/feed.xml",
+      "post_title": "2026 in review",
+      "post_url": "https://michaelharley.net/year/2026/",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "Michael Harley reviews 2026 through family trips, celebrations, daily life, photographs, and personal statistics covering books, media, music, bird detections, and blogging."
     },
     {
       "blog_title": "Inventory Full",
       "blog_url": "https://bhagpuss.blogspot.com/",
       "feed_url": "https://bhagpuss.blogspot.com/feeds/posts/default?alt=rss",
-      "post_title": "Pick Of '26 - Or What I Can Remember Of It, Anyway...",
-      "post_url": "https://bhagpuss.blogspot.com/2026/12/pick-of-26-or-what-i-can-remember-of-it.html",
-      "published": "2026-12-31T16:18:26Z",
-      "summary": "Inventory Full’s 2026 music roundup reflects on memorable songs, listening habits, and shortlisted artists including Charli xcx, Olivia Rodrigo, Witch Post, MGNA CRRRTA, Sorry, and Kim Petras."
+      "post_title": "Back On The Horse",
+      "post_url": "https://bhagpuss.blogspot.com/2027/01/back-on-horse.html",
+      "published": "2027-01-01T13:51:40Z",
+      "summary": "The writer explains buying Equinox: Homecoming during a Steam sale, reflecting on its story-driven MMO features and a lifelong fascination with horses."
     },
     {
-      "blog_title": "LOTRO Players",
-      "blog_url": "https://lotroplayers.com",
-      "feed_url": "http://lotroplayers.com/feed/",
-      "post_title": "Sincerely, Cyndars: 12/31/2026",
-      "post_url": "https://lotroplayers.com/2026/12/31/sincerely-cyndars-12-31-2026/?utm_source=rss&utm_medium=rss&utm_campaign=sincerely-cyndars-12-31-2026",
-      "published": "2026-12-31T15:43:26Z",
-      "summary": "Cyndars reflects on 2026 gardening, baking, sewing, crochet, friendships, and gaming while outlining 2027 goals for creative projects, food preservation, and connection."
+      "blog_title": "TGLG",
+      "blog_url": "https://392ms.witchserver.jp/kb/",
+      "feed_url": "https://392ms.witchserver.jp/kb/?mode=rss",
+      "post_title": "No.1325",
+      "post_url": "https://392ms.witchserver.jp/kb/?postid=1325",
+      "published": "2027-01-01T13:32:28Z",
+      "summary": "A gamer recounts reaching the pity threshold for Faust’s birthday event, suffering repeated off-banner pulls, and mentions fandom terms for obtaining Figaro or Lennox instead."
     },
     {
-      "blog_title": "Orbital Martian",
-      "blog_url": "https://orbitalmartian.polymaths.page/",
-      "feed_url": "https://orbitalmartian.polymaths.page/feed.xml",
-      "post_title": "Surviving a PC Build",
-      "post_url": "https://orbitalmartian.polymaths.page/blog/2026-12-31-pc-build/",
-      "published": "2026-12-31T15:40:00Z",
-      "summary": "Orbital Martian recounts assembling a new PC, troubleshooting power and hardware problems, replacing the power supply, and installing Arch Linux with KDE Plasma."
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Road House (1989) — The best western about bar bouncing ever made",
+      "post_url": "https://mutantreviewersmovies.com/2027/01/01/road-house-1989-the-best-western-about-bar-bouncing-ever-made/",
+      "published": "2027-01-01T13:00:03Z",
+      "summary": "Road House follows bouncer Dalton as he confronts corruption at Missouri’s Double Deuce, combining exaggerated ’80s violence, de-escalation, memorable characters, and cult-movie absurdity."
+    },
+    {
+      "blog_title": "African Music Forum",
+      "blog_url": "https://amf.didiermary.fr/",
+      "feed_url": "https://amf.didiermary.fr/feed/",
+      "post_title": "Bonne Année Camarade !",
+      "post_url": "https://amf.didiermary.fr/bonne-annee-camarade/",
+      "published": "2027-01-01T13:00:00Z",
+      "summary": "A New Year greeting features Honoré Avolonto and Orchestre Black Santiago, highlighting their 1978 vinyl release within old African music and Afro-Latino traditions."
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Just fir",
+      "post_url": "https://nomadwarmachine.co.uk/2027/01/01/just-fir/",
+      "published": "2027-01-01T11:46:55Z",
+      "summary": "A six-word story inspired by a photograph, “No fake fur here, just fir,” evokes a snowy tree through a playful wordplay."
+    },
+    {
+      "blog_title": "素生",
+      "blog_url": "https://z.arlmy.me/",
+      "feed_url": "http://z.arlmy.me/atom.xml",
+      "post_title": "佳 2026",
+      "post_url": "https://z.arlmy.me/posts/YearlyBest/YearlyBest_2026/",
+      "published": "2027-01-01T08:06:00Z",
+      "summary": "A 2026 year-in-review catalogues favorite books, films, music, shows, foods, produce, household goods, software, websites, creators, and personal keywords."
+    },
+    {
+      "blog_title": "BurgeonLab",
+      "blog_url": "https://burgeonlab.com/",
+      "feed_url": "https://burgeonlab.com/all/feed.xml",
+      "post_title": "Day 1 of 2027",
+      "post_url": "https://burgeonlab.com/notes/2027/0101-1605/",
+      "published": "2027-01-01T08:05:53Z",
+      "summary": "BurgeonLab’s 2027 opening reflects on calendar updates, RSS fixes, website goals, renewed diary keeping, and maintaining health, connection, and enjoyment online."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Kenshi Best Base Locations: Where to Build and Who Raids You",
+      "post_url": "https://gamerofpassion.com/kenshi-best-base-locations/",
+      "published": "2027-01-01T08:00:00Z",
+      "summary": "A Kenshi base-location guide ranks twelve sites by resources, climate, defenses, and likely raids, while explaining event ranges, copper prospecting, and farming considerations."
+    },
+    {
+      "blog_title": "GirlyGG",
+      "blog_url": "https://girlygg.com",
+      "feed_url": "https://girlygg.com/feed/",
+      "post_title": "Best Switch 2 Thumb Grips: Cute Picks and What Fits",
+      "post_url": "https://girlygg.com/switch-2-thumb-grips/",
+      "published": "2027-01-01T07:01:26Z",
+      "summary": "A guide compares seven cute Switch 2 thumb grips, explaining compatibility across Joy-Con 2 and Pro Controllers, designs, fit, ratings, and purchasing considerations."
+    },
+    {
+      "blog_title": "Achille Toupin",
+      "blog_url": "https://achilletoupin.com/",
+      "feed_url": "https://www.achilletoupin.com/feed.xml",
+      "post_title": "L'éte de Bérénice",
+      "post_url": "https://achilletoupin.com/livres/ete-berenice/",
+      "published": "2027-01-01T07:00:00Z",
+      "summary": "Achille Toupin describes the nostalgia and enjoyment inspired by L’été de Bérénice, recalling the DS era, summer holidays, and accompanying music recommendations."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Personal growth",
+      "post_url": "https://rishidass.net/posts/personal-growth",
+      "published": "2027-01-01T06:17:18Z",
+      "summary": "Rishi Dass reflects on quieting thoughts, releasing emotional attachment to outcomes, and reducing stress to support creativity, attention, effective work, and personal growth."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "🪩 A (hopefully) happy 2027 🎉",
+      "post_url": "https://cynnisblog.wordpress.com/2027/01/01/%f0%9f%aa%a9-a-hopefully-happy-2027-%f0%9f%8e%89/",
+      "published": "2027-01-01T06:00:00Z",
+      "summary": "Cynni reflects on welcoming 2027, fireworks disturbing Koa, hopes for health and happiness, her father’s declining health, and strengthening her relationship with Koa."
     }
   ]
 }
