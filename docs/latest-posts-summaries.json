@@ -1,12 +1,183 @@
 {
-  "generated_at": "2027-01-02T00:42:33.943981Z",
-  "source_generated_at": "2027-01-02T00:41:46.209076Z",
+  "generated_at": "2027-01-02T14:28:33.303587Z",
+  "source_generated_at": "2027-01-02T14:28:08.436481Z",
   "summary_provider": "openai",
   "summary_model": "gpt-5.6-luna",
   "summary_prompt_version": "2026-09-13-v2",
   "post_count": 20,
-  "summary_count": 20,
+  "summary_count": 19,
   "posts": [
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "セブンカードVisa、2月末で終了。公共料金の継続払い・一体型のnanaco残高はJCBに自動で移らない",
+      "post_url": "https://joho-todai.com/seven-card-visa-ending-february-nanaco-balance-jcb/",
+      "published": "2027-01-02T14:13:00Z",
+      "summary": null
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "PHP Powers 70% of Websites, Yet Its Foundation Receives About 100 Million Yen a Year: The Maintenance Crisis Behind $8.8 Trillion in Value",
+      "post_url": "https://joho-todai.com/en/php-supports-70-percent-websites-100-million-yen-donations/",
+      "published": "2027-01-02T14:03:00Z",
+      "summary": "A researcher examines open source’s economic value, PHP’s widespread use and longstanding vulnerabilities, AI-enabled attacks, and five proposed remedies for its maintenance crisis."
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Daniel’s journey into Mutant Reviewers in 2026",
+      "post_url": "https://mutantreviewersmovies.com/2027/01/02/daniels-journey-into-mutant-reviewers-in-2026/",
+      "published": "2027-01-02T13:00:59Z",
+      "summary": "Daniel describes joining Mutant Reviewers in 2026 after years of pursuing obscure movies, overcoming hesitation and social anxiety, and discovering fulfillment in writing reviews."
+    },
+    {
+      "blog_title": "Martin Schuhmann",
+      "blog_url": "https://martinschuhmann.com/",
+      "feed_url": "https://martinschuhmann.com/feed/",
+      "post_title": "COO Pigeon Club",
+      "post_url": "https://pigeonclub.app/en/",
+      "published": "2027-01-02T12:45:00Z",
+      "summary": "COO Pigeon Club is a calm mobile game where players manage a pigeon loft, send birds on trips, exchange visits and letters, and collect customizations."
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Heroic TARDIS",
+      "post_url": "https://nomadwarmachine.co.uk/2027/01/02/heroic-tardis/",
+      "published": "2027-01-02T12:14:52Z",
+      "summary": "A photograph features NomadWarMachine’s TARDIS biscuit barrel, shared for a DailyCreate prompt requesting an original image of a heroic toy or action figure."
+    },
+    {
+      "blog_title": "Aeish's Blog Feed :3",
+      "blog_url": "https://aeish-world.neocities.org/blog_front",
+      "feed_url": "https://aeish-world.neocities.org/feed.txt",
+      "post_title": "Liveblogging 7: Creative Expression",
+      "post_url": "https://aeish-world.neocities.org/blog_pages/blog-27-01-02",
+      "published": "2027-01-02T11:25:00Z",
+      "summary": "Aeish reflects on shifting from writing to watercolours and pencil shading, sharing artwork as blog posts, illustrating stories, and experimenting with Decker decks."
+    },
+    {
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "Finn & Zoe, laser headlights, windows and doors",
+      "post_url": "https://hollie.eilloh.net/posts/finn-and-zoe-laser-headlights-windows-and-doors",
+      "published": "2027-01-02T09:05:00Z",
+      "summary": "A personal update featuring humorous exchanges between Finn and Zoe, a Lomo’Wide camera experiment, watercolor artwork, drawing practice, and reflections on recurring thoughts."
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Stellaris Nomads Guide (4.6): How Nomadic Empires Work and the Best Nomad Build",
+      "post_url": "https://gamerofpassion.com/stellaris-nomads/",
+      "published": "2027-01-02T08:00:00Z",
+      "summary": "This guide explains Stellaris 4.6.2 nomadic empires, covering Arkships, Waystations, contracts, origins, restrictions, and a recommended Voidfarers military build."
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "⚙︎ The macOS Apps I Rely On",
+      "post_url": "https://jagsworkshop.com/2027/01/the-macos-apps-i-rely-on/",
+      "published": "2027-01-02T07:59:40Z",
+      "summary": "JAG’s Workshop catalogs Mac apps used for writing, publishing, coding, backups, file management, browsing, calculations, privacy, and price tracking on an M5 MacBook Air."
+    },
+    {
+      "blog_title": "#デザイン 記事まとめ",
+      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
+      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
+      "post_title": "デザインを学ぶということ",
+      "post_url": "https://note.com/jyushok/n/nf60622714bb4",
+      "published": "2027-01-02T07:20:15Z",
+      "summary": "A design educator examines how observation, bodily experience, questioning, and iterative practice shape learning and judgment when AI increasingly supports creative production."
+    },
+    {
+      "blog_title": "Cubic Creativity",
+      "blog_url": "https://cubiccreativity.wordpress.com/",
+      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
+      "post_title": "Stalk’s Videogame Corner: Borderlands 4",
+      "post_url": "https://cubiccreativity.wordpress.com/2027/01/02/stalks-videogame-corner-borderlands-4/",
+      "published": "2027-01-02T07:00:00Z",
+      "summary": "A review of Borderlands 4 examines its story, characters, humor, multiplayer experience, technical problems, and perceived shortcomings, awarding the game 4/10."
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Keep a log",
+      "post_url": "https://rishidass.net/posts/keep-a-log",
+      "published": "2027-01-02T06:21:55Z",
+      "summary": "Daytum is presented as a centralized personal dashboard for logging activities, tracking progress, and visualizing data through colors, charts, and annual reports."
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "#BooksIn2026 – December edition",
+      "post_url": "https://cynnisblog.wordpress.com/2027/01/02/booksin2026-december-edition/",
+      "published": "2027-01-02T06:00:00Z",
+      "summary": "Cynni’s Blog records the author’s 2026 reading, including series by Dan Brown, Suzanne Collins, Jim Butcher, Faye Kellerman, and John Grisham."
+    },
+    {
+      "blog_title": "GirlyGG",
+      "blog_url": "https://girlygg.com",
+      "feed_url": "https://girlygg.com/feed/",
+      "post_title": "Kindle Page Turner Guide: Which Ones Work With Your Kindle?",
+      "post_url": "https://girlygg.com/kindle-page-turner/",
+      "published": "2027-01-02T05:37:34Z",
+      "summary": "GirlyGG compares Kindle page turners by model year, covering Bluetooth remotes, button covers, clip-ons, compatibility, features, and limitations."
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "December 2026 Summary",
+      "post_url": "https://joelchrono.xyz/blog/december-2026-summary/",
+      "published": "2027-01-02T04:15:00Z",
+      "summary": "Joelchrono’s December 2026 media summary covers podcasts, anime, videogames, movies, books, manga, and television, highlighting favorites and notable experiences."
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Rocky new year start",
+      "post_url": "https://nosrednayduj.dreamwidth.org/195283.html",
+      "published": "2027-01-02T03:18:45Z",
+      "summary": "A New Year’s Day heel injury limits hiking but allows bicycling and kayaking, while dental crown discomfort and damaged eyeglasses complicate preparations for an upcoming California trip."
+    },
+    {
+      "blog_title": "Muttthecowcat",
+      "blog_url": "https://muttthecowcat.neocities.org/",
+      "feed_url": "https://muttthecowcat.neocities.org/rss.xml",
+      "post_title": "Pokemon NAIC review and thoughts | 1/1/2027",
+      "post_url": "https://muttthecowcat.neocities.org/indiv/40",
+      "published": "2027-01-02T01:20:04Z",
+      "summary": "A Pokémon fan recounts attending NAIC for three years, including spectating, competing in VGC, cosplay, side events, prizes, finals, and venue experiences."
+    },
+    {
+      "blog_title": "82MHz",
+      "blog_url": "http://82mhz.net/posts/",
+      "feed_url": "http://82mhz.net/index.xml",
+      "post_title": "Linkdump No 140",
+      "post_url": "http://82mhz.net/posts/2027/01/linkdump-no-140/",
+      "published": "2027-01-02T00:00:00Z",
+      "summary": "Linkdump No 140 reflects on time passing, welcomes 2027, anticipates debates over AI-generated and human-made art, and shares technology-related articles and links."
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Saturday, 2 January 2027",
+      "post_url": "https://westkarana.xyz/2027/01/daily-blogroll-2027-01-02.html",
+      "published": "2027-01-02T00:00:00Z",
+      "summary": "The Daily Blogroll surveys gaming, media, technology, travel, online communities, interactive fiction, and theatre reflections from various contributors entering 2027."
+    },
     {
       "blog_title": "The Nosy Gamer",
       "blog_url": "https://nosygamer.blogspot.com/",
@@ -15,177 +186,6 @@
       "post_url": "https://nosygamer.blogspot.com/2027/01/cloud-imperium-games-cash-shop-records.html",
       "published": "2027-01-02T00:00:00Z",
       "summary": "Cloud Imperium Games’ cash shop generated record 2026 revenue, while fourth-quarter sales and new account creation declined amid discussion of Star Citizen’s updates."
-    },
-    {
-      "blog_title": "gRegorLove.com",
-      "blog_url": "https://gregorlove.com",
-      "feed_url": "http://feeds.feedburner.com/gregorlove",
-      "post_title": "Crip Camp: IndieWeb Movie Club",
-      "post_url": "https://gregorlove.com/2027/01/crip-camp-indieweb-movie-club/",
-      "published": "2027-01-01T23:56:00Z",
-      "summary": "Crip Camp: A Disability Revolution follows disabled campers from Camp Jened into disability rights activism, including the Section 504 sit-in and ongoing rights struggles."
-    },
-    {
-      "blog_title": "Noisy Deadlines",
-      "blog_url": "https://noisydeadlines.net/",
-      "feed_url": "https://noisydeadlines.net/feed/",
-      "post_title": "What I read in December 2026",
-      "post_url": "https://noisydeadlines.net/what-i-read-in-december-2026?pk_campaign=rss-feed",
-      "published": "2027-01-01T22:55:01Z",
-      "summary": "Noisy Deadlines reviews six December 2026 reads, covering heists, dark academia fantasy, LitRPG, family and romance, fables, and post-nuclear restoration."
-    },
-    {
-      "blog_title": "Point, Click, Repeat",
-      "blog_url": "https://welshtroll.co.uk/",
-      "feed_url": "http://welshtroll.co.uk/feed/",
-      "post_title": "Thoughts on Unsociable Networks and 2027 aims",
-      "post_url": "https://welshtroll.co.uk/post/2027-thoughts-on-unsociable-networks-and-2027-aims.html",
-      "published": "2027-01-01T22:30:10Z",
-      "summary": "The writer reflects on unsociable networks, misinformation, AI-driven online spaces, and 2027 aspirations involving health, blogging, Python, independence from Big Tech, RSS, and static websites."
-    },
-    {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "فعالية Albion Online Referral Season تقدم جلد Lynx",
-      "post_url": "https://mmolist.com/ar/news/albion-online-refer-a-friend-and-earn-the-lynx-s-favor-ar-9d68619/",
-      "published": "2027-01-01T22:18:31Z",
-      "summary": "Albion Online’s Referral Season offers a Lynx skin for Swiftclaw, Fame Tomes, and Gold when invited friends register and purchase at least 30 days of Premium."
-    },
-    {
-      "blog_title": "Lucky Instar",
-      "blog_url": "https://luckyinstar.neocities.org/blog",
-      "feed_url": "https://luckyinstar.neocities.org/feed.xml",
-      "post_title": "happy new years!",
-      "post_url": "https://luckyinstar.neocities.org/blog/2027/newyears",
-      "published": "2027-01-01T21:41:00Z",
-      "summary": "Lucky Instar shares reading highlights, 2026 achievements, scientific interests, creative projects, and plans for a 2027 resolutions bingo while linking to related topics."
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "CatacombGL 1.0.0 is now available for all your Catacomb3D needs",
-      "post_url": "https://virtualmoose.org/2027/01/01/catacombgl-1-0-0-is-now-available-for-all-your-catacomb3d-needs/",
-      "published": "2027-01-01T21:22:09Z",
-      "summary": "CatacombGL 1.0.0, a source port for the classic Catacomb 3D DOS series, adds controller support while enabling modern play of its pixel-art games."
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "State of Play, 2009 ★★★",
-      "post_url": "https://wrywriter.ca/posts/state-of-play-2009",
-      "published": "2027-01-01T20:27:49Z",
-      "summary": "A review of the 2009 thriller State of Play critiques its star-studded cast, convoluted corruption plot, and compares it unfavorably with the BBC miniseries."
-    },
-    {
-      "blog_title": "Coffee spills",
-      "blog_url": "https://tallywinkle.bearblog.dev/",
-      "feed_url": "https://tallywinkle.bearblog.dev/feed/",
-      "post_title": "looking back on 2026",
-      "post_url": "https://tallywinkle.bearblog.dev/looking-back-on-2026/",
-      "published": "2027-01-01T18:53:31Z",
-      "summary": "A personal retrospective covers 2026 blogging, favourite games, music, reading habits, and plans for future posts about knitting and crochet projects."
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Looking into the New Year – Predictions for 2027",
-      "post_url": "https://tagn.wordpress.com/2027/01/01/looking-into-the-new-year-predictions-for-2027/",
-      "published": "2027-01-01T18:15:41Z",
-      "summary": "The Ancient Gaming Noob presents speculative 2027 predictions involving Nvidia’s decline, Xbox layoffs or sale, executive accountability, AI-developed games, and Steam’s changing storefront policy."
-    },
-    {
-      "blog_title": "The Tangent Space",
-      "blog_url": "https://thetangent.space/",
-      "feed_url": "https://thetangent.space/feed.xml",
-      "post_title": "2026 Digest",
-      "post_url": "https://thetangent.space/2027/2026-digest/",
-      "published": "2027-01-01T18:09:30Z",
-      "summary": "The Tangent Space’s 2026 digest reviews family life, reading, fitness, hobbies, music, gaming, website changes, and resolutions for 2027."
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "GeForce GTX 1080 Ti Runs Windows Server 2008 R2 With 224 Virtual CPUs",
-      "post_url": "https://joho-todai.com/en/geforce-gtx-1080-ti-224-virtual-cpu-windows-server-2008/",
-      "published": "2027-01-01T17:28:00Z",
-      "summary": "A developer used an NVIDIA GeForce GTX 1080 Ti to present 224 virtual CPUs to Windows Server 2008 R2, transferring processing to the GPU after startup."
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "GeForce GTX 1080 Tiに仮想CPUを224基実装、Windows Server 2008 R2が動作",
-      "post_url": "https://joho-todai.com/geforce-gtx-1080-ti-224-virtual-cpu-windows-server-2008/",
-      "published": "2027-01-01T17:28:00Z",
-      "summary": "A developer implemented 224 virtual CPUs on NVIDIA’s GeForce GTX 1080 Ti, transferring Windows Server 2008 R2 processing to the GPU after initial CPU boot."
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "2027 Foresight",
-      "post_url": "https://jasonjournals.com/posts/2027-foresight",
-      "published": "2027-01-01T17:25:39Z",
-      "summary": "“2027 Foresight” outlines plans and hopes concerning technology, gaming, family changes, possible travel, weight loss, physical fitness, spiritual growth, and developing better habits."
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Grim Dawn Best Mods (1.3): Grimarillion, Dawn of Masteries and QoL Mods Ranked",
-      "post_url": "https://gamerofpassion.com/grim-dawn-best-mods/",
-      "published": "2027-01-01T17:00:00Z",
-      "summary": "A December 2026 guide ranks Grim Dawn overhauls and quality-of-life mods, detailing compatibility, features, installation requirements, expansions, and the Community League’s Season 8."
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Happy New Year!",
-      "post_url": "https://scormey.com/2027/01/01/happy-new-year/",
-      "published": "2027-01-01T17:00:00Z",
-      "summary": "The post offers New Year wishes for a better 2027, hopes for improving the world, and anticipation of “Light No Fire” and “Elder Scrolls VI.”"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Ideas for 2027",
-      "post_url": "https://francescrossley.com/ideas-for-2027/",
-      "published": "2027-01-01T17:00:00Z",
-      "summary": "Plans for 2027 span maintaining the site, IndieWeb activities, family outings, home projects, reading, cultural events, games, writing, zines, and creative experimentation."
-    },
-    {
-      "blog_title": "Battle Stance",
-      "blog_url": "https://battlestance.org/",
-      "feed_url": "https://battlestance.org/feed/",
-      "post_title": "Recap of WoW Forever’s first two months",
-      "post_url": "https://battlestance.org/2027/01/01/recap-of-wow-forevers-first-two-months/",
-      "published": "2027-01-01T16:59:29Z",
-      "summary": "A player recaps two months in WoW Forever, detailing character progress, dungeon gear, finances, Legacy Points, leveling plans, and impressions of Riverglades and another zone."
-    },
-    {
-      "blog_title": "Taxodium",
-      "blog_url": "https://taxodium.ink/",
-      "feed_url": "https://taxodium.ink/index.xml",
-      "post_title": "Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性",
-      "post_url": "https://taxodium.ink/61.html",
-      "published": "2027-01-01T15:50:00Z",
-      "summary": "Zine #61 curates reflections on slowing down, ordinary meaning, boredom, technology, empathy, photography, outdoor mishaps, and practical lifestyle changes."
-    },
-    {
-      "blog_title": "Posts and notes from Nick Simson",
-      "blog_url": "https://www.nicksimson.com/",
-      "feed_url": "https://www.nicksimson.com/feed.xml",
-      "post_title": "Books finished in 2026",
-      "post_url": "https://www.nicksimson.com//posts/2026-in-books.html",
-      "published": "2027-01-01T15:36:38Z",
-      "summary": "Nick Simson lists six books finished in 2026, notes his reading habits and formats, and shares children’s chapter-book series read with his daughter."
     }
   ]
 }

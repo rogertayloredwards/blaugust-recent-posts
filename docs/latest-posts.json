@@ -1,10 +1,162 @@
 {
-  "generated_at": "2027-01-02T00:41:46.209076Z",
+  "generated_at": "2027-01-02T14:28:08.436481Z",
   "feed_count": 361,
-  "successful_feeds": 327,
-  "failed_feeds": 34,
+  "successful_feeds": 317,
+  "failed_feeds": 44,
   "post_count": 20,
   "posts": [
+    {
+      "blog_title": "情報の灯台",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "post_title": "セブンカードVisa、2月末で終了。公共料金の継続払い・一体型のnanaco残高はJCBに自動で移らない",
+      "post_url": "https://joho-todai.com/seven-card-visa-ending-february-nanaco-balance-jcb/",
+      "published": "2027-01-02T14:13:00Z"
+    },
+    {
+      "blog_title": "Joho Todai (English)",
+      "blog_url": "https://joho-todai.com/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "post_title": "PHP Powers 70% of Websites, Yet Its Foundation Receives About 100 Million Yen a Year: The Maintenance Crisis Behind $8.8 Trillion in Value",
+      "post_url": "https://joho-todai.com/en/php-supports-70-percent-websites-100-million-yen-donations/",
+      "published": "2027-01-02T14:03:00Z"
+    },
+    {
+      "blog_title": "Mutant Reviewers",
+      "blog_url": "https://mutantreviewersmovies.com",
+      "feed_url": "https://mutantreviewersmovies.com/feed/",
+      "post_title": "Daniel’s journey into Mutant Reviewers in 2026",
+      "post_url": "https://mutantreviewersmovies.com/2027/01/02/daniels-journey-into-mutant-reviewers-in-2026/",
+      "published": "2027-01-02T13:00:59Z"
+    },
+    {
+      "blog_title": "Martin Schuhmann",
+      "blog_url": "https://martinschuhmann.com/",
+      "feed_url": "https://martinschuhmann.com/feed/",
+      "post_title": "COO Pigeon Club",
+      "post_url": "https://pigeonclub.app/en/",
+      "published": "2027-01-02T12:45:00Z"
+    },
+    {
+      "blog_title": "NomadWarMachine",
+      "blog_url": "https://nomadwarmachine.co.uk/",
+      "feed_url": "https://nomadwarmachine.co.uk/feed/",
+      "post_title": "Heroic TARDIS",
+      "post_url": "https://nomadwarmachine.co.uk/2027/01/02/heroic-tardis/",
+      "published": "2027-01-02T12:14:52Z"
+    },
+    {
+      "blog_title": "Aeish's Blog Feed :3",
+      "blog_url": "https://aeish-world.neocities.org/blog_front",
+      "feed_url": "https://aeish-world.neocities.org/feed.txt",
+      "post_title": "Liveblogging 7: Creative Expression",
+      "post_url": "https://aeish-world.neocities.org/blog_pages/blog-27-01-02",
+      "published": "2027-01-02T11:25:00Z"
+    },
+    {
+      "blog_title": "Small Good Things",
+      "blog_url": "https://hollie.eilloh.net/",
+      "feed_url": "https://hollie.eilloh.net/rss.xml",
+      "post_title": "Finn & Zoe, laser headlights, windows and doors",
+      "post_url": "https://hollie.eilloh.net/posts/finn-and-zoe-laser-headlights-windows-and-doors",
+      "published": "2027-01-02T09:05:00Z"
+    },
+    {
+      "blog_title": "Gamer Of Passion",
+      "blog_url": "https://gamerofpassion.com/",
+      "feed_url": "https://gamerofpassion.com/feed/",
+      "post_title": "Stellaris Nomads Guide (4.6): How Nomadic Empires Work and the Best Nomad Build",
+      "post_url": "https://gamerofpassion.com/stellaris-nomads/",
+      "published": "2027-01-02T08:00:00Z"
+    },
+    {
+      "blog_title": "JAG’s Workshop",
+      "blog_url": "https://jagsworkshop.com/",
+      "feed_url": "https://jagsworkshop.com/rss/",
+      "post_title": "⚙︎ The macOS Apps I Rely On",
+      "post_url": "https://jagsworkshop.com/2027/01/the-macos-apps-i-rely-on/",
+      "published": "2027-01-02T07:59:40Z"
+    },
+    {
+      "blog_title": "#デザイン 記事まとめ",
+      "blog_url": "https://note.com/notemagazine/m/m57787022cedc",
+      "feed_url": "https://note.mu/notemag/m/m57787022cedc/rss",
+      "post_title": "デザインを学ぶということ",
+      "post_url": "https://note.com/jyushok/n/nf60622714bb4",
+      "published": "2027-01-02T07:20:15Z"
+    },
+    {
+      "blog_title": "Cubic Creativity",
+      "blog_url": "https://cubiccreativity.wordpress.com/",
+      "feed_url": "https://cubiccreativity.wordpress.com/feed/",
+      "post_title": "Stalk’s Videogame Corner: Borderlands 4",
+      "post_url": "https://cubiccreativity.wordpress.com/2027/01/02/stalks-videogame-corner-borderlands-4/",
+      "published": "2027-01-02T07:00:00Z"
+    },
+    {
+      "blog_title": "Rishi Dass",
+      "blog_url": "https://rishidass.net",
+      "feed_url": "https://rishidass.net/posts_feed",
+      "post_title": "Keep a log",
+      "post_url": "https://rishidass.net/posts/keep-a-log",
+      "published": "2027-01-02T06:21:55Z"
+    },
+    {
+      "blog_title": "Cynni’s Blog",
+      "blog_url": "https://cynnisblog.wordpress.com/",
+      "feed_url": "https://cynnisblog.wordpress.com/feed/",
+      "post_title": "#BooksIn2026 – December edition",
+      "post_url": "https://cynnisblog.wordpress.com/2027/01/02/booksin2026-december-edition/",
+      "published": "2027-01-02T06:00:00Z"
+    },
+    {
+      "blog_title": "GirlyGG",
+      "blog_url": "https://girlygg.com",
+      "feed_url": "https://girlygg.com/feed/",
+      "post_title": "Kindle Page Turner Guide: Which Ones Work With Your Kindle?",
+      "post_url": "https://girlygg.com/kindle-page-turner/",
+      "published": "2027-01-02T05:37:34Z"
+    },
+    {
+      "blog_title": "Joelchrono's blog",
+      "blog_url": "https://joelchrono.xyz/",
+      "feed_url": "https://joelchrono.xyz/feed.xml",
+      "post_title": "December 2026 Summary",
+      "post_url": "https://joelchrono.xyz/blog/december-2026-summary/",
+      "published": "2027-01-02T04:15:00Z"
+    },
+    {
+      "blog_title": "Nosrednayduj's Blog",
+      "blog_url": "https://nosrednayduj.dreamwidth.org/",
+      "feed_url": "https://nosrednayduj.dreamwidth.org/data/rss",
+      "post_title": "Rocky new year start",
+      "post_url": "https://nosrednayduj.dreamwidth.org/195283.html",
+      "published": "2027-01-02T03:18:45Z"
+    },
+    {
+      "blog_title": "Muttthecowcat",
+      "blog_url": "https://muttthecowcat.neocities.org/",
+      "feed_url": "https://muttthecowcat.neocities.org/rss.xml",
+      "post_title": "Pokemon NAIC review and thoughts | 1/1/2027",
+      "post_url": "https://muttthecowcat.neocities.org/indiv/40",
+      "published": "2027-01-02T01:20:04Z"
+    },
+    {
+      "blog_title": "82MHz",
+      "blog_url": "http://82mhz.net/posts/",
+      "feed_url": "http://82mhz.net/index.xml",
+      "post_title": "Linkdump No 140",
+      "post_url": "http://82mhz.net/posts/2027/01/linkdump-no-140/",
+      "published": "2027-01-02T00:00:00Z"
+    },
+    {
+      "blog_title": "Daily Blogroll",
+      "blog_url": "http://westkarana.xyz",
+      "feed_url": "https://westkarana.xyz/rss.xml",
+      "post_title": "The Daily Blogroll — Saturday, 2 January 2027",
+      "post_url": "https://westkarana.xyz/2027/01/daily-blogroll-2027-01-02.html",
+      "published": "2027-01-02T00:00:00Z"
+    },
     {
       "blog_title": "The Nosy Gamer",
       "blog_url": "https://nosygamer.blogspot.com/",
@@ -12,158 +164,6 @@
       "post_title": "Cloud Imperium Games Cash Shop Records Revenue Of $172.5 Million In 2026",
       "post_url": "https://nosygamer.blogspot.com/2027/01/cloud-imperium-games-cash-shop-records.html",
       "published": "2027-01-02T00:00:00Z"
-    },
-    {
-      "blog_title": "gRegorLove.com",
-      "blog_url": "https://gregorlove.com",
-      "feed_url": "http://feeds.feedburner.com/gregorlove",
-      "post_title": "Crip Camp: IndieWeb Movie Club",
-      "post_url": "https://gregorlove.com/2027/01/crip-camp-indieweb-movie-club/",
-      "published": "2027-01-01T23:56:00Z"
-    },
-    {
-      "blog_title": "Noisy Deadlines",
-      "blog_url": "https://noisydeadlines.net/",
-      "feed_url": "https://noisydeadlines.net/feed/",
-      "post_title": "What I read in December 2026",
-      "post_url": "https://noisydeadlines.net/what-i-read-in-december-2026?pk_campaign=rss-feed",
-      "published": "2027-01-01T22:55:01Z"
-    },
-    {
-      "blog_title": "Point, Click, Repeat",
-      "blog_url": "https://welshtroll.co.uk/",
-      "feed_url": "http://welshtroll.co.uk/feed/",
-      "post_title": "Thoughts on Unsociable Networks and 2027 aims",
-      "post_url": "https://welshtroll.co.uk/post/2027-thoughts-on-unsociable-networks-and-2027-aims.html",
-      "published": "2027-01-01T22:30:10Z"
-    },
-    {
-      "blog_title": "MMOList",
-      "blog_url": "https://mmolist.com/",
-      "feed_url": "https://mmolist.com/feed/",
-      "post_title": "فعالية Albion Online Referral Season تقدم جلد Lynx",
-      "post_url": "https://mmolist.com/ar/news/albion-online-refer-a-friend-and-earn-the-lynx-s-favor-ar-9d68619/",
-      "published": "2027-01-01T22:18:31Z"
-    },
-    {
-      "blog_title": "Lucky Instar",
-      "blog_url": "https://luckyinstar.neocities.org/blog",
-      "feed_url": "https://luckyinstar.neocities.org/feed.xml",
-      "post_title": "happy new years!",
-      "post_url": "https://luckyinstar.neocities.org/blog/2027/newyears",
-      "published": "2027-01-01T21:41:00Z"
-    },
-    {
-      "blog_title": "The Virtual Moose",
-      "blog_url": "https://virtualmoose.org/",
-      "feed_url": "https://virtualmoose.org/feed/",
-      "post_title": "CatacombGL 1.0.0 is now available for all your Catacomb3D needs",
-      "post_url": "https://virtualmoose.org/2027/01/01/catacombgl-1-0-0-is-now-available-for-all-your-catacomb3d-needs/",
-      "published": "2027-01-01T21:22:09Z"
-    },
-    {
-      "blog_title": "Wry Writer",
-      "blog_url": "https://wrywriter.ca",
-      "feed_url": "https://wrywriter.ca/posts_feed",
-      "post_title": "State of Play, 2009 ★★★",
-      "post_url": "https://wrywriter.ca/posts/state-of-play-2009",
-      "published": "2027-01-01T20:27:49Z"
-    },
-    {
-      "blog_title": "Coffee spills",
-      "blog_url": "https://tallywinkle.bearblog.dev/",
-      "feed_url": "https://tallywinkle.bearblog.dev/feed/",
-      "post_title": "looking back on 2026",
-      "post_url": "https://tallywinkle.bearblog.dev/looking-back-on-2026/",
-      "published": "2027-01-01T18:53:31Z"
-    },
-    {
-      "blog_title": "The Ancient Gaming Noob",
-      "blog_url": "https://tagn.wordpress.com/",
-      "feed_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-      "post_title": "Looking into the New Year – Predictions for 2027",
-      "post_url": "https://tagn.wordpress.com/2027/01/01/looking-into-the-new-year-predictions-for-2027/",
-      "published": "2027-01-01T18:15:41Z"
-    },
-    {
-      "blog_title": "The Tangent Space",
-      "blog_url": "https://thetangent.space/",
-      "feed_url": "https://thetangent.space/feed.xml",
-      "post_title": "2026 Digest",
-      "post_url": "https://thetangent.space/2027/2026-digest/",
-      "published": "2027-01-01T18:09:30Z"
-    },
-    {
-      "blog_title": "Joho Todai (English)",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/en/rss/",
-      "post_title": "GeForce GTX 1080 Ti Runs Windows Server 2008 R2 With 224 Virtual CPUs",
-      "post_url": "https://joho-todai.com/en/geforce-gtx-1080-ti-224-virtual-cpu-windows-server-2008/",
-      "published": "2027-01-01T17:28:00Z"
-    },
-    {
-      "blog_title": "情報の灯台",
-      "blog_url": "https://joho-todai.com/",
-      "feed_url": "https://joho-todai.com/pinterest-rss/",
-      "post_title": "GeForce GTX 1080 Tiに仮想CPUを224基実装、Windows Server 2008 R2が動作",
-      "post_url": "https://joho-todai.com/geforce-gtx-1080-ti-224-virtual-cpu-windows-server-2008/",
-      "published": "2027-01-01T17:28:00Z"
-    },
-    {
-      "blog_title": "JASON JOURNALS",
-      "blog_url": "https://jasonjournals.com/",
-      "feed_url": "https://jasonjournals.com/feed/",
-      "post_title": "2027 Foresight",
-      "post_url": "https://jasonjournals.com/posts/2027-foresight",
-      "published": "2027-01-01T17:25:39Z"
-    },
-    {
-      "blog_title": "Gamer Of Passion",
-      "blog_url": "https://gamerofpassion.com/",
-      "feed_url": "https://gamerofpassion.com/feed/",
-      "post_title": "Grim Dawn Best Mods (1.3): Grimarillion, Dawn of Masteries and QoL Mods Ranked",
-      "post_url": "https://gamerofpassion.com/grim-dawn-best-mods/",
-      "published": "2027-01-01T17:00:00Z"
-    },
-    {
-      "blog_title": "Scormus Fails",
-      "blog_url": "https://scormey.com/",
-      "feed_url": "https://scormey.com/feed/",
-      "post_title": "Happy New Year!",
-      "post_url": "https://scormey.com/2027/01/01/happy-new-year/",
-      "published": "2027-01-01T17:00:00Z"
-    },
-    {
-      "blog_title": "What the Fran",
-      "blog_url": "https://francescrossley.com/",
-      "feed_url": "https://francescrossley.com/feed/",
-      "post_title": "Ideas for 2027",
-      "post_url": "https://francescrossley.com/ideas-for-2027/",
-      "published": "2027-01-01T17:00:00Z"
-    },
-    {
-      "blog_title": "Battle Stance",
-      "blog_url": "https://battlestance.org/",
-      "feed_url": "https://battlestance.org/feed/",
-      "post_title": "Recap of WoW Forever’s first two months",
-      "post_url": "https://battlestance.org/2027/01/01/recap-of-wow-forevers-first-two-months/",
-      "published": "2027-01-01T16:59:29Z"
-    },
-    {
-      "blog_title": "Taxodium",
-      "blog_url": "https://taxodium.ink/",
-      "feed_url": "https://taxodium.ink/index.xml",
-      "post_title": "Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性",
-      "post_url": "https://taxodium.ink/61.html",
-      "published": "2027-01-01T15:50:00Z"
-    },
-    {
-      "blog_title": "Posts and notes from Nick Simson",
-      "blog_url": "https://www.nicksimson.com/",
-      "feed_url": "https://www.nicksimson.com/feed.xml",
-      "post_title": "Books finished in 2026",
-      "post_url": "https://www.nicksimson.com//posts/2026-in-books.html",
-      "published": "2027-01-01T15:36:38Z"
     }
   ]
 }
